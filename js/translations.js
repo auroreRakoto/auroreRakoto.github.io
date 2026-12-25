@@ -8,7 +8,8 @@ const translations = {
         events: "42 Events",
         personal: "Personal 🔒",
         about: "About",
-        contact: "Contact"
+        contact: "Contact",
+        soon: "Coming soon"
     },
 
 
@@ -20,7 +21,8 @@ const translations = {
         events: "Événements 42",
         personal: "Personnel 🔒",
         about: "À propos",
-        contact: "Contact"
+        contact: "Contact",
+        soon: "Bientôt disponible"
     },
 
 
@@ -32,7 +34,8 @@ const translations = {
         events: "42 イベント",
         personal: "個人 🔒",
         about: "プロフィール",
-        contact: "お問い合わせ"
+        contact: "お問い合わせ",
+        soon: "近日公開"
     },
 
 
@@ -44,7 +47,8 @@ const translations = {
         events: "42 이벤트",
         personal: "개인 🔒",
         about: "소개",
-        contact: "연락처"
+        contact: "연락처",
+        soon: "준비 중"
     }
 
 };
