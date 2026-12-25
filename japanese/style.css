@@ -5,3 +5,5 @@
 
 .jlpt-entry{margin:38px 0 25px;padding:26px 28px;background:#eeece4;border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:22px}.jlpt-entry h2{margin:0;font-size:26px;letter-spacing:-.04em}.jlpt-entry p:not(.eyebrow){max-width:560px;color:var(--muted);font-size:12px;line-height:1.7;margin:9px 0 0}.jlpt-entry .eyebrow{margin-bottom:8px}.jlpt-entry .primary-btn{white-space:nowrap}
 @media(max-width:650px){.jlpt-entry{align-items:flex-start;flex-direction:column;padding:22px}.jlpt-entry .primary-btn{width:100%;justify-content:space-between}}
+
+a.study-card{text-decoration:none;color:var(--ink);display:block}.study-card.jlpt .jp-title{color:var(--red)}
