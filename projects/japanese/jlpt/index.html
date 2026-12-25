@@ -132,7 +132,7 @@ N1:[
 ]};
 
 
-function lessonKey(q){return $("level").value+"::"+q.choices[q.a]}
+function lessonKey(q){return JSON.stringify([$("level").value,q.choices[q.a],q.why])}
 function lessonGroups(){
  const groups=new Map();
  bank[$("level").value].filter(q=>q.skill==="grammar").forEach(q=>{
