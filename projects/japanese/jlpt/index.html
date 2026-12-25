@@ -32,6 +32,7 @@
 <footer><span>毎日少しずつ · Un petit pas chaque jour.</span><span><a href="/projects/japanese/">Retour à Japanese Study</a></span></footer>
 </main>
 <script>
+const $=id=>document.getElementById(id);
 const bank={
 N5:[
 {skill:"vocab",q:"「駅」の読み方はどれですか。",choices:["えき","いき","えぎ","やき"],a:0,why:"駅 se lit えき et signifie « gare »."},
@@ -167,7 +168,6 @@ function renderReview(){const w=savedWords[reviewIndex];$("review-area").innerHT
 $("word-form").addEventListener("submit",e=>{e.preventDefault();addWord($("word-jp").value,$("word-reading").value,$("word-meaning").value);$("word-form").reset()});
 $("add-selection").addEventListener("click",addFromSelection);$("review-start").addEventListener("click",startReview);
 
-const $=id=>document.getElementById(id);
 const labels={vocab:"文字・語彙 / Vocabulaire",grammar:"文法 / Grammaire",reading:"読解 / Lecture"};
 let skill="all",questions=[],index=0,score=0,done=false,selected=[];
 function available(){const level=$("level").value;return bank[level].filter(q=>skill==="all"||q.skill===skill)}
