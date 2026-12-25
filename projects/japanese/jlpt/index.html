@@ -1,34 +1,85 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f5ef"><meta name="description" content="Sujets officiels d'entraînement JLPT 2012 et 2018 intégrés dans Japanese Study."><title>Épreuves JLPT — Japanese Study</title><link rel="stylesheet" href="/japanese/style.css">
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f5ef"><meta name="description" content="Entraînement interactif au JLPT N5 à N1 : vocabulaire, grammaire et lecture."><title>JLPT Practice — Japanese Study</title><link rel="stylesheet" href="/japanese/style.css">
 <style>
-.jlpt-hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}.jlpt-hero h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.05em;margin:0}.jlpt-hero p{color:var(--muted);max-width:720px;line-height:1.8;font-size:14px}.exam-controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 18px}.control label{display:block;font-size:10px;letter-spacing:.15em;font-weight:700;color:var(--muted);margin-bottom:8px}.control select{width:100%;padding:13px 14px;background:#fffdf8;border:1px solid var(--line);font:14px 'DM Sans',sans-serif;color:var(--ink);border-radius:0}.section-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.section-tab{border:1px solid var(--line);background:#fffdf8;padding:11px 15px;font-size:12px;color:var(--ink);cursor:pointer}.section-tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}.viewer-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 12px}.viewer-head h2{margin:0;font-size:20px}.viewer-head a{font-size:11px;color:var(--red);text-decoration:none}.pdf-frame{width:100%;height:min(78vh,900px);min-height:520px;border:1px solid var(--line);background:#e8e5dc}.exam-note{padding:15px 18px;background:#eeece4;margin:16px 0 32px;color:var(--muted);font-size:11px;line-height:1.7}.no-pdf{padding:45px 20px;text-align:center;background:#eeece4;color:var(--muted)}.answer-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 40px}.answer-tools button{border:1px solid var(--line);background:#fffdf8;padding:10px 14px;font-size:11px;cursor:pointer;color:var(--ink)}.copyright{font-size:11px;color:var(--muted);line-height:1.7;margin:30px 0}
-@media(max-width:600px){.exam-controls{grid-template-columns:1fr}.pdf-frame{height:70vh;min-height:420px}.viewer-head{align-items:flex-start;flex-direction:column}}
+.jlpt-hero{padding:48px 0 34px;border-bottom:1px solid var(--line)}.jlpt-hero h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.05em;margin:0}.jlpt-hero p{color:var(--muted);max-width:720px;line-height:1.8;font-size:14px}.source-note{margin:22px 0;padding:14px 17px;background:#eeece4;border-left:3px solid var(--green);font-size:12px;line-height:1.7;color:var(--muted)}.setup{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 16px}.control label{display:block;font-size:10px;letter-spacing:.15em;font-weight:700;color:var(--muted);margin-bottom:8px}.control select{width:100%;padding:13px 14px;background:#fffdf8;border:1px solid var(--line);font:14px 'DM Sans',sans-serif;color:var(--ink)}.skill-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}.skill-tab{border:1px solid var(--line);background:#fffdf8;padding:11px 15px;font-size:12px;color:var(--ink);cursor:pointer}.skill-tab.active{background:var(--ink);color:#fff}.start-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:15px 0 30px}.start-btn,.next-btn{background:var(--ink);color:#fff;border:0;padding:14px 19px;font-size:12px;cursor:pointer}.session{background:#eeece4;border:1px solid var(--line);padding:clamp(18px,4vw,32px);min-height:300px}.session-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}.progress-track{height:3px;background:#d9d5ca;margin:14px 0 25px}.progress-fill{height:100%;background:var(--green);width:0;transition:width .2s}.q-label{font-size:10px;letter-spacing:.15em;color:var(--red);font-weight:700}.q-text{font:clamp(23px,4vw,32px)/1.6 'Noto Sans JP',sans-serif;margin:16px 0 22px;white-space:pre-line}.q-passage{font:16px/1.9 'Noto Sans JP',sans-serif;background:#fffdf8;padding:18px;margin:12px 0 20px;white-space:pre-line}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{border:1px solid #d7d2c7;background:#fffdf8;padding:14px;text-align:left;cursor:pointer;color:var(--ink);font:14px 'DM Sans',sans-serif}.choice:hover:not(:disabled){border-color:var(--green)}.choice.correct{background:#e1eadf;border-color:#789078}.choice.wrong{background:#f3e2dd;border-color:#c77a6c}.explanation{font-size:13px;line-height:1.7;margin:17px 0 0;color:var(--green)}.session-actions{display:flex;justify-content:flex-end;margin-top:18px}.result{text-align:center;padding:35px 10px}.result .score{font-size:54px;font-weight:600;letter-spacing:-.05em}.result p{color:var(--muted);font-size:13px}.result-review{text-align:left;margin:24px auto;max-width:600px}.result-review div{border-top:1px solid var(--line);padding:12px 0;font-size:12px}.hidden{display:none!important}.disclaimer{font-size:11px;color:var(--muted);line-height:1.7;margin:25px 0}
+@media(max-width:600px){.setup{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.start-row{align-items:flex-start;flex-direction:column}.start-btn{width:100%}}
 </style></head>
 <body><header class="topbar"><a class="brand" href="/projects/japanese/">あ <span>JAPANESE STUDY</span></a><a class="back-link" href="/projects/japanese/">← Japanese Study</a></header>
 <main class="shell">
-<section class="jlpt-hero"><p class="eyebrow">日本語能力試験 · EXAM LIBRARY</p><h1>Épreuves JLPT</h1><p>Choisis un niveau, un recueil et une partie. Le sujet PDF s'affiche directement ici : tu peux le lire sur ton téléphone ou ton ordinateur sans quitter Japanese Study.</p></section>
-<div class="exam-controls">
-<div class="control"><label for="level">NIVEAU</label><select id="level"><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select></div>
-<div class="control"><label for="edition">RECUEIL OFFICIEL</label><select id="edition"><option value="2018">2018 · Volume 2</option><option value="2012">2012 · Volume 1</option></select></div>
+<section class="jlpt-hero"><p class="eyebrow">日本語能力試験 · INTERACTIVE PRACTICE</p><h1>Entraînement JLPT</h1><p>Choisis ton niveau et travaille les compétences du JLPT directement ici. Réponds aux questions, consulte les explications et suis tes résultats.</p></section>
+<div class="source-note"><strong>À propos des questions :</strong> cette première banque contient des questions originales créées pour Japanese Study, inspirées du format et des compétences évaluées au JLPT. Ce ne sont pas des copies d'anciennes épreuves officielles. Elle sera enrichie progressivement.</div>
+<div class="setup">
+<div class="control"><label for="level">NIVEAU</label><select id="level"><option value="N5">N5 · Débutant</option><option value="N4">N4 · Élémentaire</option><option value="N3">N3 · Intermédiaire</option><option value="N2">N2 · Avancé</option><option value="N1">N1 · Expert</option></select></div>
+<div class="control"><label for="count">NOMBRE DE QUESTIONS</label><select id="count"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="all">Toutes les questions disponibles</option></select></div>
 </div>
-<div class="section-tabs" role="group" aria-label="Partie de l'examen">
-<button class="section-tab active" data-section="V">Vocabulaire</button><button class="section-tab" data-section="G">Grammaire</button><button class="section-tab" data-section="R">Lecture</button><button class="section-tab" data-section="L">Compréhension orale</button><button class="section-tab" data-section="answer">Corrigé</button><button class="section-tab" data-section="script">Script audio</button>
-</div>
-<div class="viewer-head"><h2 id="document-title">N5 · 2018 · Vocabulaire</h2></div>
-<iframe id="pdf-viewer" class="pdf-frame" title="Épreuve JLPT intégrée" src="https://www.jlpt.jp/samples/sample2018/pdf/N5V.pdf" loading="eager"></iframe>
-<div id="fallback" class="no-pdf" hidden>Le lecteur PDF intégré n'est pas disponible dans ce navigateur. <a id="fallback-link" href="#" target="_blank" rel="noopener noreferrer">Afficher le document</a>.</div>
-<div class="exam-note"><strong>À propos de ces sujets :</strong> les recueils officiels 2012 et 2018 contiennent, pour chaque niveau, une sélection de questions réellement utilisées depuis la réforme de 2010. Ils ne correspondent pas à la publication exhaustive de chaque session annuelle. Les documents restent servis par l'hébergeur officiel et sont affichés ici dans le lecteur intégré.</div>
-<p class="copyright">Les épreuves, les corrigés et les audios restent la propriété de leurs ayants droit. Japanese Study intègre leur affichage depuis les URL de diffusion officielles ; aucun contenu n'est recopié dans ce dépôt. Certains éléments audio et certaines questions peuvent relever de droits de tiers.</p>
+<div class="skill-tabs" role="group" aria-label="Compétence"><button class="skill-tab active" data-skill="all">Toutes</button><button class="skill-tab" data-skill="vocab">文字・語彙 · Vocabulaire</button><button class="skill-tab" data-skill="grammar">文法 · Grammaire</button><button class="skill-tab" data-skill="reading">読解 · Lecture</button></div>
+<div class="start-row"><span class="section-note" id="available">QUESTIONS DISPONIBLES : —</span><button class="start-btn" id="start">Commencer l'épreuve →</button></div>
+<section class="session hidden" id="session" aria-live="polite"></section>
+<p class="disclaimer">Les questions sont originales et conçues à des fins pédagogiques. Elles ne proviennent pas des recueils officiels JLPT et ne constituent pas une reproduction d'annales. La compréhension orale sera ajoutée avec de véritables pistes audio et des questions dédiées.</p>
 <footer><span>毎日少しずつ · Un petit pas chaque jour.</span><span><a href="/projects/japanese/">Retour à Japanese Study</a></span></footer>
 </main>
 <script>
-const level=document.getElementById('level'),edition=document.getElementById('edition'),viewer=document.getElementById('pdf-viewer'),title=document.getElementById('document-title'),fallback=document.getElementById('fallback'),fallbackLink=document.getElementById('fallback-link');
-let section='V';
-const labels={V:'Vocabulaire',G:'Grammaire',R:'Lecture',L:'Compréhension orale',answer:'Corrigé',script:'Script audio'};
-function url(){const root='https://www.jlpt.jp/samples/sample'+edition.value+'/pdf/';const l=level.value;const file=section==='answer'?l+'answer.pdf':section==='script'?l+'script.pdf':l+section+'.pdf';return root+file}
-function render(){const u=url();title.textContent=level.value+' · '+edition.value+' · '+labels[section];fallbackLink.href=u;viewer.src=u;viewer.hidden=false;fallback.hidden=true;document.querySelectorAll('.section-tab').forEach(b=>b.classList.toggle('active',b.dataset.section===section))}
-level.addEventListener('change',render);edition.addEventListener('change',render);
-document.querySelectorAll('.section-tab').forEach(b=>b.addEventListener('click',()=>{section=b.dataset.section;render()}));
-
-render();
+const bank={
+N5:[
+{skill:"vocab",q:"「駅」の読み方はどれですか。",choices:["えき","いき","えぎ","やき"],a:0,why:"駅 se lit えき et signifie « gare »."},
+{skill:"vocab",q:"「毎朝」の意味は何ですか。",choices:["Tous les matins","Tous les soirs","Chaque semaine","Tous les jours fériés"],a:0,why:"毎朝（まいあさ） signifie « tous les matins »."},
+{skill:"vocab",q:"つめたい水を＿＿。",choices:["飲みます","読みます","見ます","聞きます"],a:0,why:"飲む（のむ） signifie boire."},
+{skill:"grammar",q:"わたしは毎日７時＿＿起きます。",choices:["に","を","で","へ"],a:0,why:"に marque ici l'heure précise : ７時に."},
+{skill:"grammar",q:"きのう、学校＿＿行きませんでした。",choices:["へ","を","が","で"],a:0,why:"へ indique la direction ou la destination d'un déplacement."},
+{skill:"grammar",q:"これはわたし＿＿本です。",choices:["の","に","を","で"],a:0,why:"の relie deux noms et exprime ici la possession."},
+{skill:"reading",q:"田中さんは毎朝６時に起きます。７時に朝ごはんを食べて、８時に会社へ行きます。
+田中さんは何時に会社へ行きますか。",passage:"田中さんは毎朝６時に起きます。７時に朝ごはんを食べて、８時に会社へ行きます。",choices:["６時","７時","８時","９時"],a:2,why:"Le texte indique clairement ８時に会社へ行きます."},
+{skill:"reading",q:"日曜日は図書館で本を読みました。月曜日は友達と映画を見ました。
+映画を見たのはいつですか。",passage:"日曜日は図書館で本を読みました。月曜日は友達と映画を見ました。",choices:["日曜日","月曜日","火曜日","土曜日"],a:1,why:"Le film a été vu lundi : 月曜日."}
+],
+N4:[
+{skill:"vocab",q:"「準備」の読み方はどれですか。",choices:["じゅんび","じゅびん","しゅんび","じゅんぴ"],a:0,why:"準備 se lit じゅんび : préparation."},
+{skill:"vocab",q:"「約束を守る」の意味に近いものはどれですか。",choices:["Respecter une promesse","Oublier un rendez-vous","Faire une réservation","Changer de programme"],a:0,why:"約束を守る signifie tenir ou respecter une promesse."},
+{skill:"vocab",q:"この薬を飲むと、せきが＿＿なると思います。",choices:["少なく","細く","低く","弱く"],a:0,why:"少なくなる signifie « diminuer » ; 少ない devient 少なく devant なる."},
+{skill:"grammar",q:"日本へ来てから、すしが好き＿＿なりました。",choices:["に","を","で","が"],a:0,why:"好きになる : devenir amateur de quelque chose."},
+{skill:"grammar",q:"雨が降っている＿＿、出かけません。",choices:["ので","まで","しか","ながら"],a:0,why:"ので exprime la cause : comme il pleut, je ne sors pas."},
+{skill:"grammar",q:"この漢字は難しすぎて、私には＿＿ません。",choices:["読め","読み","読んで","読む"],a:0,why:"読めません est la forme potentielle négative de 読む."},
+{skill:"reading",q:"来週の土曜日、学校で文化祭があります。学生は午前９時までに来てください。昼ごはんは学校が用意します。
+学生は何時までに来なければなりませんか。",passage:"来週の土曜日、学校で文化祭があります。学生は午前９時までに来てください。昼ごはんは学校が用意します。",choices:["午前８時","午前９時","正午","午後１時"],a:1,why:"L'annonce demande d'arriver avant 9 heures : 午前９時までに."},
+{skill:"reading",q:"ミカさんへ
+きょうは仕事が長くなりそうです。先に晩ごはんを食べていてください。冷蔵庫にカレーがあります。
+書いた人は何を伝えていますか。",passage:"ミカさんへ
+きょうは仕事が長くなりそうです。先に晩ごはんを食べていてください。冷蔵庫にカレーがあります。",choices:["夕食を作ってほしい","先に夕食を食べてほしい","会社に来てほしい","カレーを買ってほしい"],a:1,why:"先に晩ごはんを食べていてください = Mange avant moi."}
+],
+N3:[
+{skill:"vocab",q:"「改善」の意味に最も近いものはどれですか。",choices:["Rendre meilleur","Rendre plus lent","Supprimer complètement","Comparer deux choses"],a:0,why:"改善（かいぜん） signifie amélioration."},
+{skill:"vocab",q:"「彼は責任感が強い」の意味はどれですか。",choices:["Il a un fort sens des responsabilités","Il est très curieux","Il change souvent d'avis","Il travaille rarement"],a:0,why:"責任感 signifie sens des responsabilités."},
+{skill:"grammar",q:"電車が遅れた＿＿、会議に間に合わなかった。",choices:["せいで","おかげで","かわりに","うちに"],a:0,why:"せいで exprime une cause négative : à cause du retard."},
+{skill:"grammar",q:"説明書を読めば、だれでも使える＿＿になっています。",choices:["よう","ため","そう","ほど"],a:0,why:"ようになっている décrit la manière dont quelque chose est conçu ou organisé."},
+{skill:"reading",q:"最近、会社では会議の時間を短くする取り組みが始まった。事前に資料を読んでおくことで、会議中は重要な点だけを話し合えるようになった。その結果、参加者からは仕事に集中できる時間が増えたという声が出ている。
+会議の時間を短くするために何をしていますか。",passage:"最近、会社では会議の時間を短くする取り組みが始まった。事前に資料を読んでおくことで、会議中は重要な点だけを話し合えるようになった。その結果、参加者からは仕事に集中できる時間が増えたという声が出ている。",choices:["会議を毎日増やす","資料を会議の前に読んでおく","参加者を少なくする","会議の内容を記録しない"],a:1,why:"事前に資料を読んでおく = lire les documents avant la réunion."}
+],
+N2:[
+{skill:"vocab",q:"「著しい変化」の「著しい」と最も近い意味はどれですか。",choices:["Très marqué / remarquable","À peine visible","Temporaire","Inattendu mais mineur"],a:0,why:"著しい（いちじるしい） décrit un changement remarquable ou considérable."},
+{skill:"grammar",q:"十分に検討した＿＿、今回は計画を変更しないことにした。",choices:["末に","最中に","たびに","一方で"],a:0,why:"末に indique le résultat obtenu après un processus ou une réflexion."},
+{skill:"grammar",q:"この制度は、年齢＿＿経験を問わず利用できる。",choices:["を問わず","に限って","に沿って","に応じて"],a:0,why:"を問わず signifie « indépendamment de / sans distinction de »."},
+{skill:"reading",q:"新しい働き方が広がるにつれ、働く場所を自由に選べる会社が増えている。しかし、自由度が高まる一方で、社員同士が偶然会話をする機会は減りやすい。そのため、オンラインでの雑談や定期的な交流会を設ける企業もある。
+筆者が問題として挙げていることは何ですか。",passage:"新しい働き方が広がるにつれ、働く場所を自由に選べる会社が増えている。しかし、自由度が高まる一方で、社員同士が偶然会話をする機会は減りやすい。そのため、オンラインでの雑談や定期的な交流会を設ける企業もある。",choices:["働く場所が不足していること","社員同士の自然な交流が減ること","オンライン会議が長すぎること","自由な働き方を選べないこと"],a:1,why:"本文は、自由度の向上と引き換えに偶然の会話が減る点を問題にしています。"}
+],
+N1:[
+{skill:"vocab",q:"「彼の説明は曖昧で、結論を導くには不十分だった。」の「曖昧」に最も近い意味はどれですか。",choices:["はっきりしない","論理的である","簡潔である","説得力がある"],a:0,why:"曖昧（あいまい）は不明確で、はっきりしないことです。"},
+{skill:"grammar",q:"彼は十分な準備をしていた＿＿、予想外の質問に答えられなかった。",choices:["にもかかわらず","からには","に先立って","と相まって"],a:0,why:"にもかかわらず exprime une contradiction : malgré sa préparation."},
+{skill:"grammar",q:"この問題は一部の専門家＿＿解決できるものではない。",choices:["をもってしても","に即して","といえども","にかこつけて"],a:0,why:"をもってしても souligne qu'une chose reste difficile même avec les moyens ou compétences de quelqu'un."},
+{skill:"reading",q:"技術革新は、従来なら専門家にしか扱えなかった情報を一般の人々にも開放した。その意義は単に利便性が高まったことにとどまらない。情報を受け取る側が、その信頼性を自ら検証し、判断する責任も同時に負うようになった点にこそ、大きな変化がある。
+筆者が最も強調していることは何ですか。",passage:"技術革新は、従来なら専門家にしか扱えなかった情報を一般の人々にも開放した。その意義は単に利便性が高まったことにとどまらない。情報を受け取る側が、その信頼性を自ら検証し、判断する責任も同時に負うようになった点にこそ、大きな変化がある。",choices:["専門家の役割が完全になくなったこと","情報へのアクセスとともに判断責任も広がったこと","情報の量が減少したこと","技術革新によって情報の正確性が保証されたこと"],a:1,why:"筆者は、情報にアクセスできるだけでなく、受け手自身が信頼性を検証する責任を持つ点を強調しています。"}
+]};
+const labels={vocab:"文字・語彙 / Vocabulaire",grammar:"文法 / Grammaire",reading:"読解 / Lecture"};
+let skill="all",questions=[],index=0,score=0,done=false,selected=[];
+const $=id=>document.getElementById(id);
+function available(){const level=$("level").value;return bank[level].filter(q=>skill==="all"||q.skill===skill)}
+function updateAvailable(){$("available").textContent="QUESTIONS DISPONIBLES : "+available().length}
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+document.querySelectorAll(".skill-tab").forEach(b=>b.addEventListener("click",()=>{skill=b.dataset.skill;document.querySelectorAll(".skill-tab").forEach(x=>x.classList.toggle("active",x===b));updateAvailable()}));
+$("level").addEventListener("change",updateAvailable);
+$("start").addEventListener("click",()=>{let pool=shuffle(available());const n=$("count").value;questions=n==="all"?pool:pool.slice(0,Number(n));if(!questions.length)return;index=0;score=0;done=false;selected=[];$("session").classList.remove("hidden");renderQuestion();$("session").scrollIntoView({behavior:"smooth",block:"start"})});
+function renderQuestion(){const q=questions[index];const opts=shuffle(q.choices.map((t,i)=>({t,i})));$("session").innerHTML='<div class="session-top"><span>'+labels[q.skill]+'</span><span>QUESTION '+(index+1)+' / '+questions.length+' · '+score+' bonne(s) réponse(s)</span></div><div class="progress-track"><div class="progress-fill" style="width:'+((index)/questions.length*100)+'%"></div></div><div class="q-label">'+$("level").value+' · '+q.skill.toUpperCase()+'</div>'+(q.passage?'<div class="q-passage">'+q.passage+'</div>':'')+'<div class="q-text">'+q.q+'</div><div class="choices">'+opts.map(o=>'<button class="choice" data-index="'+o.i+'">'+o.t+'</button>').join('')+'</div><p class="explanation" id="explanation"></p><div class="session-actions"><button class="next-btn" id="next" disabled>'+(index===questions.length-1?'Voir mon résultat':'Question suivante →')+'</button></div>';
+document.querySelectorAll(".choice").forEach(b=>b.addEventListener("click",()=>answer(Number(b.dataset.index))));$("next").addEventListener("click",next)}
+function answer(i){if(done)return;done=true;const q=questions[index],ok=i===q.a;if(ok)score++;selected.push({ok,q,chosen:i});document.querySelectorAll(".choice").forEach(b=>{b.disabled=true;const n=Number(b.dataset.index);if(n===q.a)b.classList.add("correct");else if(n===i)b.classList.add("wrong")});$("explanation").textContent=(ok?"正解！ ":"惜しい！ ") + q.why;$("next").disabled=false}
+function next(){if(!done)return;if(index<questions.length-1){index++;done=false;renderQuestion();return}const pct=Math.round(score/questions.length*100);$("session").innerHTML='<div class="result"><p class="q-label">ÉPREUVE TERMINÉE · '+$("level").value+'</p><div class="score">'+score+' / '+questions.length+'</div><h2>'+pct+' % de réussite</h2><p>'+(pct>=80?'Très bon travail ! Continue comme ça.':pct>=60?'Bon début. Revois les explications des erreurs.':'Continue à pratiquer : chaque erreur est une occasion d’apprendre.')+'</p><button class="start-btn" id="retry">Recommencer cette série</button><div class="result-review"><h3>Correction</h3>'+selected.map((x,i)=>'<div><strong>'+(i+1)+'. '+(x.ok?'✓':'✗')+'</strong> '+x.q.q.replace(/\n/g,' ')+'<br><span style="color:var(--muted)">'+x.q.why+'</span></div>').join('')+'</div></div>';$("retry").addEventListener("click",()=>$("start").click())}
+updateAvailable();
 </script></body></html>
