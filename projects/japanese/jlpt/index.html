@@ -14,21 +14,21 @@
 <div class="section-tabs" role="group" aria-label="Partie de l'examen">
 <button class="section-tab active" data-section="V">Vocabulaire</button><button class="section-tab" data-section="G">Grammaire</button><button class="section-tab" data-section="R">Lecture</button><button class="section-tab" data-section="L">Compréhension orale</button><button class="section-tab" data-section="answer">Corrigé</button><button class="section-tab" data-section="script">Script audio</button>
 </div>
-<div class="viewer-head"><h2 id="document-title">N5 · 2018 · Vocabulaire</h2><a id="open-pdf" href="https://pop.jlpt.jp/samples/sample2018/pdf/N5V.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le PDF séparément ↗</a></div>
-<iframe id="pdf-viewer" class="pdf-frame" title="Épreuve JLPT intégrée" src="https://pop.jlpt.jp/samples/sample2018/pdf/N5V.pdf"></iframe>
+<div class="viewer-head"><h2 id="document-title">N5 · 2018 · Vocabulaire</h2></div>
+<iframe id="pdf-viewer" class="pdf-frame" title="Épreuve JLPT intégrée" src="https://www.jlpt.jp/samples/sample2018/pdf/N5V.pdf" loading="eager"></iframe>
 <div id="fallback" class="no-pdf" hidden>Le lecteur PDF intégré n'est pas disponible dans ce navigateur. <a id="fallback-link" href="#" target="_blank" rel="noopener noreferrer">Afficher le document</a>.</div>
 <div class="exam-note"><strong>À propos de ces sujets :</strong> les recueils officiels 2012 et 2018 contiennent, pour chaque niveau, une sélection de questions réellement utilisées depuis la réforme de 2010. Ils ne correspondent pas à la publication exhaustive de chaque session annuelle. Les documents restent servis par l'hébergeur officiel et sont affichés ici dans le lecteur intégré.</div>
 <p class="copyright">Les épreuves, les corrigés et les audios restent la propriété de leurs ayants droit. Japanese Study intègre leur affichage depuis les URL de diffusion officielles ; aucun contenu n'est recopié dans ce dépôt. Certains éléments audio et certaines questions peuvent relever de droits de tiers.</p>
 <footer><span>毎日少しずつ · Un petit pas chaque jour.</span><span><a href="/projects/japanese/">Retour à Japanese Study</a></span></footer>
 </main>
 <script>
-const level=document.getElementById('level'),edition=document.getElementById('edition'),viewer=document.getElementById('pdf-viewer'),title=document.getElementById('document-title'),open=document.getElementById('open-pdf'),fallback=document.getElementById('fallback'),fallbackLink=document.getElementById('fallback-link');
+const level=document.getElementById('level'),edition=document.getElementById('edition'),viewer=document.getElementById('pdf-viewer'),title=document.getElementById('document-title'),fallback=document.getElementById('fallback'),fallbackLink=document.getElementById('fallback-link');
 let section='V';
 const labels={V:'Vocabulaire',G:'Grammaire',R:'Lecture',L:'Compréhension orale',answer:'Corrigé',script:'Script audio'};
-function url(){const root='https://pop.jlpt.jp/samples/sample'+edition.value+'/pdf/';const l=level.value;const file=section==='answer'?l+'answer.pdf':section==='script'?l+'script.pdf':l+section+'.pdf';return root+file}
-function render(){const u=url();title.textContent=level.value+' · '+edition.value+' · '+labels[section];open.href=u;fallbackLink.href=u;viewer.src=u;viewer.hidden=false;fallback.hidden=true;document.querySelectorAll('.section-tab').forEach(b=>b.classList.toggle('active',b.dataset.section===section))}
+function url(){const root='https://www.jlpt.jp/samples/sample'+edition.value+'/pdf/';const l=level.value;const file=section==='answer'?l+'answer.pdf':section==='script'?l+'script.pdf':l+section+'.pdf';return root+file}
+function render(){const u=url();title.textContent=level.value+' · '+edition.value+' · '+labels[section];fallbackLink.href=u;viewer.src=u;viewer.hidden=false;fallback.hidden=true;document.querySelectorAll('.section-tab').forEach(b=>b.classList.toggle('active',b.dataset.section===section))}
 level.addEventListener('change',render);edition.addEventListener('change',render);
 document.querySelectorAll('.section-tab').forEach(b=>b.addEventListener('click',()=>{section=b.dataset.section;render()}));
-viewer.addEventListener('error',()=>{viewer.hidden=true;fallback.hidden=false});
+
 render();
 </script></body></html>
