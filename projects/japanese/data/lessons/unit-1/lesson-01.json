@@ -769,6 +769,73 @@
           "value": "• Do not use です as an existence verb. Use いる for people and animals, and ある for things."
         }
       ]
+    },
+    {
+      "heading": "Grammar Equations"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Noun + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• い-adjective + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• な-adjective stem + です (without な)"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Verb-ない + です (conversational polite negative)"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Verb-なかった + です (conversational polite past negative)"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• い-adjective-くない + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• い-adjective-くなかった + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Note: For verbs, the standard polite forms are usually ません and ませんでした (for example, 食べません and 食べませんでした). The ないです / なかったです patterns are also used in conversation, but should not be confused with the standard ます conjugation."
+        }
+      ]
     }
   ],
   "examples": [
