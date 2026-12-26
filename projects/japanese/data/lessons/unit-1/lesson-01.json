@@ -263,55 +263,7 @@
       "content": [
         {
           "type": "text",
-          "value": "For nouns and な-adjectives, a common spoken negative pattern is じゃないです: "
-        },
-        {
-          "type": "word",
-          "text": "トマト",
-          "reading": "とまと",
-          "meaning": "tomato",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "野菜",
-          "reading": "やさい",
-          "meaning": "vegetable",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "じゃないです。 — Tomatoes are not vegetables. / この"
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "トマト",
-          "reading": "とまと",
-          "meaning": "tomato",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "新鮮",
-          "reading": "しんせん",
-          "meaning": "fresh",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "じゃないです。 — This tomato is not fresh."
+          "value": "For nouns and な-adjectives, a common spoken negative pattern is じゃないです: トマトは野菜じゃないです。 — Tomatoes are not vegetables."
         }
       ]
     },
@@ -324,7 +276,6 @@
         {
           "type": "word",
           "text": "トマト",
-          "reading": "とまと",
           "meaning": "tomato",
           "level": "N5"
         },
