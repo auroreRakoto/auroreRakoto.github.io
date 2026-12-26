@@ -1,0 +1,146 @@
+[
+  {
+    "id": 0,
+    "title": "Unité 0 · Système d’écriture et histoire",
+    "level": "Débutant",
+    "lessons": [
+      "Trois écritures en même temps",
+      "Les premiers contacts avec la Chine",
+      "Bouddhisme et ambassades",
+      "Les man’yōgana",
+      "La naissance des hiragana et des katakana",
+      "Du mélange médiéval à l’époque d’Edo",
+      "Les réformes modernes",
+      "Lectures on et kun",
+      "La prononciation"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Unité 1 · Construire les premières phrases",
+    "level": "N5",
+    "lessons": [
+      "Understanding です",
+      "Understanding は",
+      "Combining は and です",
+      "Poser une question : か et les mots interrogatifs",
+      "Marquer le complément direct : を",
+      "Situer une action : に, で et へ",
+      "Distinguer が, も, の et と",
+      "Décrire : adjectifs en い et en な",
+      "Exprimer l’existence : いる et ある",
+      "Nombres, dates et heures",
+      "Les démonstratifs : これ, それ, あれ et この, その, あの",
+      "Les lieux et directions : ここ, そこ, あそこ, こちら",
+      "Compter : つ, 人, 枚, 本 et 個",
+      "Fréquence et quantité : いつも, よく, あまり, たくさん, 少し"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Unité 2 · Décrire, situer et comparer",
+    "level": "N5",
+    "lessons": [
+      "Adjectifs en い : formes affirmative, négative et passée",
+      "Adjectifs en な : formes affirmative, négative et passée",
+      "い-adjectives et な-adjectives : comparaison complète",
+      "Adjectifs devant un nom et en fin de phrase",
+      "Comparer : より, ほうが et 一番",
+      "Exprimer les goûts : 好き, きらい, 上手 et 下手",
+      "Nombres : prix, âge, téléphone et grandes quantités",
+      "Dates, jours, mois et années",
+      "Heures, durée et fréquence",
+      "Compteurs : irrégularités et choix du compteur",
+      "Lecture JLPT N5 : descriptions et informations pratiques",
+      "Révision cumulative et test de l’unité"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Unité 3 · Verbes et actions",
+    "level": "N5",
+    "lessons": [
+      "Reconnaître les verbes : godan, ichidan et irréguliers",
+      "La forme dictionnaire et les bases verbales",
+      "La forme polie : ます, ません, ました, ませんでした",
+      "Formes neutres : présent, passé et négation",
+      "La forme en て : formation des trois groupes",
+      "Actions en cours et habitudes : ている",
+      "Demander : てください",
+      "Permission et interdiction : てもいい, てはいけない",
+      "Exprimer un souhait : たい et ほしい",
+      "Inviter et proposer : ましょう et ませんか",
+      "Lire un emploi du temps et raconter une routine",
+      "Révision cumulative et test de l’unité"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Unité 4 · Relier les phrases et comprendre des textes",
+    "level": "N5",
+    "lessons": [
+      "Exprimer une raison : から et ので",
+      "Exprimer une succession : てから et それから",
+      "Situer une action : 前に, 後で et とき",
+      "Exprimer une expérience ou une habitude : ことがある",
+      "Exprimer un projet : つもり",
+      "Exprimer une transformation : なる",
+      "Connecteurs : そして, でも, しかし et だから",
+      "Particules complémentaires : から, まで, や, だけ et でも",
+      "Nuances et emplois supplémentaires de に, で, と et は",
+      "Lecture JLPT N5 : courts textes et questions de compréhension",
+      "Lecture JLPT N5 : recherche d’informations dans annonces et tableaux",
+      "Révision générale N5 et examen blanc"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Unité 5 · Nuancer",
+    "level": "N3",
+    "lessons": [
+      "Habitudes et décisions : ようにする, ことになる",
+      "Attente et explication : はずだ et わけだ",
+      "Situer une action : ばかり et ところ",
+      "Relations et points de vue : について, に対して, によって",
+      "Concession et opposition : ても, のに, くせに",
+      "La forme causative-passive"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Unité 6 · Argumenter",
+    "level": "N3",
+    "lessons": [
+      "Cause et conséquence : おかげで et せいで",
+      "But et cause : ために",
+      "Présenter deux facettes : 一方で et 反面",
+      "Nuancer une affirmation : とは限らない et わけではない",
+      "Respect et humilité : sonkeigo et kenjōgo"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Unité 7 · Japonais écrit",
+    "level": "N2",
+    "lessons": [
+      "Évolution et progression : に伴って et につれて",
+      "Exemples et moyens : をはじめ et を通じて",
+      "Concession : にもかかわらず et ものの",
+      "Obligation : ざるを得ない et ないわけにはいかない",
+      "Risque et possibilité : おそれがある et かねない"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Unité 8 · Maîtriser le N2",
+    "level": "N2",
+    "lessons": [
+      "Conditions et prérequis : 上で, 上は, 以上は",
+      "Renforcement et contraste : ばかりか et どころか",
+      "Nuances et principes : ものだ, ことだ, というものだ",
+      "Impossibilité : っこない et ようがない",
+      "Lire et analyser un article japonais",
+      "S’entraîner sur un examen blanc N2"
+    ]
+  }
+]
