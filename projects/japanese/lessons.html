@@ -41,16 +41,16 @@ function link(t,h){const a=el('a',t);a.href=h;return a}
 function units(){const m=/^#unite(\d)$/.exec(location.hash);
 if(!m){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2. Suis les unités dans l’ordre, une leçon par jour.'));const u=el('ul','');U.forEach((x,n)=>{const li=el('li','');li.append(link('Unité '+n+' : '+lv[n]+' ('+x[1]+')','#unite'+n));u.append(li)});out.append(u);return}
 if(m[1]==='0'){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
-const n=+m[1],[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]),el('p','Niveau : '+l));
+const n=+m[1],[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]));
 const P=pts.split('|');const K=n===1?LINK:{};
 P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
 function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
 function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
 function show(){
 out.replaceChildren();
-const unitMatch=/^#unite(\\d)$/.exec(location.hash);
+const unitMatch=/^#unite(\d)$/.exec(location.hash);
 if(unitMatch){units();scrollTo(0,0);return}
-const lessonMatch=/^#jour(\\d+)$/.exec(location.hash);
+const lessonMatch=/^#jour(\d+)$/.exec(location.hash);
 const i=lessonMatch?Number(lessonMatch[1])-1:-1,l=L[i];
 const h=/^#histoire(\d+)$/.exec(location.hash);if(h&&H[h[1]-1]){const k=+h[1],[t,ps,src]=H[k-1];out.append(el('h1',t),...ps.map(x=>x.startsWith('## ')?el('h2',x.slice(3)):el('p',x)));sources(src);if(H[k]){const q=el('p','');q.append(link('Suite : '+H[k][0],'#histoire'+(k+1)));out.append(q)}scrollTo(0,0);return}
 if(!l){units();scrollTo(0,0);return}
