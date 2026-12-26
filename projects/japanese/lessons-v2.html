@@ -46,7 +46,12 @@ const P=pts.split('|');const K=n===1?LINK:{};
 P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
 function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
 function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
-function show(){const i=+location.hash.slice(5)-1,l=L[i];out.replaceChildren();
+function show(){
+out.replaceChildren();
+const unitMatch=/^#unite(\\d)$/.exec(location.hash);
+if(unitMatch){units();scrollTo(0,0);return}
+const lessonMatch=/^#jour(\\d+)$/.exec(location.hash);
+const i=lessonMatch?Number(lessonMatch[1])-1:-1,l=L[i];
 const h=/^#histoire(\d+)$/.exec(location.hash);if(h&&H[h[1]-1]){const k=+h[1],[t,ps,src]=H[k-1];out.append(el('h1',t),...ps.map(x=>x.startsWith('## ')?el('h2',x.slice(3)):el('p',x)));sources(src);if(H[k]){const q=el('p','');q.append(link('Suite : '+H[k][0],'#histoire'+(k+1)));out.append(q)}scrollTo(0,0);return}
 if(!l){units();scrollTo(0,0);return}
 const[t,exp,words,ex,q,c]=l;
