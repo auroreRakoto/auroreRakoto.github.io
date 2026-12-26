@@ -1,0 +1,389 @@
+{
+  "id": "unit-1-lesson-07",
+  "unit": 1,
+  "lesson": 7,
+  "title": "Distinguer が, も, の et と",
+  "description": "Comprendre quatre particules fréquentes : sujet/focus, ajout, relation entre noms et énumération ou accompagnement.",
+  "vocabulary": [
+    {
+      "text": "猫",
+      "reading": "ねこ",
+      "meaning": "chat",
+      "category": "Words"
+    },
+    {
+      "text": "友達",
+      "reading": "ともだち",
+      "meaning": "ami·e",
+      "category": "Words"
+    },
+    {
+      "text": "日本語",
+      "reading": "にほんご",
+      "meaning": "japonais (langue)",
+      "category": "Words"
+    },
+    {
+      "text": "映画",
+      "reading": "えいが",
+      "meaning": "film",
+      "category": "Words"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "1. が : identifier le sujet"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "が marque le sujet grammatical dans de nombreuses constructions. Il apparaît notamment quand on introduit une information nouvelle, quand on répond à « qui ? / qu'est-ce qui ? », et avec certains prédicats comme "
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "aimer ; apprécier",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": ", 上手, 分かる ou いる／ある."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "誰が来ますか。 — Qui vient ? 田中さんが来ます。 — C'est Tanaka qui vient. が met ici l'identité de la personne au premier plan."
+        }
+      ]
+    },
+    {
+      "heading": "2. は et が : thème contre identification"
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "はコーヒーが"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "aimer ; apprécier",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Moi, j'aime le café. "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は est le thème de la phrase ; コーヒーが est ce qui est apprécié. Cette phrase montre pourquoi il serait trompeur de dire que は marque toujours le sujet."
+        }
+      ]
+    },
+    {
+      "heading": "3. も : aussi"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "も remplace souvent は ou が lorsqu'on ajoute un élément à un ensemble : "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "も"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です (moi aussi, je suis étudiante). Selon la structure, il peut remplacer une autre particule ou se combiner avec certaines d'entre elles : "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "にも分かります (moi aussi, je comprends)."
+        }
+      ]
+    },
+    {
+      "heading": "4. の : relier des noms"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "の relie deux noms. Il peut exprimer la possession, l'appartenance, l'origine ou une relation plus générale : "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "の"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (mon livre), "
+        },
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japon",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "語の"
+        },
+        {
+          "type": "word",
+          "text": "先生",
+          "reading": "せんせい",
+          "meaning": "professeur",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (professeur de japonais), 東京の大"
+        },
+        {
+          "type": "word",
+          "text": "学",
+          "reading": "がく",
+          "meaning": "étude / apprendre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (université de Tokyo). Le lien exact se comprend avec le contexte."
+        }
+      ]
+    },
+    {
+      "heading": "5. と : énumérer ou accompagner"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "と relie une liste présentée comme complète ou identifie un compagnon : パンとコーヒー (du pain et du café), "
+        },
+        {
+          "type": "word",
+          "text": "友達",
+          "reading": "ともだち",
+          "meaning": "ami",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "と"
+        },
+        {
+          "type": "word",
+          "text": "行きます",
+          "reading": "いきます",
+          "meaning": "aller",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (j'y vais avec un ami). Pour une liste non exhaustive, や est souvent plus adapté : パンや果物 (du pain, des fruits, entre autres)."
+        }
+      ]
+    },
+    {
+      "heading": "Erreurs fréquentes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Utiliser は pour répondre à 誰が… ? quand on identifie précisément la personne : が est souvent attendu."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Traduire の uniquement par le possessif français : la relation peut être plus large."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Confondre と (liste fermée / avec) et や (liste d'exemples non exhaustive)."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "猫",
+          "reading": "ねこ",
+          "meaning": "chat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "がいます。"
+        }
+      ],
+      "translation": "Il y a un chat."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "も"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Moi aussi, je suis étudiante."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "友達",
+          "reading": "ともだち",
+          "meaning": "ami",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "の"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "C'est le livre de mon ami."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "友達",
+          "reading": "ともだち",
+          "meaning": "ami",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "と映画を見ます。"
+        }
+      ],
+      "translation": "Je regarde un film avec un ami."
+    }
+  ],
+  "quiz": {
+    "legacyQuestion": "私 __ 学生です。 (moi aussi)",
+    "legacyChoices": [
+      "も",
+      "が",
+      "の"
+    ]
+  },
+  "sources": [
+    [
+      "Tofugu — が",
+      "https://www.tofugu.com/japanese-grammar/particle-ga/"
+    ],
+    [
+      "Tofugu — も",
+      "https://www.tofugu.com/japanese-grammar/particle-mo/"
+    ],
+    [
+      "Tofugu — の",
+      "https://www.tofugu.com/japanese-grammar/particle-no-noun-modifier/"
+    ],
+    [
+      "Tofugu — と",
+      "https://www.tofugu.com/japanese-grammar/particle-to/"
+    ]
+  ]
+}
