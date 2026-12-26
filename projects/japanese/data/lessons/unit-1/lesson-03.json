@@ -3,60 +3,940 @@
   "unit": 1,
   "lesson": 3,
   "title": "Combining は and です",
-  "description": "Combine the topic marker は with polite predicates formed using です. Compare noun, な-adjective and い-adjective predicates.",
+  "description": "Build complete polite sentences by combining a topic marked with は and noun or adjective predicates. Distinguish topic, subject, and predicate in statements, negatives, questions, and short conversations.",
   "vocabulary": [
-    {"text": "学生", "reading": "がくせい", "meaning": "student", "category": "Words"},
-    {"text": "町", "reading": "まち", "meaning": "town", "category": "Words"},
-    {"text": "静か", "reading": "しずか", "meaning": "quiet", "category": "Words"},
-    {"text": "新しい", "reading": "あたらしい", "meaning": "new", "category": "Words"}
+    {
+      "text": "私",
+      "reading": "わたし",
+      "meaning": "I; me",
+      "category": "Pronouns",
+      "level": "N5"
+    },
+    {
+      "text": "学生",
+      "reading": "がくせい",
+      "meaning": "student",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "先生",
+      "reading": "せんせい",
+      "meaning": "teacher",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "町",
+      "reading": "まち",
+      "meaning": "town",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "静か",
+      "reading": "しずか",
+      "meaning": "quiet",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "新しい",
+      "reading": "あたらしい",
+      "meaning": "new",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "本",
+      "reading": "ほん",
+      "meaning": "book",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "日本語",
+      "reading": "にほんご",
+      "meaning": "Japanese language",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "好き",
+      "reading": "すき",
+      "meaning": "liked; fond of",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "誰",
+      "reading": "だれ",
+      "meaning": "who",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "友達",
+      "reading": "ともだち",
+      "meaning": "friend",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "元気",
+      "reading": "げんき",
+      "meaning": "healthy; energetic",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "忙しい",
+      "reading": "いそがしい",
+      "meaning": "busy",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "今日",
+      "reading": "きょう",
+      "meaning": "today",
+      "category": "Time expressions",
+      "level": "N5"
+    },
+    {
+      "text": "休み",
+      "reading": "やすみ",
+      "meaning": "day off; rest",
+      "category": "Nouns",
+      "level": "N5"
+    }
   ],
   "grammar": [
-    {"heading": "1. Combining topic and polite predicate"},
+    {
+      "heading": "1. The sentence frame: topic + comment"
+    },
     {
       "content": [
         {
           "type": "text",
-          "value": "The basic pattern is [topic] は [polite predicate]. は tells the listener what the sentence is about; です forms or marks the polite predicate depending on the word type."
+          "value": "A common basic Japanese sentence follows this pattern: topic + は + comment. The topic tells the listener what the sentence is about. The comment gives information about that topic."
         }
       ]
     },
-    {"heading": "2. Compare the three patterns"},
-    {"content": "[私]は[学生]です。 — [私]は sets the topic; [学生]です is a polite noun predicate."},
-    {"content": "この町は[静か]です。 — この町は sets the topic; [静か]です is a polite な-adjective predicate."},
     {
-      "content": "この[本]は[新しい]です。 — この[本]は sets the topic; [新しい] is an い-adjective predicate and です adds politeness."
+      "content": [
+        {
+          "type": "text",
+          "value": "When the comment is a noun or adjective predicate in polite style, it can end in です. は and です do different jobs: は marks the topic; です marks politeness in the predicate."
+        }
+      ]
     },
-    {"heading": "3. Keep the roles separate"},
     {
-      "content": "は does not mean “is”, and です does not mark the topic. They perform different jobs in the same sentence. The topic can also be omitted when understood from context."
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "student",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I am a student."
+        }
+      ]
     },
-    {"heading": "4. Compare は and が"},
     {
-      "content": "[私]は[学生]です presents “me” as the topic. [私]が[学生]です can instead identify me as the person who is the student, for example when answering “Who is the student?”. The appropriate choice depends on context."
+      "content": [
+        {
+          "type": "text",
+          "value": "Do not treat はです as one combined particle or word. The topic marker follows the topic; the predicate comes after it."
+        }
+      ]
     },
-    {"heading": "Common mistakes"},
     {
-      "content": "• Treating は and です as one grammatical unit: identify the topic marker and predicate separately."
+      "heading": "2. Noun predicates"
     },
-    {"content": "• Assuming every predicate must end in です: verbs use their own conjugations, such as [行きます]."},
-    {"content": "• Assuming は always marks the grammatical subject."}
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With a noun predicate, the basic polite pattern is: topic + は + noun + です."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "田中さん",
+          "reading": "たなかさん",
+          "meaning": "Mr./Ms. Tanaka",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "先生",
+          "reading": "せんせい",
+          "meaning": "teacher",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Tanaka-san is a teacher."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The second noun classifies or identifies the topic. Context tells us whether the English translation needs “am,” “is,” or “are.”"
+        }
+      ]
+    },
+    {
+      "heading": "3. な-adjective predicates"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A な-adjective can be used as the comment after は. Before です, use the adjective stem without な."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "この町",
+          "reading": "このまち",
+          "meaning": "this town",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "quiet",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — This town is quiet."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Compare 静かです (is quiet) with 静かな町 (a quiet town). The な appears before a noun, not before です."
+        }
+      ]
+    },
+    {
+      "heading": "4. い-adjective predicates"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "An い-adjective is already able to act as a predicate. Add です to make the statement polite; do not add な."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "この本",
+          "reading": "このほん",
+          "meaning": "this book",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新しい",
+          "reading": "あたらしい",
+          "meaning": "new",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — This book is new."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Compare 新しいです (is new) with 新しい本 (a new book). The adjective carries the predicate meaning; です adds politeness."
+        }
+      ]
+    },
+    {
+      "heading": "5. Topic is not always the grammatical subject"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The word before は is the topic, but it is not automatically the grammatical subject. A sentence can have a topic marked by は and a different subject marked by が."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "liked; fond of",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I like Japanese."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "私 は tells us what the sentence is about. 日本語 が identifies what is liked. 好き behaves as a な-adjective; it is not a verb meaning “to like.”"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "student",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — Who is the student?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が学生"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I am the one who is the student."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Compare this answer with 私は学生です: が identifies who the student is; は presents “me” as the topic."
+        }
+      ]
+    },
+    {
+      "heading": "6. Negative, past, and question forms"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The topic + predicate frame stays the same when the predicate changes form. Reuse the forms of です from Lesson 1."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は学生"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。 — I am not a student."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "この町",
+          "reading": "このまち",
+          "meaning": "this town",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は静か"
+        },
+        {
+          "type": "text",
+          "value": "でした。 — This town was quiet."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "この本",
+          "reading": "このほん",
+          "meaning": "this book",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は新しくないです。 — This book is not new."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "today",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は休み"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — Is today a day off?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "For a polite yes/no question, add か after the complete polite predicate. Lesson 4 studies questions in detail."
+        }
+      ]
+    },
+    {
+      "heading": "7. Omit a topic when it is already clear"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Japanese speakers often leave out a topic when the conversation already makes it clear. Do not repeat 私は in every sentence just because English uses “I.”"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A: 学生ですか。 — Are you a student?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "B: はい、学生です。 — Yes, I am. The topic 私 is understood from the conversation."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A: 今日、忙しいですか。 — Are you busy today?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "B: いいえ、忙しくないです。 — No, I am not busy."
+        }
+      ]
+    },
+    {
+      "heading": "8. Common mistakes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not translate は as “is.” は marks the topic; です belongs to the predicate."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not add な before です after a な-adjective: 静かなです is incorrect. Use 静かです."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not add な before です after an い-adjective: 新しいなです is incorrect. Use 新しいです."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not assume the topic marked by は must be the grammatical subject."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not repeat an obvious topic in every sentence; omission is normal when context is clear."
+        }
+      ]
+    },
+    {
+      "heading": "Grammar patterns"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Noun + は + noun + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Noun + は + な-adjective stem + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Noun + は + い-adjective + です"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Topic + は + subject / object marked by another particle + predicate"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Polite question: complete polite sentence + か"
+        }
+      ]
+    }
   ],
   "examples": [
-    {"japanese": "[私]は[学生]です。", "translation": "I am a student."},
-    {"japanese": "この町は[静か]です。", "translation": "This town is quiet."},
-    {"japanese": "この[本]は[新しい]です。", "translation": "This book is new."}
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "student",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I am a student."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "田中さん",
+          "reading": "たなかさん",
+          "meaning": "Mr./Ms. Tanaka",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "先生",
+          "reading": "せんせい",
+          "meaning": "teacher",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Tanaka-san is a teacher."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "この町",
+          "reading": "このまち",
+          "meaning": "this town",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "quiet",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "This town is quiet."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "この本",
+          "reading": "このほん",
+          "meaning": "this book",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新しい",
+          "reading": "あたらしい",
+          "meaning": "new",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "This book is new."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "liked; fond of",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I like Japanese."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "today",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "休み",
+          "reading": "やすみ",
+          "meaning": "day off",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ですか。"
+        }
+      ],
+      "translation": "Is today a day off?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は学生"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。"
+        }
+      ],
+      "translation": "I am not a student."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "この町",
+          "reading": "このまち",
+          "meaning": "this town",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は静か"
+        },
+        {
+          "type": "text",
+          "value": "でした。"
+        }
+      ],
+      "translation": "This town was quiet."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が学生"
+        },
+        {
+          "type": "text",
+          "value": "ですか。"
+        }
+      ],
+      "translation": "Who is the student?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "I; me",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が学生"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I am the one who is the student."
+    }
   ],
-  "quiz": {"legacyQuestion": "この町 __ 静か __ 。", "legacyChoices": ["は／です", "が／ます", "を／です"]},
+  "quiz": {
+    "legacyQuestion": "この町 __ 静か __ 。",
+    "legacyChoices": [
+      "は／です",
+      "が／ます",
+      "を／です"
+    ]
+  },
   "sources": [
-    ["Tofugu — です and polite predicates", "https://www.tofugu.com/japanese-grammar/desu/"],
-    ["Tofugu — は, topic marker", "https://www.tofugu.com/japanese-grammar/particle-wa/"]
+    [
+      "Tofugu — Particle は: Topic Marker",
+      "https://www.tofugu.com/japanese-grammar/particle-wa/"
+    ],
+    [
+      "Tofugu — です: Politeness and predicates",
+      "https://www.tofugu.com/japanese-grammar/desu/"
+    ],
+    [
+      "Japanese Introductory 1 — XはYです",
+      "https://oercollective.caul.edu.au/japanese/open/download?type=pdf#page=60"
+    ]
   ],
   "words": {
-    "私": {"reading": "わたし", "meaning": "je ; moi", "level": "N5"},
-    "学生": {"reading": "がくせい", "meaning": "étudiant", "level": "N5"},
-    "静か": {"reading": "しずか", "meaning": "calme", "level": "N4"},
-    "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
-    "新しい": {"reading": "あたらしい", "meaning": "nouveau", "level": "N5"},
-    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"}
+    "私": {
+      "reading": "わたし",
+      "meaning": "je ; moi",
+      "level": "N5"
+    },
+    "学生": {
+      "reading": "がくせい",
+      "meaning": "étudiant",
+      "level": "N5"
+    },
+    "静か": {
+      "reading": "しずか",
+      "meaning": "calme",
+      "level": "N4"
+    },
+    "本": {
+      "reading": "ほん",
+      "meaning": "livre",
+      "level": "N5"
+    },
+    "新しい": {
+      "reading": "あたらしい",
+      "meaning": "nouveau",
+      "level": "N5"
+    },
+    "行きます": {
+      "reading": "いきます",
+      "meaning": "aller",
+      "level": "N3"
+    }
   }
 }
