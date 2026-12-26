@@ -38,38 +38,67 @@ const U=[["Unité 0 · Système d’écriture et histoire","Débutant","Trois é
 const LINK=Object.fromEntries(U[1][2].split("|").map((x,i)=>[x,i+1]));
 const lv=['Découvrir l’écriture japonaise','Construire les premières phrases','Décrire, situer et comparer','Verbes et actions','Relier les phrases et comprendre des textes','Nuancer','Argumenter','Japonais écrit','Maîtriser le N2'];
 function link(t,h){const a=el('a',t);a.href=h;return a}
-function units(unitNumber){
-if(!Number.isInteger(unitNumber)){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2.'));const u=el('ul','');U.forEach((x,n)=>{const li=el('li','');li.append(link('Unité '+n+' : '+lv[n]+' ('+x[1]+')','#unite'+n));u.append(li)});out.append(u);return}
-if(unitNumber===0){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
-const n=unitNumber,[t,level,pts]=U[n],o=el('ol','');if(!pts){out.append(el('h1','Unité '+n+' : '+lv[n]),el('p','Unit content not available yet.'));return}out.append(el('h1','Unité '+n+' : '+lv[n]));
-const P=pts.split('|'),K=n===1?LINK:{};
-P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
-function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
-function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
+
+function renderUnitPage(unitNumber){
+ out.replaceChildren();
+ if(!Number.isInteger(unitNumber)){
+  out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2.'));
+  var list=el('ul','');
+  U.forEach(function(unit,index){var item=el('li','');item.append(link('Unité '+index+' : '+lv[index]+' ('+unit[1]+')','#unite'+index));list.append(item)});
+  out.append(list);return;
+ }
+ if(unitNumber===0){
+  var historyList=el('ol','');
+  H.forEach(function(item,index){var row=el('li','');row.append(link(item[0],'#histoire'+(index+1)));historyList.append(row)});
+  out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),historyList);return;
+ }
+ var unit=U[unitNumber];
+ if(!unit){out.append(el('h1','Unité introuvable'));return}
+ out.append(el('h1','Unité '+unitNumber+' : '+lv[unitNumber]));
+ var lessons=unit[2].split('|'),lessonList=el('ol','');
+ lessons.forEach(function(title){
+  var row=el('li',''),lessonIndex=unitNumber===1?LINK[title]:null;
+  if(lessonIndex)row.append(link(title,'#jour'+lessonIndex));
+  else row.textContent=title+' — leçon à rédiger';
+  lessonList.append(row);
+ });
+ out.append(lessonList);
+}
+function renderLessonPage(lessonNumber){
+ out.replaceChildren();
+ var index=lessonNumber-1,lesson=L[index];
+ if(!lesson){out.append(el('h1','Leçon introuvable'));return}
+ var title=lesson[0],words=lesson[2]||[];
+ out.append(el('h1','Lesson '+lessonNumber+' : '+title),el('h2','Vocabulary'));
+ var groups={};
+ words.forEach(function(word){var category=word[3]||'Words';(groups[category]||(groups[category]=[])).push(word)});
+ Object.keys(groups).forEach(function(category){
+  out.append(el('h3',category));
+  groups[category].forEach(function(word){
+   var p=el('p',''),ruby=document.createElement('ruby'),rt=document.createElement('rt');
+   ruby.textContent=word[0];ruby.lang='ja';rt.textContent=word[1]||'';ruby.append(rt);
+   var entry=document.createElement('span');entry.append(ruby);
+   if(typeof mark==='function'&&typeof DICT!=='undefined'&&DICT[word[0]])mark(entry,word[0]);
+   p.append(entry,document.createTextNode(' : '+(word[2]||'')));out.append(p);
+  });
+ });
+ var grammar=F[index]||[lesson[1]||''];
+ out.append(el('h2','Grammar'));
+ grammar.forEach(function(line){out.append(line.startsWith('## ')?el('h3',line.slice(3)):el('p',line))});
+ if(SF[index])sources(SF[index]);
+}
 function show(){
-out.replaceChildren();
-const hash=location.hash||'';
-if(hash.startsWith('#unite')){
-const unitNumber=Number.parseInt(hash.slice(6),10);
-if(Number.isInteger(unitNumber)){units(unitNumber);scrollTo(0,0);return}
+ try{
+  var hash=location.hash||'';
+  if(hash.indexOf('#unite')===0){var n=parseInt(hash.slice(6),10);renderUnitPage(n);return}
+  if(hash.indexOf('#jour')===0){var k=parseInt(hash.slice(5),10);renderLessonPage(k);return}
+  if(hash.indexOf('#histoire')===0){var h=parseInt(hash.slice(9),10),item=H[h-1];out.replaceChildren();if(item){out.append(el('h1',item[0]));item[1].forEach(function(line){out.append(line.startsWith('## ')?el('h2',line.slice(3)):el('p',line))});if(item[2])sources(item[2])}return}
+  renderUnitPage(NaN);
+ }catch(error){
+  out.replaceChildren(el('h1','Unable to display this page'),el('p',String(error&&error.message||error)));
+  console.error(error);
+ }
 }
-if(hash.startsWith('#jour')){
-const lessonNumber=Number.parseInt(hash.slice(5),10);
-const i=lessonNumber-1;
-const l=L[i];
-if(l){
-const[t,exp,words,ex,q,c]=l;
-
-out.append(el('h1','Lesson '+(i+1)+' : '+t),el('h2','Vocabulary'));
-const groups={};words.forEach(w=>{const category=w[3]||'Words';(groups[category]??=[]).push(w)});
-Object.entries(groups).forEach(([category,items])=>{out.append(el('h3',category));items.forEach(w=>{const p=el('p','');p.className='vocab-entry';const ruby=document.createElement('ruby');ruby.textContent=w[0];ruby.lang='ja';const rt=document.createElement('rt');rt.textContent=w[1];ruby.append(rt);const entry=document.createElement('span');entry.append(ruby);if(typeof mark==='function'&&DICT[w[0]])mark(entry,w[0]);p.append(entry,document.createTextNode(' : '+w[2]));out.append(p)})});
-const add=el('button','Add vocabulary to flashcards');add.onclick=()=>{words.forEach(w=>DICT[w[0]]&&addWord(w[0]));add.textContent='✓ Added'};out.append(add,el('h2','Grammar'));
-out.append(...(F[i]?F[i].map(x=>x.startsWith('## ')?el('h3',x.slice(3)):el('p',x)):[el('p',exp)]));
-const quizPool=[{q:'I am a student.',a:'私は学生です。',o:['私は学生です。','私は学生をです。','私が学生ます。']},{q:'This town is quiet.',a:'この町は静かです。',o:['この町は静かです。','この町は静かなです。','この町は静かます。']},{q:'This book is expensive.',a:'この本は高いです。',o:['この本は高いです。','この本は高くです。','この本は高いなです。']},{q:'I drink water.',a:'私は水を飲みます。',o:['私は水を飲みます。','私は水が飲むです。','私は水に飲みます。']},{q:'Natto is unpleasant.',a:'納豆は不味いです。',o:['納豆は不味いです。','納豆は不味いなです。','納豆は不味くです。']},{q:'This is healthy food.',a:'これは健康的な食べ物です。',o:['これは健康的な食べ物です。','これは健康的食べ物です。','これは健康な的食べ物です。']},{q:'Yesterday’s natto was delicious.',a:'昨日の納豆は美味しかったです。',o:['昨日の納豆は美味しかったです。','昨日の納豆は美味しいでした。','昨日の納豆は美味しくです。']},{q:'I do not eat natto.',a:'私は納豆を食べません。',o:['私は納豆を食べません。','私は納豆を食べるません。','私は納豆が食べです。']},{q:'That was not natto.',a:'それは納豆じゃなかったです。',o:['それは納豆じゃなかったです。','それは納豆じゃないでした。','それは納豆なかったです。']}];
-const questions=quizPool.sort(()=>Math.random()-.5).slice(0,5);out.append(el('h2','Practice quiz'));let score=0,answered=0;const status=el('p','Answer all five questions to finish.');
-questions.forEach((item,index)=>{out.append(el('h3','Question '+(index+1)),el('p','Choose the correct Japanese sentence for: '+item.q));const feedback=el('p','');feedback.setAttribute('role','status');const optionBox=el('div','');item.o.slice().sort(()=>Math.random()-.5).forEach(option=>{const btn=el('button',option,1);btn.onclick=()=>{if(btn.disabled)return;optionBox.querySelectorAll('button').forEach(x=>x.disabled=true);if(option===item.a){score++;feedback.textContent='Correct.'}else{feedback.textContent='Not quite. Correct answer: '+item.a}answered++;status.textContent=answered===5?'Score: '+score+'/5. '+(score===5?'Excellent work!':'Review the explanations and try again next time.'):'Answered: '+answered+'/5';if(answered===5&&score>=4){const d=done();if(!d.includes(i)){d.push(i);try{localStorage.setItem('jpLessons',JSON.stringify(d))}catch(e){}}}};optionBox.append(btn)});out.append(optionBox,feedback)});out.append(status);if(SF[i]){sources(SF[i]);out.lastChild&&out.append(el('p','Sources lues pour cette leçon. Les exemples et les formulations sont les miens ou très courants.'))}else sources(S[i]);scrollTo(0,0);return;}
-}
-}
-addEventListener('hashchange',show);show();
-
+addEventListener('hashchange',show);
+show();
 </script></body></html>
