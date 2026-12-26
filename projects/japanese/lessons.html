@@ -52,7 +52,14 @@ function appendRich(parent,segments){
    var match=rest.match(/^(\s*[—–-]\s*[^.!?。]*[.!?。]?)([\s\S]*)$/);
    if(match&&match[1].trim()){
     var translation=document.createElement('span');translation.className='jp-translation';translation.textContent=match[1].replace(/^\s*[—–-]\s*/, '').trim();currentRow.append(translation);
-    if(match[2])appendPlain(match[2]);
+    rest=match[2]||'';
+   }
+   // A Japanese fragment may occur at the END of an English explanation
+   // (for example, "... in context: はい、") and continue in the next segment.
+   var suffix=rest.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
+   if(suffix&&/[、。！？]$/.test(suffix[1])){
+    appendPlain(rest.slice(0,rest.length-suffix[0].length));
+    active=true;sentence.push(document.createTextNode(suffix[1]));
    }else appendPlain(rest);
    return;
   }
