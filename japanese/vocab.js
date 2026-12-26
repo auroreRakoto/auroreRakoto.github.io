@@ -3,15 +3,17 @@ const K='jpVocab';let L=[],card=0;
 try{L=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
 L=L.filter(k=>D[k]);
 const main=document.querySelector('main'),box=document.createElement('section');
-box.innerHTML='<h2>Mon vocabulaire (<span id="n"></span>)</h2><p>Clique sur un mot d’une histoire pour l’ajouter.</p><p id="msg" role="status"></p><ul id="list"></ul><button type="button" id="rev">Réviser</button><div id="card" lang="ja"></div>';
+box.innerHTML='<h2>Mon vocabulaire (<span id="n"></span>)</h2><p>Clique sur un mot d’une histoire pour l’ajouter.</p><ul id="list"></ul><button type="button" id="rev">Réviser</button><div id="card" lang="ja"></div>';
 main.append(box);
 const $=i=>document.getElementById(i);
+const msg=document.createElement('p');msg.id='msg';msg.setAttribute('role','status');document.body.append(msg);let timer;
+function toast(t){msg.textContent=t;clearTimeout(timer);timer=setTimeout(()=>msg.textContent='',3000)}
 function el(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
 function save(){try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}draw()}
 function draw(){$('n').textContent=L.length;$('rev').disabled=!L.length;$('list').replaceChildren(...L.map(k=>{const [w,r,m]=D[k],li=el('li',`${w}（${r}） : ${m} `),b=el('button','Retirer');b.onclick=()=>{L=L.filter(x=>x!==k);$('card').replaceChildren();save()};li.append(b);return li}))}
 function review(){if(!L.length)return;const [w,r,m]=D[L[card%L.length]],big=el('p',w),show=el('button','Voir la réponse');big.style.fontSize='40px';show.onclick=()=>{const next=el('button','Mot suivant');next.onclick=()=>{card++;review()};show.replaceWith(el('p',`${r} : ${m}`),next)};$('card').replaceChildren(big,show)}
 $('rev').onclick=()=>{card=0;review()};
-function add(e){const w=e.target.closest('.ja .w');if(!w)return;const keys=[...w.querySelectorAll('ruby')].map(r=>r.firstChild.textContent).filter(k=>D[k]);keys.forEach(k=>{if(!L.includes(k))L.push(k)});if(keys.length){$('msg').textContent='Dans ta liste : '+keys.map(k=>D[k][0]).join('、');save()}}
+function add(e){const w=e.target.closest('.ja .w');if(!w)return;const keys=[...w.querySelectorAll('ruby')].map(r=>r.firstChild.textContent).filter(k=>D[k]);keys.forEach(k=>{if(!L.includes(k))L.push(k)});if(keys.length){toast('✓ Ajouté à ta liste : '+keys.map(k=>D[k][0]).join('、'));save()}}
 document.addEventListener('click',add);
 document.addEventListener('keydown',e=>{if(e.key==='Enter')add(e)});
 draw();
