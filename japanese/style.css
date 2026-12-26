@@ -7,3 +7,6 @@
 @media(max-width:650px){.jlpt-entry{align-items:flex-start;flex-direction:column;padding:22px}.jlpt-entry .primary-btn{width:100%;justify-content:space-between}}
 
 a.study-card{text-decoration:none;color:var(--ink);display:block}.study-card.jlpt .jp-title{color:var(--red)}
+
+/* Keep Japanese glyphs consistent across kanji, kana and furigana. */
+[lang="ja"],#ls ruby,#ls rt{font-family:'Noto Sans JP',sans-serif}
