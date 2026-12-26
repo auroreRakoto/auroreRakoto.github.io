@@ -21,7 +21,7 @@ function appendRich(parent,segments){
   var box=document.createElement('div');box.className='jp-example';sentence.forEach(function(node){box.append(node)});
   currentRow.append(box);parent.append(currentRow);sentence=[];active=false;
  }
- function isJapaneseOnly(value){return /[ぁ-ゖァ-ヺ一-龯]/.test(value)&&!/[\p{Latin}]/u.test(value.replace(/[—–-]/g,''))}
+ function isJapaneseOnly(value){return /[ぁ-ゖァ-ヺ一-龯]/.test(value)&&!/[A-Za-z]/.test(value.replace(/[—–-]/g,''))}
  function appendPlain(value){if(value)parent.append(document.createTextNode(value))}
  (segments||[]).forEach(function(segment){
   if(segment.type==='word'){
