@@ -1,0 +1,321 @@
+{
+  "id": "unit-1-lesson-02",
+  "unit": 1,
+  "lesson": 2,
+  "title": "Understanding は",
+  "description": "Understand は as a topic marker, distinguish the topic from the grammatical subject, and see how context can leave the topic unspoken.",
+  "vocabulary": [
+    {
+      "text": "私",
+      "reading": "わたし",
+      "meaning": "I; me",
+      "category": "Words"
+    },
+    {
+      "text": "今日",
+      "reading": "きょう",
+      "meaning": "today",
+      "category": "Words"
+    },
+    {
+      "text": "田中さん",
+      "reading": "たなかさん",
+      "meaning": "Mr./Ms. Tanaka",
+      "category": "Words"
+    },
+    {
+      "text": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
+      "category": "Words"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "1. は introduces the topic"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は (written は, pronounced wa as a particle) marks the topic: what the sentence is about. It does not automatically mark the grammatical subject. A useful starting translation is “as for…”, but the topic is often left unspoken when context makes it clear."
+        }
+      ]
+    },
+    {
+      "heading": "2. Topic and comment"
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — As for me, I am a student. The topic "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " sets what the comment "
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です is about."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "aujourd'hui",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "休",
+          "reading": "やすむ",
+          "meaning": "se reposer",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "みです。 — As for today, it is a day off. A time expression can be the topic; は is not limited to people or grammatical subjects."
+        }
+      ]
+    },
+    {
+      "heading": "3. は and が are not interchangeable"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "誰が来ますか。 — Who is coming? 田中さんが来ます。 — Tanaka is coming. が often identifies the subject or highlights new/focused information."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "はコーヒーが"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "aimer ; apprécier",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I like coffee. "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は is the topic; コーヒーが is the thing liked."
+        }
+      ]
+    },
+    {
+      "heading": "4. Topics can be omitted"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "In a conversation, the topic does not need to be repeated if it is already clear. A short answer such as "
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です can be complete in context."
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Assuming は always marks the grammatical subject."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Adding は to every sentence even when the topic is already clear."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Confusing は and が as interchangeable subject markers."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "As for me, I am a student."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "aujourd'hui",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "休",
+          "reading": "やすむ",
+          "meaning": "se reposer",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "みです。"
+        }
+      ],
+      "translation": "As for today, it is a day off."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japon",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "大きい",
+          "reading": "おおきい",
+          "meaning": "grand",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "As for Japan, it is large."
+    }
+  ],
+  "quiz": {
+    "legacyQuestion": "私 __ 学生です。",
+    "legacyChoices": [
+      "は",
+      "が",
+      "を"
+    ]
+  },
+  "sources": [
+    [
+      "Tofugu — は, topic marker",
+      "https://www.tofugu.com/japanese-grammar/particle-wa/"
+    ],
+    [
+      "University of Duisburg-Essen — は as topic marker",
+      "https://www.uni-due.de/imperia/md/content/japan/grammar_2.pdf"
+    ]
+  ]
+}
