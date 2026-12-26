@@ -85,10 +85,14 @@ function renderSources(list){
  out.append(el('h2','Sources'));
  list.forEach(function(source){var p=el('p',''),a=el('a',source[0]);a.href=source[1];a.target='_blank';a.rel='noopener';p.append(a);out.append(p)});
 }
+// Turns "[私]は" into word and text segments, using the lesson's "words" list.
+function expandWords(node,words){Object.keys(node).forEach(function(key){var value=node[key];
+ if((key==='content'||key==='japanese')&&typeof value==='string'){node[key]=value.split(/(\[[^\]]+\])/).filter(Boolean).map(function(part){var name=part.slice(1,-1);return part[0]==='['&&words[name]?Object.assign({type:'word',text:name},words[name]):{type:'text',value:part}})}
+ else if(key!=='words'&&value&&typeof value==='object')expandWords(value,words)})}
 async function loadJSON(path){
  var response=await fetch(DATA_BASE+path,{cache:'no-store'});
  if(!response.ok)throw new Error('Could not load '+path+' ('+response.status+')');
- return response.json();
+ var data=await response.json();if(data.words)expandWords(data,data.words);return data;
 }
 async function renderUnitPage(unitNumber){
  out.replaceChildren();
