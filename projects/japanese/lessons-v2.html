@@ -58,11 +58,17 @@ function appendRich(parent,segments){
    }
    // A Japanese fragment may occur at the END of an English explanation
    // (for example, "... in context: はい、") and continue in the next segment.
-   var suffix=rest.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
-   if(suffix&&/[、。！？]$/.test(suffix[1])){
-    appendPlain(rest.slice(0,rest.length-suffix[0].length));
-    active=true;sentence.push(document.createTextNode(suffix[1]));
-   }else appendPlain(rest);
+   var inlineSuffix=rest.match(/((?:この|その|あの|これ|それ|あれ|ここ|そこ|あそこ|こちら|そちら|あちら))\s*$/);
+   if(inlineSuffix){
+    appendPlain(rest.slice(0,rest.length-inlineSuffix[0].length));
+    appendPlain(inlineSuffix[1]);
+   }else{
+    var suffix=rest.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
+    if(suffix&&/[、。！？]$/.test(suffix[1])){
+     appendPlain(rest.slice(0,rest.length-suffix[0].length));
+     active=true;sentence.push(document.createTextNode(suffix[1]));
+    }else appendPlain(rest);
+   }
    return;
   }
   if(isJapaneseOnly(value)){sentence.push(document.createTextNode(value));return}
