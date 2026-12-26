@@ -1,0 +1,1166 @@
+{
+  "id": "unit-1-lesson-01",
+  "unit": 1,
+  "lesson": 1,
+  "title": "Understanding です",
+  "description": "Understand です as a politeness marker, how it combines with nouns and adjectives, how it behaves with negative and past forms, and where it cannot be used.",
+  "vocabulary": [
+    {
+      "text": "納豆",
+      "reading": "なっとう",
+      "meaning": "natto; fermented soybeans",
+      "category": "Nouns"
+    },
+    {
+      "text": "野菜",
+      "reading": "やさい",
+      "meaning": "vegetable",
+      "category": "Nouns"
+    },
+    {
+      "text": "トマト",
+      "reading": "とまと",
+      "meaning": "tomato",
+      "category": "Nouns"
+    },
+    {
+      "text": "食べ物",
+      "reading": "たべもの",
+      "meaning": "food",
+      "category": "Nouns"
+    },
+    {
+      "text": "昨日",
+      "reading": "きのう",
+      "meaning": "yesterday",
+      "category": "Time expressions"
+    },
+    {
+      "text": "健康的",
+      "reading": "けんこうてき",
+      "meaning": "healthy",
+      "category": "な-adjectives"
+    },
+    {
+      "text": "新鮮",
+      "reading": "しんせん",
+      "meaning": "fresh",
+      "category": "な-adjectives"
+    },
+    {
+      "text": "元気",
+      "reading": "げんき",
+      "meaning": "healthy; energetic",
+      "category": "な-adjectives"
+    },
+    {
+      "text": "不味い",
+      "reading": "まずい",
+      "meaning": "unpleasant; unappetizing",
+      "category": "い-adjectives"
+    },
+    {
+      "text": "美味しい",
+      "reading": "おいしい",
+      "meaning": "delicious",
+      "category": "い-adjectives"
+    },
+    {
+      "text": "美味しかった",
+      "reading": "おいしかった",
+      "meaning": "was delicious",
+      "category": "い-adjectives · past"
+    },
+    {
+      "text": "食べる",
+      "reading": "たべる",
+      "meaning": "to eat",
+      "category": "Verbs"
+    },
+    {
+      "text": "食べない",
+      "reading": "たべない",
+      "meaning": "do not eat",
+      "category": "Verbs · negative"
+    },
+    {
+      "text": "買いに行く",
+      "reading": "かいにいく",
+      "meaning": "to go and buy",
+      "category": "Verbs"
+    },
+    {
+      "text": "買いに行かなかった",
+      "reading": "かいにいかなかった",
+      "meaning": "did not go and buy",
+      "category": "Verbs · negative past"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "1. The main role of です: politeness"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "です is primarily a politeness marker. It makes the sentence sound polite and socially appropriate. Do not treat it as a word that always means “is” or as a verb that carries every part of the sentence's meaning."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "です is often compared with だ, but they do not behave in exactly the same way. だ is the plain affirmative, non-past form used with nouns and な-adjectives. です marks politeness and can appear after forms that are negative or past, where だ cannot."
+        }
+      ]
+    },
+    {
+      "heading": "2. です with nouns and adjectives"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With a noun, です creates a polite affirmative, non-past sentence: "
+        },
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I am a student. A noun can also be presented politely in context: はい、"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Yes, it is natto / Here is the natto."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With a な-adjective, attach です directly to its stem: "
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Natto is healthy. Do not insert な before です. The な is used when the adjective directly modifies a noun: "
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "な"
+        },
+        {
+          "type": "word",
+          "text": "食べ物",
+          "reading": "たべもの",
+          "meaning": "food",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " — healthy food."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With an い-adjective, the adjective already works as a predicate. Add です to make the sentence polite: "
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "不味い",
+          "reading": "まずい",
+          "meaning": "unpleasant; unappetizing",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Natto is unpleasant. The adjective does not take な before です."
+        }
+      ]
+    },
+    {
+      "heading": "3. Negative forms: ない + です"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "です can follow a negative form ending in ない. This is possible because です marks politeness; it does not turn the negative statement into an affirmative one."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "For nouns and な-adjectives, a common spoken negative pattern is じゃないです: "
+        },
+        {
+          "type": "word",
+          "text": "トマト",
+          "reading": "とまと",
+          "meaning": "tomato",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "野菜",
+          "reading": "やさい",
+          "meaning": "vegetable",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。 — Tomatoes are not vegetables. / この"
+        },
+        {
+          "type": "word",
+          "text": "トマト",
+          "reading": "とまと",
+          "meaning": "tomato",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新鮮",
+          "reading": "しんせん",
+          "meaning": "fresh",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。 — This tomato is not fresh."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "い-adjectives form their negative by changing the final い to くない. です can then be added: "
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は不味くないです。 — Natto is not unpleasant."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Verbs also have a plain negative form ending in ない, and です is heard after it: "
+        },
+        {
+          "type": "word",
+          "text": "私達",
+          "reading": "わたしたち",
+          "meaning": "we; us",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を"
+        },
+        {
+          "type": "word",
+          "text": "食べない",
+          "reading": "たべない",
+          "meaning": "do not eat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — We do not eat natto. This pattern is widely used in conversation and informal writing, but it is more colloquial than the standard polite verb form 食べません."
+        }
+      ]
+    },
+    {
+      "heading": "4. Past forms: かったです and なかったです"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "い-adjectives form the past by changing い to かった. Add です for a polite past statement: "
+        },
+        {
+          "type": "word",
+          "text": "昨日",
+          "reading": "きのう",
+          "meaning": "yesterday",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "の"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "美味しかった",
+          "reading": "おいしかった",
+          "meaning": "was delicious",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Yesterday's natto was delicious. The negative past uses くなかったです: その"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "美味しくなかった",
+          "reading": "おいしくなかった",
+          "meaning": "was not delicious",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — That natto was not delicious."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "です can also follow なかった when it belongs to a negative past form. With a noun: それは"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃなかったです。 — That was not natto. With a な-adjective: "
+        },
+        {
+          "type": "word",
+          "text": "元気",
+          "reading": "げんき",
+          "meaning": "healthy; energetic",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃなかったです。 — I was not well. With a verb: "
+        },
+        {
+          "type": "word",
+          "text": "昨日",
+          "reading": "きのう",
+          "meaning": "yesterday",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "買いに行かなかった",
+          "reading": "かいにいかなかった",
+          "meaning": "did not go and buy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I did not go to buy it yesterday."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The negative past verb form + です is common in speech, but it is less formal than the standard polite form "
+        },
+        {
+          "type": "word",
+          "text": "買いに行きませんでした",
+          "reading": "かいにいきませんでした",
+          "meaning": "did not go and buy (polite)",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": ". For careful polite speech and writing, prefer the ます conjugation for verbs."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Do not confuse です with でした. でした is the polite past form used with nouns and な-adjectives when the predicate itself is affirmative past: "
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "でした — was a student; "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "でした — was quiet. With an い-adjective, the adjective carries the past marking: 高かったです — was expensive."
+        }
+      ]
+    },
+    {
+      "heading": "5. です inside a longer sentence"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A sentence can contain more than one clause. A clause that is a direct quotation can keep its own polite ending: コウイチは「"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "おいしい",
+          "reading": "おいしい",
+          "meaning": "delicious",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です」と"
+        },
+        {
+          "type": "word",
+          "text": "言いました",
+          "reading": "いいました",
+          "meaning": "said",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — Koichi said, “Natto is delicious.” The words inside the quotation are presented as the exact words spoken."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "When a clause is not a direct quotation but is embedded as the content of a thought, statement, or message, it normally uses the plain form rather than です. For example: "
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "だと伝えたいです。 — I want to say that natto is healthy. The embedded clause ends in だ, while the main sentence is polite because it ends in です."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "です can also appear at the end of two independent clauses joined together. Each clause may have its own politeness level, but the sentence usually sounds more consistent when the earlier clause is plain and the final clause is polite: "
+        },
+        {
+          "type": "word",
+          "text": "健康",
+          "reading": "けんこう",
+          "meaning": "santé",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "は第一だ。だから、"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "人",
+          "reading": "ひと",
+          "meaning": "personne",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "気です。 — Health comes first. That is why natto is popular."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Avoid an abrupt switch from a polite first clause to a plain final clause in the same connected sentence. The final clause strongly influences the overall politeness level."
+        }
+      ]
+    },
+    {
+      "heading": "6. Common mistakes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not use です as the polite form of a verb: "
+        },
+        {
+          "type": "word",
+          "text": "行く",
+          "reading": "いく",
+          "meaning": "aller",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です is incorrect. Use "
+        },
+        {
+          "type": "word",
+          "text": "行きます",
+          "reading": "いきます",
+          "meaning": "aller",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not add です after a past-form verb: 行ったです is not the standard polite form. Use 行きました."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not add な before です: "
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "なです is incorrect. Use "
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です. Keep な when the adjective modifies a noun: "
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "な"
+        },
+        {
+          "type": "word",
+          "text": "食べ物",
+          "reading": "たべもの",
+          "meaning": "food",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not assume です always marks present tense or affirmative meaning. It can follow negative forms and past adjective forms because its main role is politeness."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not use です as an existence verb. Use いる for people and animals, and ある for things."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私",
+          "reading": "わたし",
+          "meaning": "je ; moi",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "学生",
+          "reading": "がくせい",
+          "meaning": "étudiant",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I am a student."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "はい、"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Yes, it is natto. / Here is the natto."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "健康的",
+          "reading": "けんこうてき",
+          "meaning": "healthy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Natto is healthy."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "不味い",
+          "reading": "まずい",
+          "meaning": "unpleasant; unappetizing",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Natto is unpleasant."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "トマト",
+          "reading": "とまと",
+          "meaning": "tomato",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "野菜",
+          "reading": "やさい",
+          "meaning": "vegetable",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。"
+        }
+      ],
+      "translation": "Tomatoes are not vegetables."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "この"
+        },
+        {
+          "type": "word",
+          "text": "トマト",
+          "reading": "とまと",
+          "meaning": "tomato",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新鮮",
+          "reading": "しんせん",
+          "meaning": "fresh",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃないです。"
+        }
+      ],
+      "translation": "This tomato is not fresh."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は不味くないです。"
+        }
+      ],
+      "translation": "Natto is not unpleasant."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "私達",
+          "reading": "わたしたち",
+          "meaning": "we; us",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を"
+        },
+        {
+          "type": "word",
+          "text": "食べない",
+          "reading": "たべない",
+          "meaning": "do not eat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "We do not eat natto."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "昨日",
+          "reading": "きのう",
+          "meaning": "yesterday",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "の"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "美味しかった",
+          "reading": "おいしかった",
+          "meaning": "was delicious",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Yesterday's natto was delicious."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "それは"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "じゃなかったです。"
+        }
+      ],
+      "translation": "That was not natto."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "昨日",
+          "reading": "きのう",
+          "meaning": "yesterday",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "買いに行かなかった",
+          "reading": "かいにいかなかった",
+          "meaning": "did not go and buy",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I did not go to buy it yesterday."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "コウイチは「"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "おいしい",
+          "reading": "おいしい",
+          "meaning": "delicious",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です」と"
+        },
+        {
+          "type": "word",
+          "text": "言いました",
+          "reading": "いいました",
+          "meaning": "said",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。"
+        }
+      ],
+      "translation": "Koichi said, “Natto is delicious.”"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "健康",
+          "reading": "けんこう",
+          "meaning": "santé",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "は第一だ。だから、"
+        },
+        {
+          "type": "word",
+          "text": "納豆",
+          "reading": "なっとう",
+          "meaning": "natto; fermented soybeans",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "人",
+          "reading": "ひと",
+          "meaning": "personne",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "気です。"
+        }
+      ],
+      "translation": "Health comes first, so natto is popular."
+    }
+  ],
+  "quiz": {
+    "legacyQuestion": "納豆は健康的 __ 。",
+    "legacyChoices": [
+      "です",
+      "ます",
+      "あります"
+    ]
+  },
+  "sources": [
+    [
+      "Tofugu — です: Japanese Word for Politeness",
+      "https://www.tofugu.com/japanese-grammar/desu/"
+    ],
+    [
+      "Tae Kim — Japanese grammar guide",
+      "https://guidetojapanese.org/learn/grammar/"
+    ]
+  ]
+}
