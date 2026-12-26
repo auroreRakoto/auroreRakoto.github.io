@@ -38,11 +38,11 @@ const U=[["Unité 0 · Système d’écriture et histoire","Débutant","Trois é
 const LINK=Object.fromEntries(U[1][2].split("|").map((x,i)=>[x,i+1]));
 const lv=['Découvrir l’écriture japonaise','Construire les premières phrases','Décrire, situer et comparer','Verbes et actions','Relier les phrases et comprendre des textes','Nuancer','Argumenter','Japonais écrit','Maîtriser le N2'];
 function link(t,h){const a=el('a',t);a.href=h;return a}
-function units(){const m=/^#unite(\d)$/.exec(location.hash);
-if(!m){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2. Suis les unités dans l’ordre, une leçon par jour.'));const u=el('ul','');U.forEach((x,n)=>{const li=el('li','');li.append(link('Unité '+n+' : '+lv[n]+' ('+x[1]+')','#unite'+n));u.append(li)});out.append(u);return}
+function units(unitNumber){
+if(!Number.isInteger(unitNumber)){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2.'));const u=el('ul','');U.forEach((x,n)=>{const li=el('li','');li.append(link('Unité '+n+' : '+lv[n]+' ('+x[1]+')','#unite'+n));u.append(li)});out.append(u);return}
 if(unitNumber===0){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
-const n=unitNumber,[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]));
-const P=pts.split('|');const K=n===1?LINK:{};
+const n=unitNumber,[t,level,pts]=U[n],o=el('ol','');if(!pts){out.append(el('h1','Unité '+n+' : '+lv[n]),el('p','Unit content not available yet.'));return}out.append(el('h1','Unité '+n+' : '+lv[n]));
+const P=pts.split('|'),K=n===1?LINK:{};
 P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
 function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
 function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
