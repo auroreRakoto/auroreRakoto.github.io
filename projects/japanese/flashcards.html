@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flashcards — Japanese Study</title><link rel="stylesheet" href="/japanese/style.css"><style>#fc{max-width:560px;margin:auto;padding:40px 20px;text-align:center}#fc button,#fc select{font:inherit;padding:10px 16px;margin:6px;cursor:pointer}#big{font-size:56px;margin:30px}</style></head><body><main id="fc"><p><a href="/projects/japanese/">← Japanese Study</a></p><h1>Mes flashcards</h1><select id="lv"><option value="">Tous les niveaux</option><option>N5</option><option>N4</option><option>N3</option><option>N2</option><option>N1</option></select><label><input type="checkbox" id="all"> Revoir aussi les mots retenus</label><p id="info"></p><div id="card"></div></main><script src="/japanese/words.js"></script><script>
+const $=i=>document.getElementById(i);let q=[];
+const level=x=>(DICT[x.word]||[])[2]||'?';
+function start(){const l=load().filter(x=>!$('lv').value||level(x)===$('lv').value);q=l.filter(x=>$('all').checked||(x.box||0)<3).sort((a,b)=>(a.box||0)-(b.box||0));$('info').textContent=l.length+' mot(s), dont '+l.filter(x=>(x.box||0)>=3).length+' retenu(s)';next()}
+function btn(t,f){const b=document.createElement('button');b.textContent=t;b.onclick=f;return b}
+function p(t,id){const e=document.createElement('p');e.textContent=t;if(id)e.id=id;return e}
+function grade(ok){const l=load(),c=q.shift(),x=l.find(y=>y.word===c.word);if(x){x.box=ok?(x.box||0)+1:0;store(l)}if(!ok)q.push(x||c);next()}
+function next(){const c=q[0];if(!c){$('card').replaceChildren(p('Rien à réviser. Survole des mots sur le site pour en ajouter.'));return}const see=btn('Voir la réponse',()=>see.replaceWith(p(c.reading+' : '+c.meaning),btn('À revoir',()=>grade(false)),btn('Je savais',()=>grade(true))));$('card').replaceChildren(p(c.word,'big'),p(level(c)),see)}
+$('lv').onchange=$('all').onchange=start;start();
+</script></body></html>
