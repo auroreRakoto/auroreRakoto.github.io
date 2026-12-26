@@ -9,7 +9,8 @@ const translations = {
         personal: "Personal 🔒",
         about: "About",
         contact: "Contact",
-        soon: "Coming soon"
+        soon: "Coming soon",
+        stories: "Stories"
     },
 
 
@@ -22,7 +23,8 @@ const translations = {
         personal: "Personnel 🔒",
         about: "À propos",
         contact: "Contact",
-        soon: "Bientôt disponible"
+        soon: "Bientôt disponible",
+        stories: "Histoires"
     },
 
 
@@ -35,7 +37,8 @@ const translations = {
         personal: "個人 🔒",
         about: "プロフィール",
         contact: "お問い合わせ",
-        soon: "近日公開"
+        soon: "近日公開",
+        stories: "おはなし"
     },
 
 
@@ -48,7 +51,8 @@ const translations = {
         personal: "개인 🔒",
         about: "소개",
         contact: "연락처",
-        soon: "준비 중"
+        soon: "준비 중",
+        stories: "동화"
     }
 
 };
