@@ -32,7 +32,14 @@ function appendRich(parent,segments){
   var value=segment.value||'';
   if(!active){
    if(isJapaneseOnly(value)){active=true;sentence.push(document.createTextNode(value));}
-   else appendPlain(value);
+   else {
+    var prefixMatch=value.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
+    if(prefixMatch&&/[、。！？]$/.test(prefixMatch[1])){
+     var splitAt=value.lastIndexOf(prefixMatch[1]);
+     appendPlain(value.slice(0,splitAt));
+     active=true;sentence.push(document.createTextNode(prefixMatch[1]));
+    }else appendPlain(value);
+   }
    return;
   }
   var end=value.indexOf('。');
