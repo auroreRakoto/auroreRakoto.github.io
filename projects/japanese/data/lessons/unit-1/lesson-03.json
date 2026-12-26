@@ -2,70 +2,14 @@
   "id": "unit-1-lesson-03",
   "unit": 1,
   "lesson": 3,
-  "title": "Combining は and です",
-  "description": "Build complete polite sentences by combining a topic marked with は and noun or adjective predicates. Distinguish topic, subject, and predicate in statements, negatives, questions, and short conversations.",
+  "title": "Asking questions: か and question words",
+  "description": "Form polite yes/no questions with か, ask open questions with Japanese question words, keep each word in its grammatical position, and preserve the particles that mark its role.",
   "vocabulary": [
     {
-      "text": "私",
-      "reading": "わたし",
-      "meaning": "I; me",
-      "category": "Pronouns",
-      "level": "N5"
-    },
-    {
-      "text": "学生",
-      "reading": "がくせい",
-      "meaning": "student",
-      "category": "People",
-      "level": "N5"
-    },
-    {
-      "text": "先生",
-      "reading": "せんせい",
-      "meaning": "teacher",
-      "category": "People",
-      "level": "N5"
-    },
-    {
-      "text": "町",
-      "reading": "まち",
-      "meaning": "town",
-      "category": "Places",
-      "level": "N5"
-    },
-    {
-      "text": "静か",
-      "reading": "しずか",
-      "meaning": "quiet",
-      "category": "な-adjectives",
-      "level": "N5"
-    },
-    {
-      "text": "新しい",
-      "reading": "あたらしい",
-      "meaning": "new",
-      "category": "い-adjectives",
-      "level": "N5"
-    },
-    {
-      "text": "本",
-      "reading": "ほん",
-      "meaning": "book",
-      "category": "Nouns",
-      "level": "N5"
-    },
-    {
-      "text": "日本語",
-      "reading": "にほんご",
-      "meaning": "Japanese language",
-      "category": "Nouns",
-      "level": "N5"
-    },
-    {
-      "text": "好き",
-      "reading": "すき",
-      "meaning": "liked; fond of",
-      "category": "な-adjectives",
+      "text": "何",
+      "reading": "なに／なん",
+      "meaning": "what",
+      "category": "Question words",
       "level": "N5"
     },
     {
@@ -76,24 +20,108 @@
       "level": "N5"
     },
     {
-      "text": "友達",
-      "reading": "ともだち",
-      "meaning": "friend",
+      "text": "どこ",
+      "reading": "どこ",
+      "meaning": "where",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "いつ",
+      "reading": "いつ",
+      "meaning": "when",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "どれ",
+      "reading": "どれ",
+      "meaning": "which one",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "どの",
+      "reading": "どの",
+      "meaning": "which + noun",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "どう",
+      "reading": "どう",
+      "meaning": "how",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "どうして",
+      "reading": "どうして",
+      "meaning": "why",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "何時",
+      "reading": "なんじ",
+      "meaning": "what time",
+      "category": "Time expressions",
+      "level": "N5"
+    },
+    {
+      "text": "本",
+      "reading": "ほん",
+      "meaning": "book",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "水",
+      "reading": "みず",
+      "meaning": "water",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "食べる",
+      "reading": "たべる",
+      "meaning": "to eat",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "飲む",
+      "reading": "のむ",
+      "meaning": "to drink",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "学校",
+      "reading": "がっこう",
+      "meaning": "school",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "勉強する",
+      "reading": "べんきょうする",
+      "meaning": "to study",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "始まる",
+      "reading": "はじまる",
+      "meaning": "to begin",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "田中さん",
+      "reading": "たなかさん",
+      "meaning": "Mr./Ms. Tanaka",
       "category": "People",
-      "level": "N5"
-    },
-    {
-      "text": "元気",
-      "reading": "げんき",
-      "meaning": "healthy; energetic",
-      "category": "な-adjectives",
-      "level": "N5"
-    },
-    {
-      "text": "忙しい",
-      "reading": "いそがしい",
-      "meaning": "busy",
-      "category": "い-adjectives",
       "level": "N5"
     },
     {
@@ -104,30 +132,57 @@
       "level": "N5"
     },
     {
-      "text": "休み",
-      "reading": "やすみ",
-      "meaning": "day off; rest",
-      "category": "Nouns",
+      "text": "明日",
+      "reading": "あした",
+      "meaning": "tomorrow",
+      "category": "Time expressions",
+      "level": "N5"
+    },
+    {
+      "text": "友達",
+      "reading": "ともだち",
+      "meaning": "friend",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "誰か",
+      "reading": "だれか",
+      "meaning": "someone",
+      "category": "Indefinite words",
+      "level": "N5"
+    },
+    {
+      "text": "何か",
+      "reading": "なにか",
+      "meaning": "something",
+      "category": "Indefinite words",
+      "level": "N5"
+    },
+    {
+      "text": "どこか",
+      "reading": "どこか",
+      "meaning": "somewhere",
+      "category": "Indefinite words",
+      "level": "N5"
+    },
+    {
+      "text": "いつか",
+      "reading": "いつか",
+      "meaning": "sometime; someday",
+      "category": "Indefinite words",
       "level": "N5"
     }
   ],
   "grammar": [
     {
-      "heading": "1. The sentence frame: topic + comment"
+      "heading": "1. The basic yes/no question: sentence + か"
     },
     {
       "content": [
         {
           "type": "text",
-          "value": "A common basic Japanese sentence follows this pattern: topic + は + comment. The topic tells the listener what the sentence is about. The comment gives information about that topic."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "When the comment is a noun or adjective predicate in polite style, it can end in です. は and です do different jobs: は marks the topic; です marks politeness in the predicate."
+          "value": "In polite Japanese, a yes/no question is commonly formed by adding か to the end of a complete polite sentence. Word order stays the same; there is no subject–verb inversion like in English."
         }
       ]
     },
@@ -135,9 +190,9 @@
       "content": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "これ",
+          "reading": "これ",
+          "meaning": "this",
           "level": "N5"
         },
         {
@@ -146,14 +201,55 @@
         },
         {
           "type": "word",
-          "text": "学生",
-          "reading": "がくせい",
-          "meaning": "student",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "book",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "です。 — I am a student."
+          "value": "です。 — This is a book."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "これ",
+          "reading": "これ",
+          "meaning": "this",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "book",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — Is this a book?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "today",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は暑いですか。 — Is it hot today?"
         }
       ]
     },
@@ -161,18 +257,18 @@
       "content": [
         {
           "type": "text",
-          "value": "Do not treat はです as one combined particle or word. The topic marker follows the topic; the predicate comes after it."
+          "value": "The particle か comes after the complete polite predicate, including です or ます. The Japanese full stop 。 is traditionally enough; modern writing also often uses ？."
         }
       ]
     },
     {
-      "heading": "2. Noun predicates"
+      "heading": "2. Question words stay in their grammatical position"
     },
     {
       "content": [
         {
           "type": "text",
-          "value": "With a noun predicate, the basic polite pattern is: topic + は + noun + です."
+          "value": "Japanese question words usually remain where the answer would appear. They do not automatically move to the beginning as English “who,” “what,” or “where” often do."
         }
       ]
     },
@@ -191,33 +287,14 @@
         },
         {
           "type": "word",
-          "text": "先生",
-          "reading": "せんせい",
-          "meaning": "teacher",
+          "text": "どこ",
+          "reading": "どこ",
+          "meaning": "where",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "です。 — Tanaka-san is a teacher."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "The second noun classifies or identifies the topic. Context tells us whether the English translation needs “am,” “is,” or “are.”"
-        }
-      ]
-    },
-    {
-      "heading": "3. な-adjective predicates"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "A な-adjective can be used as the comment after は. Before です, use the adjective stem without な."
+          "value": "にいますか。 — Where is Tanaka-san?"
         }
       ]
     },
@@ -225,44 +302,14 @@
       "content": [
         {
           "type": "word",
-          "text": "この町",
-          "reading": "このまち",
-          "meaning": "this town",
+          "text": "何",
+          "reading": "なに",
+          "meaning": "what",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "静か",
-          "reading": "しずか",
-          "meaning": "quiet",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。 — This town is quiet."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Compare 静かです (is quiet) with 静かな町 (a quiet town). The な appears before a noun, not before です."
-        }
-      ]
-    },
-    {
-      "heading": "4. い-adjective predicates"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "An い-adjective is already able to act as a predicate. Add です to make the statement polite; do not add な."
+          "value": "を食べますか。 — What will you eat?"
         }
       ]
     },
@@ -270,44 +317,14 @@
       "content": [
         {
           "type": "word",
-          "text": "この本",
-          "reading": "このほん",
-          "meaning": "this book",
+          "text": "いつ",
+          "reading": "いつ",
+          "meaning": "when",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "新しい",
-          "reading": "あたらしい",
-          "meaning": "new",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。 — This book is new."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Compare 新しいです (is new) with 新しい本 (a new book). The adjective carries the predicate meaning; です adds politeness."
-        }
-      ]
-    },
-    {
-      "heading": "5. Topic is not always the grammatical subject"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "The word before は is the topic, but it is not automatically the grammatical subject. A sentence can have a topic marked by は and a different subject marked by が."
+          "value": "学校に行きますか。 — When do you go to school?"
         }
       ]
     },
@@ -315,36 +332,14 @@
       "content": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "どこ",
+          "reading": "どこ",
+          "meaning": "where",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "日本語",
-          "reading": "にほんご",
-          "meaning": "Japanese language",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "が"
-        },
-        {
-          "type": "word",
-          "text": "好き",
-          "reading": "すき",
-          "meaning": "liked; fond of",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。 — I like Japanese."
+          "value": "で勉強しますか。 — Where do you study?"
         }
       ]
     },
@@ -352,7 +347,25 @@
       "content": [
         {
           "type": "text",
-          "value": "私 は tells us what the sentence is about. 日本語 が identifies what is liked. 好き behaves as a な-adjective; it is not a verb meaning “to like.”"
+          "value": "Keep the particle that shows the question word's grammatical role: 何を, どこで, どこに, 誰が, and so on."
+        }
+      ]
+    },
+    {
+      "heading": "3. Core question words"
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何",
+          "reading": "なに",
+          "meaning": "what",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "asks about a thing or information: 何を飲みますか。 — What will you drink?"
         }
       ]
     },
@@ -367,18 +380,7 @@
         },
         {
           "type": "text",
-          "value": "が"
-        },
-        {
-          "type": "word",
-          "text": "学生",
-          "reading": "がくせい",
-          "meaning": "student",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "ですか。 — Who is the student?"
+          "value": "asks about a person: 誰が来ますか。 — Who is coming?"
         }
       ]
     },
@@ -386,37 +388,14 @@
       "content": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "どこ",
+          "reading": "どこ",
+          "meaning": "where",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "が学生"
-        },
-        {
-          "type": "text",
-          "value": "です。 — I am the one who is the student."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Compare this answer with 私は学生です: が identifies who the student is; は presents “me” as the topic."
-        }
-      ]
-    },
-    {
-      "heading": "6. Negative, past, and question forms"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "The topic + predicate frame stays the same when the predicate changes form. Reuse the forms of です from Lesson 1."
+          "value": "asks about a place: 学校はどこですか。 — Where is the school?"
         }
       ]
     },
@@ -424,18 +403,14 @@
       "content": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "いつ",
+          "reading": "いつ",
+          "meaning": "when",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は学生"
-        },
-        {
-          "type": "text",
-          "value": "じゃないです。 — I am not a student."
+          "value": "asks about a time: いつ始まりますか。 — When does it start?"
         }
       ]
     },
@@ -443,18 +418,14 @@
       "content": [
         {
           "type": "word",
-          "text": "この町",
-          "reading": "このまち",
-          "meaning": "this town",
+          "text": "どれ",
+          "reading": "どれ",
+          "meaning": "which one",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は静か"
-        },
-        {
-          "type": "text",
-          "value": "でした。 — This town was quiet."
+          "value": "asks which item among several: どれが田中さんの本ですか。 — Which one is Tanaka-san's book?"
         }
       ]
     },
@@ -462,14 +433,14 @@
       "content": [
         {
           "type": "word",
-          "text": "この本",
-          "reading": "このほん",
-          "meaning": "this book",
+          "text": "どの",
+          "reading": "どの",
+          "meaning": "which + noun",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は新しくないです。 — This book is not new."
+          "value": "must come directly before a noun: どの本ですか。 — Which book is it?"
         }
       ]
     },
@@ -477,18 +448,85 @@
       "content": [
         {
           "type": "word",
-          "text": "今日",
-          "reading": "きょう",
-          "meaning": "today",
+          "text": "どう",
+          "reading": "どう",
+          "meaning": "how",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は休み"
+          "value": "asks about a state or manner: 日本語はどうですか。 — How is Japanese?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "どうして",
+          "reading": "どうして",
+          "meaning": "why",
+          "level": "N5"
         },
         {
           "type": "text",
-          "value": "ですか。 — Is today a day off?"
+          "value": "asks for a reason: どうして学校に行きませんか。 — Why aren't you going to school?"
+        }
+      ]
+    },
+    {
+      "heading": "4. 何: なに or なん?"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "何 has two common readings, なに and なん. The reading depends on the expression and the sound that follows; it is not safe to memorize one reading for every situation."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何",
+          "reading": "なに",
+          "meaning": "what",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を食べますか。 — What will you eat? Here, 何 is read なに."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何",
+          "reading": "なん",
+          "meaning": "what",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — What is it? Here, 何 is read なん."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何時",
+          "reading": "なんじ",
+          "meaning": "what time",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — What time is it?"
         }
       ]
     },
@@ -496,61 +534,48 @@
       "content": [
         {
           "type": "text",
-          "value": "For a polite yes/no question, add か after the complete polite predicate. Lesson 4 studies questions in detail."
+          "value": "As a useful beginner tendency, 何 is often read なん before です, だ, で, and counters such as 時, while なに appears in expressions such as 何を. Learn common combinations as vocabulary; the reading is not governed by one exception-free rule."
         }
       ]
     },
     {
-      "heading": "7. Omit a topic when it is already clear"
+      "heading": "5. Question words and は / が"
     },
     {
       "content": [
         {
           "type": "text",
-          "value": "Japanese speakers often leave out a topic when the conversation already makes it clear. Do not repeat 私は in every sentence just because English uses “I.”"
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "A: 学生ですか。 — Are you a student?"
+          "value": "When a question word itself asks for unknown information, it is usually not marked directly with は. Use the particle required by its role; が is common when asking who or what performs an action."
         }
       ]
     },
     {
       "content": [
         {
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
+        {
           "type": "text",
-          "value": "B: はい、学生です。 — Yes, I am. The topic 私 is understood from the conversation."
+          "value": "が来ますか。 — Who is coming?"
         }
       ]
     },
     {
       "content": [
         {
-          "type": "text",
-          "value": "A: 今日、忙しいですか。 — Are you busy today?"
-        }
-      ]
-    },
-    {
-      "content": [
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
         {
           "type": "text",
-          "value": "B: いいえ、忙しくないです。 — No, I am not busy."
-        }
-      ]
-    },
-    {
-      "heading": "8. Common mistakes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Do not translate は as “is.” は marks the topic; です belongs to the predicate."
+          "value": "を待っていますか。 — Whom are you waiting for?"
         }
       ]
     },
@@ -558,7 +583,22 @@
       "content": [
         {
           "type": "text",
-          "value": "• Do not add な before です after a な-adjective: 静かなです is incorrect. Use 静かです."
+          "value": "A known topic can still be marked with は in a question that contains a question word:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "田中さん",
+          "reading": "たなかさん",
+          "meaning": "Mr./Ms. Tanaka",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "はどこにいますか。 — Where is Tanaka-san?"
         }
       ]
     },
@@ -566,7 +606,33 @@
       "content": [
         {
           "type": "text",
-          "value": "• Do not add な before です after an い-adjective: 新しいなです is incorrect. Use 新しいです."
+          "value": "Here, 田中さん is already the topic; どこ asks for the unknown location. Question words can appear in a は sentence when は marks a different, known topic."
+        }
+      ]
+    },
+    {
+      "heading": "6. か in polite questions and casual speech"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Adding か after a polite sentence is a standard way to ask a question:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "水",
+          "reading": "みず",
+          "meaning": "water",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を飲みますか。 — Would you like to drink water?"
         }
       ]
     },
@@ -574,7 +640,22 @@
       "content": [
         {
           "type": "text",
-          "value": "• Do not assume the topic marked by は must be the grammatical subject."
+          "value": "In casual conversation, a question can often be made with rising intonation and no か:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "行く",
+          "reading": "いく",
+          "meaning": "to go",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "？ — Are you going?"
         }
       ]
     },
@@ -582,7 +663,150 @@
       "content": [
         {
           "type": "text",
-          "value": "• Do not repeat an obvious topic in every sentence; omission is normal when context is clear."
+          "value": "A sentence-final か after a plain-form verb can sound direct or masculine in some contexts. Learn the polite ですか / ますか pattern first; casual questions depend on context and intonation."
+        }
+      ]
+    },
+    {
+      "heading": "7. Short answers"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Japanese answers often omit information that is already clear. You do not need to repeat the whole question."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A: コーヒーを飲みますか。 — Do you drink coffee?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "B: はい、飲みます。 — Yes, I do."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "B: いいえ、飲みません。 — No, I do not."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A: どこで勉強しますか。 — Where do you study?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "B: 学校で勉強します。 — I study at school."
+        }
+      ]
+    },
+    {
+      "heading": "8. Question word + か: an introduction to indefinite words"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "When か is attached to a question word, it can create an indefinite expression: 誰か (someone), 何か (something), どこか (somewhere), いつか (sometime). These are not direct questions."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "誰か",
+          "reading": "だれか",
+          "meaning": "someone",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "がいます。 — Someone is here."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何か",
+          "reading": "なにか",
+          "meaning": "something",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を食べます。 — I will eat something."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "This is an introduction to recognize the pattern. More combinations with か and も will be studied later."
+        }
+      ]
+    },
+    {
+      "heading": "9. Common mistakes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not move the verb to the beginning to form a question. Keep Japanese word order and add か."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not remove を, に, で, or が just because a question word is present."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not put は directly after 誰 or 何 when that word is the unknown focus."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not confuse どれ (which one) with どの + noun (which + noun)."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not assume 何 is always read なに or always read なん; learn common combinations."
         }
       ]
     },
@@ -593,7 +817,7 @@
       "content": [
         {
           "type": "text",
-          "value": "• Noun + は + noun + です"
+          "value": "• Polite yes/no question: complete polite sentence + か"
         }
       ]
     },
@@ -601,7 +825,7 @@
       "content": [
         {
           "type": "text",
-          "value": "• Noun + は + な-adjective stem + です"
+          "value": "• Question word + particle + predicate: 何を食べますか / どこで勉強しますか"
         }
       ]
     },
@@ -609,7 +833,7 @@
       "content": [
         {
           "type": "text",
-          "value": "• Noun + は + い-adjective + です"
+          "value": "• どの + noun"
         }
       ]
     },
@@ -617,15 +841,7 @@
       "content": [
         {
           "type": "text",
-          "value": "• Topic + は + subject / object marked by another particle + predicate"
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Polite question: complete polite sentence + か"
+          "value": "• Question word + か → 誰か / 何か / どこか / いつか"
         }
       ]
     }
@@ -635,9 +851,9 @@
       "japanese": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "これ",
+          "reading": "これ",
+          "meaning": "this",
           "level": "N5"
         },
         {
@@ -646,17 +862,17 @@
         },
         {
           "type": "word",
-          "text": "学生",
-          "reading": "がくせい",
-          "meaning": "student",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "book",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "です。"
+          "value": "ですか。"
         }
       ],
-      "translation": "I am a student."
+      "translation": "Is this a book?"
     },
     {
       "japanese": [
@@ -669,180 +885,58 @@
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "先生",
-          "reading": "せんせい",
-          "meaning": "teacher",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。"
+          "value": "はどこにいますか。"
         }
       ],
-      "translation": "Tanaka-san is a teacher."
+      "translation": "Where is Tanaka-san?"
     },
     {
       "japanese": [
         {
           "type": "word",
-          "text": "この町",
-          "reading": "このまち",
-          "meaning": "this town",
+          "text": "何",
+          "reading": "なに",
+          "meaning": "what",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "静か",
-          "reading": "しずか",
-          "meaning": "quiet",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。"
+          "value": "を食べますか。"
         }
       ],
-      "translation": "This town is quiet."
+      "translation": "What will you eat?"
     },
     {
       "japanese": [
         {
           "type": "word",
-          "text": "この本",
-          "reading": "このほん",
-          "meaning": "this book",
+          "text": "いつ",
+          "reading": "いつ",
+          "meaning": "when",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "新しい",
-          "reading": "あたらしい",
-          "meaning": "new",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。"
+          "value": "学校に行きますか。"
         }
       ],
-      "translation": "This book is new."
+      "translation": "When do you go to school?"
     },
     {
       "japanese": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "どこ",
+          "reading": "どこ",
+          "meaning": "where",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "日本語",
-          "reading": "にほんご",
-          "meaning": "Japanese language",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "が"
-        },
-        {
-          "type": "word",
-          "text": "好き",
-          "reading": "すき",
-          "meaning": "liked; fond of",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。"
+          "value": "で勉強しますか。"
         }
       ],
-      "translation": "I like Japanese."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "今日",
-          "reading": "きょう",
-          "meaning": "today",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は"
-        },
-        {
-          "type": "word",
-          "text": "休み",
-          "reading": "やすみ",
-          "meaning": "day off",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "ですか。"
-        }
-      ],
-      "translation": "Is today a day off?"
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は学生"
-        },
-        {
-          "type": "text",
-          "value": "じゃないです。"
-        }
-      ],
-      "translation": "I am not a student."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "この町",
-          "reading": "このまち",
-          "meaning": "this town",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は静か"
-        },
-        {
-          "type": "text",
-          "value": "でした。"
-        }
-      ],
-      "translation": "This town was quiet."
+      "translation": "Where do you study?"
     },
     {
       "japanese": [
@@ -855,87 +949,139 @@
         },
         {
           "type": "text",
-          "value": "が学生"
+          "value": "が来ますか。"
+        }
+      ],
+      "translation": "Who is coming?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "何時",
+          "reading": "なんじ",
+          "meaning": "what time",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に始まりますか。"
+        }
+      ],
+      "translation": "What time does it start?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "どの",
+          "reading": "どの",
+          "meaning": "which",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "book",
+          "level": "N5"
         },
         {
           "type": "text",
           "value": "ですか。"
         }
       ],
-      "translation": "Who is the student?"
+      "translation": "Which book is it?"
     },
     {
       "japanese": [
         {
           "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "I; me",
+          "text": "どうして",
+          "reading": "どうして",
+          "meaning": "why",
           "level": "N5"
         },
         {
           "type": "text",
-          "value": "が学生"
+          "value": "学校に行きませんか。"
+        }
+      ],
+      "translation": "Why aren't you going to school?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "何か",
+          "reading": "なにか",
+          "meaning": "something",
+          "level": "N5"
         },
         {
           "type": "text",
-          "value": "です。"
+          "value": "を食べます。"
         }
       ],
-      "translation": "I am the one who is the student."
+      "translation": "I will eat something."
     }
   ],
   "quiz": {
-    "legacyQuestion": "この町 __ 静か __ 。",
+    "legacyQuestion": "これは本です __ 。",
     "legacyChoices": [
-      "は／です",
-      "が／ます",
-      "を／です"
+      "か",
+      "を",
+      "が"
     ]
   },
   "sources": [
     [
-      "Tofugu — Particle は: Topic Marker",
+      "Tofugu — Particle か: A Marker of the Unknown",
+      "https://www.tofugu.com/japanese-grammar/particle-ka/"
+    ],
+    [
+      "Tofugu — Japanese Question Words",
+      "https://www.tofugu.com/japanese-grammar/question-words/"
+    ],
+    [
+      "Tofugu — Particle は: Question Words",
       "https://www.tofugu.com/japanese-grammar/particle-wa/"
-    ],
-    [
-      "Tofugu — です: Politeness and predicates",
-      "https://www.tofugu.com/japanese-grammar/desu/"
-    ],
-    [
-      "Japanese Introductory 1 — XはYです",
-      "https://oercollective.caul.edu.au/japanese/open/download?type=pdf#page=60"
     ]
   ],
   "words": {
-    "私": {
-      "reading": "わたし",
-      "meaning": "je ; moi",
-      "level": "N5"
-    },
-    "学生": {
-      "reading": "がくせい",
-      "meaning": "étudiant",
-      "level": "N5"
-    },
-    "静か": {
-      "reading": "しずか",
-      "meaning": "calme",
-      "level": "N4"
-    },
     "本": {
       "reading": "ほん",
       "meaning": "livre",
       "level": "N5"
     },
-    "新しい": {
-      "reading": "あたらしい",
-      "meaning": "nouveau",
+    "何": {
+      "reading": "なに・なん",
+      "meaning": "quoi",
       "level": "N5"
     },
-    "行きます": {
-      "reading": "いきます",
+    "勉強": {
+      "reading": "べんきょう",
+      "meaning": "étude",
+      "level": "N5"
+    },
+    "行く": {
+      "reading": "いく",
       "meaning": "aller",
+      "level": "N5"
+    },
+    "飲みます": {
+      "reading": "のみます",
+      "meaning": "boire",
+      "level": "N3"
+    },
+    "飲みません": {
+      "reading": "のみません",
+      "meaning": "ne pas boire",
+      "level": "N3"
+    },
+    "時": {
+      "reading": "じ",
+      "meaning": "heure ; o'clock",
       "level": "N3"
     }
   }

@@ -2,54 +2,63 @@
   "id": "unit-1-lesson-08",
   "unit": 1,
   "lesson": 8,
-  "title": "Décrire : adjectifs en い et en な",
-  "description": "Former un groupe nominal et un prédicat avec les deux familles d'adjectifs ; apprendre leurs différences de conjugaison.",
+  "title": "Exprimer l'existence : いる et ある",
+  "description": "Dire qu'une personne, un animal ou une chose existe/se trouve quelque part ; choisir le verbe selon le type d'entité.",
   "vocabulary": [
-    {"text": "高い", "reading": "たかい", "meaning": "cher ; élevé", "category": "Words"},
-    {"text": "新しい", "reading": "あたらしい", "meaning": "nouveau", "category": "Words"},
-    {"text": "静か", "reading": "しずか", "meaning": "calme", "category": "Words"},
-    {"text": "便利", "reading": "べんり", "meaning": "pratique", "category": "Words"}
+    {"text": "犬", "reading": "いぬ", "meaning": "chien", "category": "Words"},
+    {"text": "机", "reading": "つくえ", "meaning": "bureau ; table", "category": "Words"},
+    {"text": "部屋", "reading": "へや", "meaning": "pièce ; chambre", "category": "Words"},
+    {"text": "公園", "reading": "こうえん", "meaning": "parc", "category": "Words"}
   ],
   "grammar": [
-    {"heading": "1. Deux familles d'adjectifs"},
+    {"heading": "1. Deux verbes pour dire qu'une chose se trouve quelque part"},
     {
-      "content": "Le japonais distingue notamment les adjectifs en い et les adjectifs en な. Les deux peuvent décrire un nom et former le prédicat d'une phrase, mais leur conjugaison n'est pas la même."
+      "content": "いる et ある expriment l'existence ou la présence. Dans la distinction de base, いる s'emploie pour les personnes et les animaux ; ある pour les objets, les lieux, les événements et les choses considérées comme non animées."
     },
-    {"heading": "2. Les adjectifs en い"},
     {
-      "content": "Devant un nom, ils se placent directement : [新しい][本] (un livre neuf). En fin de phrase : [本]は[新しい]です (le livre est neuf). Pour le négatif, remplace le い final par くない : 新しくないです. Pour le passé, remplace-le par かった : 新しかったです. Au passé négatif : 新しくなかったです."
+      "content": [
+        {
+          "type": "text",
+          "value": "La structure fréquente est : [lieu] に [entité] が います／あります. Le lieu est marqué par に ; l'entité dont on constate la présence est marquée par が."
+        }
+      ]
     },
-    {"content": "Attention : いい (bien) devient よくない, よかった, よくなかった. Il ne suit pas le modèle avec い conservé."},
-    {"heading": "3. Les adjectifs en な"},
+    {"heading": "2. いる : personnes et animaux"},
+    {"content": "部屋に犬がいます。 — Il y a un chien dans la pièce."},
+    {"content": "[公園]に子どもがいます。 — Il y a des enfants dans le parc."},
+    {"content": "Forme polie : います. Négatif : いません. Passé : いました."},
+    {"heading": "3. ある : objets et choses"},
+    {"content": "机の上に[本]があります。 — Il y a un livre sur le bureau."},
+    {"content": "[駅]の近くに銀行があります。 — Il y a une banque près de la gare."},
+    {"content": "Forme polie : あります. Négatif : ありません. Passé : ありました."},
+    {"heading": "4. Poser la question"},
     {
-      "content": "Devant un nom, ajoute な : [静か]な町 (une ville calme), 便利なアプリ (une application pratique). En fin de phrase, pas de な : 町は[静か]です. Au négatif : [静か]じゃありません ; au passé : [静か]でした."
+      "content": "[猫]はどこにいますか。 — Où est le chat ? / 鍵はどこにありますか。 — Où sont les clés ? Ici, は présente l'entité comme thème, puis に indique l'endroit recherché."
     },
-    {"heading": "4. です n'a pas le même rôle selon le mot"},
+    {"heading": "5. La distinction est sémantique"},
     {
-      "content": "Avec un adjectif en い, on garde l'adjectif complet et on ajoute です pour la politesse : 高いです. On ne dit pas 高いなです. Avec un adjectif en な, le な disparaît en fin de phrase : 便利です, mais reste devant le nom : 便利な店."
+      "content": "La règle « vivant = いる, inanimé = ある » est un bon repère pour débuter, mais elle dépend de la façon dont le locuteur conceptualise l'entité. Ne la transforme pas en règle fondée uniquement sur la capacité physique de bouger."
     },
-    {"heading": "5. Comparer les formes"},
-    {"content": "高い[本]です。 — C'est un livre cher. / [本]は高くないです。 — Le livre n'est pas cher."},
-    {"content": "[静か]な場所です。 — C'est un endroit calme. / ここは[静か]じゃありません。 — Ici, ce n'est pas calme."},
     {"heading": "Erreurs fréquentes"},
-    {"content": "• Conjuguer [静か] comme un adjectif en い : [静か]くない est incorrect dans le japonais standard."},
-    {"content": "• Garder な devant です : [静か]なです est incorrect ; on dit [静か]です."},
-    {"content": "• Oublier l'irrégularité de いい : よくない, pas いくない."}
+    {
+      "content": "• Employer です pour dire qu'un objet se trouve dans une pièce : 机の上に[本]です ne signifie pas « il y a un livre sur le bureau ». Il faut あります."
+    },
+    {"content": "• Inverser le lieu et l'entité : la construction de base est lieu に entité が verbe."},
+    {
+      "content": "• Confondre いる (exister / se trouver) et ている (état résultant ou action en cours), qui sera étudié plus tard."
+    }
   ],
   "examples": [
-    {"japanese": "高い[本]です。", "translation": "C'est un livre cher."},
-    {"japanese": "この[本]は[新しい]です。", "translation": "Ce livre est neuf."},
-    {"japanese": "[静か]な町です。", "translation": "C'est une ville calme."},
-    {"japanese": "この町は便利です。", "translation": "Cette ville est pratique."}
+    {"japanese": "部屋に犬がいます。", "translation": "Il y a un chien dans la pièce."},
+    {"japanese": "机の上に[本]があります。", "translation": "Il y a un livre sur le bureau."},
+    {"japanese": "[公園]に子どもがいます。", "translation": "Il y a des enfants dans le parc."}
   ],
-  "quiz": {"legacyQuestion": "静か __ 町です。", "legacyChoices": ["な", "い", "の"]},
-  "sources": [
-    ["Tofugu — adjectifs en い", "https://www.tofugu.com/japanese-grammar/i-adjective/"],
-    ["Tofugu — adjectifs en な", "https://www.tofugu.com/japanese-grammar/na-adjective/"]
-  ],
+  "quiz": {"legacyQuestion": "部屋に犬が __ 。", "legacyChoices": ["います", "あります", "です"]},
+  "sources": [["Tofugu — いる et ある", "https://www.tofugu.com/japanese-grammar/iru-aru/"]],
   "words": {
-    "新しい": {"reading": "あたらしい", "meaning": "nouveau", "level": "N5"},
+    "公園": {"reading": "こうえん", "meaning": "parc", "level": "N3"},
     "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
-    "静か": {"reading": "しずか", "meaning": "calme", "level": "N4"}
+    "駅": {"reading": "えき", "meaning": "gare", "level": "N5"},
+    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"}
   }
 }

@@ -2,63 +2,76 @@
   "id": "unit-1-lesson-09",
   "unit": 1,
   "lesson": 9,
-  "title": "Exprimer l'existence : いる et ある",
-  "description": "Dire qu'une personne, un animal ou une chose existe/se trouve quelque part ; choisir le verbe selon le type d'entité.",
+  "title": "Nombres, dates et heures",
+  "description": "Lire les nombres usuels, construire une date ou une heure et savoir quand に est naturel — et quand il ne l'est pas.",
   "vocabulary": [
-    {"text": "犬", "reading": "いぬ", "meaning": "chien", "category": "Words"},
-    {"text": "机", "reading": "つくえ", "meaning": "bureau ; table", "category": "Words"},
-    {"text": "部屋", "reading": "へや", "meaning": "pièce ; chambre", "category": "Words"},
-    {"text": "公園", "reading": "こうえん", "meaning": "parc", "category": "Words"}
+    {"text": "一時", "reading": "いちじ", "meaning": "une heure", "category": "Words"},
+    {"text": "月曜日", "reading": "げつようび", "meaning": "lundi", "category": "Words"},
+    {"text": "今日", "reading": "きょう", "meaning": "aujourd'hui", "category": "Words"},
+    {"text": "毎日", "reading": "まいにち", "meaning": "tous les jours", "category": "Words"}
   ],
   "grammar": [
-    {"heading": "1. Deux verbes pour dire qu'une chose se trouve quelque part"},
+    {"heading": "1. Lire l'heure"},
     {
-      "content": "いる et ある expriment l'existence ou la présence. Dans la distinction de base, いる s'emploie pour les personnes et les animaux ; ある pour les objets, les lieux, les événements et les choses considérées comme non animées."
+      "content": "Les heures se construisent avec un nombre suivi de [時] (じ) : 一[時] (いちじ), 三[時] (さんじ), 七[時] (しちじ), 九[時] (くじ). Les minutes se construisent avec 分, dont la lecture varie selon le nombre : 一分 (いっぷん), 三分 (さんぷん), 五分 (ごふん), 十分 (じゅっぷん). Apprends les formes fréquentes comme des unités."
+    },
+    {"content": "[何][時]ですか。 — Quelle heure est-il ? / 三[時]です。 — Il est trois heures."},
+    {"heading": "2. Marquer une heure précise"},
+    {
+      "content": "七[時]に[起きます]。 — Je me lève à sept heures. に marque le moment précis auquel l'action se produit. Pour une durée, on utilise d'autres constructions : 三[時間][勉強]します (j'étudie pendant trois heures)."
+    },
+    {"heading": "3. Jours, mois et dates"},
+    {
+      "content": "Les jours de la semaine se terminent par 曜[日] : [月]曜[日] (lundi), [火]曜[日] (mardi), [水]曜[日] (mercredi), [木]曜[日] (jeudi), 金曜[日] (vendredi), 土曜[日] (samedi), [日]曜[日] (dimanche). Les mois se forment avec le nombre + [月] (がつ), avec quelques lectures particulières comme 四[月] (しがつ), 七[月] (しちがつ), 九[月] (くがつ)."
     },
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "La structure fréquente est : [lieu] に [entité] が います／あります. Le lieu est marqué par に ; l'entité dont on constate la présence est marquée par が."
-        }
-      ]
+      "content": "Les jours du mois ont plusieurs lectures irrégulières à mémoriser : [一日] (ついたち), 二[日] (ふつか), 三[日] (みっか), quatre jours / le 4 (よっか), etc. Ne déduis pas toutes les lectures à partir du nombre seul."
     },
-    {"heading": "2. いる : personnes et animaux"},
-    {"content": "部屋に犬がいます。 — Il y a un chien dans la pièce."},
-    {"content": "[公園]に子どもがいます。 — Il y a des enfants dans le parc."},
-    {"content": "Forme polie : います. Négatif : いません. Passé : いました."},
-    {"heading": "3. ある : objets et choses"},
-    {"content": "机の上に[本]があります。 — Il y a un livre sur le bureau."},
-    {"content": "[駅]の近くに銀行があります。 — Il y a une banque près de la gare."},
-    {"content": "Forme polie : あります. Négatif : ありません. Passé : ありました."},
-    {"heading": "4. Poser la question"},
+    {"heading": "4. Quand utiliser に ?"},
     {
-      "content": "[猫]はどこにいますか。 — Où est le chat ? / 鍵はどこにありますか。 — Où sont les clés ? Ici, は présente l'entité comme thème, puis に indique l'endroit recherché."
+      "content": "[月]曜[日]に会います (je te retrouve lundi) : に est naturel pour un jour précis. 明[日]会います (je te retrouve demain), [今日][勉強]します (j'étudie aujourd'hui), [毎日][練習]します (je m'entraîne tous les jours) : les expressions relatives ou de fréquence n'ont généralement pas besoin de に."
     },
-    {"heading": "5. La distinction est sémantique"},
+    {"heading": "5. Compter les objets"},
     {
-      "content": "La règle « vivant = いる, inanimé = ある » est un bon repère pour débuter, mais elle dépend de la façon dont le locuteur conceptualise l'entité. Ne la transforme pas en règle fondée uniquement sur la capacité physique de bouger."
+      "content": "Le japonais utilise des compteurs qui dépendent de la catégorie : [人] pour les personnes (一[人] ひとり, 二[人] ふたり), [本] pour les objets longs et cylindriques, 枚 pour les objets plats, 個 pour de nombreux petits objets. La série native ひとつ, ふたつ, みっつ… sert aussi à compter des objets de manière générale dans plusieurs contextes."
     },
     {"heading": "Erreurs fréquentes"},
+    {"content": "• Dire 七[時]で[起きます] pour « à sept heures » : le moment précis se marque avec に."},
+    {"content": "• Ajouter に systématiquement après [今日], 明[日] ou [毎日]."},
     {
-      "content": "• Employer です pour dire qu'un objet se trouve dans une pièce : 机の上に[本]です ne signifie pas « il y a un livre sur le bureau ». Il faut あります."
-    },
-    {"content": "• Inverser le lieu et l'entité : la construction de base est lieu に entité が verbe."},
-    {
-      "content": "• Confondre いる (exister / se trouver) et ている (état résultant ou action en cours), qui sera étudié plus tard."
+      "content": "• Lire les dates comme une simple suite nombre + [日] : plusieurs jours du mois ont une lecture spéciale."
     }
   ],
   "examples": [
-    {"japanese": "部屋に犬がいます。", "translation": "Il y a un chien dans la pièce."},
-    {"japanese": "机の上に[本]があります。", "translation": "Il y a un livre sur le bureau."},
-    {"japanese": "[公園]に子どもがいます。", "translation": "Il y a des enfants dans le parc."}
+    {"japanese": "[会議]は三[時]に始まります。", "translation": "La réunion commence à trois heures."},
+    {"japanese": "[月]曜[日]に[日本]語を[勉強]します。", "translation": "J'étudie le japonais lundi."},
+    {"japanese": "明[日]、[学校]へ[行きます]。", "translation": "Demain, je vais à l'école."}
   ],
-  "quiz": {"legacyQuestion": "部屋に犬が __ 。", "legacyChoices": ["います", "あります", "です"]},
-  "sources": [["Tofugu — いる et ある", "https://www.tofugu.com/japanese-grammar/iru-aru/"]],
+  "quiz": {"legacyQuestion": "三時 __ 始まります。", "legacyChoices": ["に", "で", "を"]},
+  "sources": [
+    ["Japan Society — particules et temps précis", "https://www.youtube.com/watch?v=Lo5_5k7EPIM"],
+    ["Tofugu — に", "https://www.tofugu.com/japanese-grammar/particle-ni/"]
+  ],
   "words": {
-    "公園": {"reading": "こうえん", "meaning": "parc", "level": "N3"},
+    "時": {"reading": "じ", "meaning": "heure ; o'clock", "level": "N3"},
+    "何": {"reading": "なに・なん", "meaning": "quoi", "level": "N5"},
+    "起きます": {"reading": "おきます", "meaning": "se lever", "level": "N3"},
+    "時間": {"reading": "じかん", "meaning": "temps / heure", "level": "N5"},
+    "勉強": {"reading": "べんきょう", "meaning": "étude", "level": "N5"},
+    "日": {"reading": "ひ", "meaning": "soleil / jour", "level": "N5"},
+    "月": {"reading": "つき", "meaning": "lune / mois", "level": "N5"},
+    "火": {"reading": "ひ", "meaning": "feu", "level": "N5"},
+    "水": {"reading": "みず", "meaning": "eau", "level": "N5"},
+    "木": {"reading": "き", "meaning": "arbre", "level": "N5"},
+    "一日": {"reading": "いちにち", "meaning": "une journée", "level": "N3"},
+    "今日": {"reading": "きょう", "meaning": "aujourd'hui", "level": "N5"},
+    "毎日": {"reading": "まいにち", "meaning": "tous les jours", "level": "N5"},
+    "練習": {"reading": "れんしゅう", "meaning": "entraînement", "level": "N3"},
+    "人": {"reading": "ひと", "meaning": "personne", "level": "N5"},
     "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
-    "駅": {"reading": "えき", "meaning": "gare", "level": "N5"},
-    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"}
+    "会議": {"reading": "かいぎ", "meaning": "réunion", "level": "N4"},
+    "日本": {"reading": "にほん", "meaning": "Japon", "level": "N3"},
+    "学校": {"reading": "がっこう", "meaning": "école", "level": "N5"},
+    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"}
   }
 }

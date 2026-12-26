@@ -2,71 +2,68 @@
   "id": "unit-1-lesson-06",
   "unit": 1,
   "lesson": 6,
-  "title": "Situer une action : に, で et へ",
-  "description": "Distinguer destination, direction, lieu d'une action, lieu d'existence et moment précis : ces particules ne sont pas interchangeables.",
+  "title": "Distinguer が, も, の et と",
+  "description": "Comprendre quatre particules fréquentes : sujet/focus, ajout, relation entre noms et énumération ou accompagnement.",
   "vocabulary": [
-    {"text": "学校", "reading": "がっこう", "meaning": "école", "category": "Words"},
-    {"text": "図書館", "reading": "としょかん", "meaning": "bibliothèque", "category": "Words"},
-    {"text": "行く", "reading": "いく", "meaning": "aller", "category": "Words"},
-    {"text": "勉強する", "reading": "べんきょうする", "meaning": "étudier", "category": "Words"}
+    {"text": "猫", "reading": "ねこ", "meaning": "chat", "category": "Words"},
+    {"text": "友達", "reading": "ともだち", "meaning": "ami·e", "category": "Words"},
+    {"text": "日本語", "reading": "にほんご", "meaning": "japonais (langue)", "category": "Words"},
+    {"text": "映画", "reading": "えいが", "meaning": "film", "category": "Words"}
   ],
   "grammar": [
-    {"heading": "1. Trois questions différentes"},
+    {"heading": "1. が : identifier le sujet"},
     {
-      "content": "に peut marquer un point d'arrivée, un lieu où quelque chose existe, un destinataire ou un moment précis. へ marque une direction vers laquelle on se dirige. で marque notamment le lieu où une action se déroule ou le moyen utilisé."
+      "content": "が marque le sujet grammatical dans de nombreuses constructions. Il apparaît notamment quand on introduit une information nouvelle, quand on répond à « qui ? / qu'est-ce qui ? », et avec certains prédicats comme [好き], 上手, 分かる ou いる／ある."
     },
     {
-      "content": "Destination : [学校]に[行きます]. Direction : [学校]へ[行きます]. Les deux sont souvent possibles avec [行く], mais に présente plus directement le point d'arrivée, tandis que へ met l'accent sur la direction."
+      "content": "誰が来ますか。 — Qui vient ? 田中さんが来ます。 — C'est Tanaka qui vient. が met ici l'identité de la personne au premier plan."
     },
-    {"heading": "2. Le lieu de l'action : で"},
+    {"heading": "2. は et が : thème contre identification"},
     {
-      "content": "[図書館]で[本]を[読みます]。 — Je lis un livre à la bibliothèque. La lecture se déroule à la bibliothèque : c'est le lieu de l'action, donc で."
+      "content": "[私]はコーヒーが[好き]です。 — Moi, j'aime le café. [私]は est le thème de la phrase ; コーヒーが est ce qui est apprécié. Cette phrase montre pourquoi il serait trompeur de dire que は marque toujours le sujet."
     },
-    {"content": "バスで[行きます]。 — J'y vais en bus. で peut aussi indiquer le moyen ou l'instrument."},
-    {"heading": "3. Le lieu d'existence : に"},
+    {"heading": "3. も : aussi"},
     {
-      "content": "部屋に[猫]がいます。 — Il y a un chat dans la pièce. Ici, on localise l'existence du chat ; ce n'est pas une action effectuée dans la pièce."
+      "content": "も remplace souvent は ou が lorsqu'on ajoute un élément à un ensemble : [私]も[学生]です (moi aussi, je suis étudiante). Selon la structure, il peut remplacer une autre particule ou se combiner avec certaines d'entre elles : [私]にも分かります (moi aussi, je comprends)."
     },
-    {"heading": "4. Le temps : に"},
+    {"heading": "4. の : relier des noms"},
     {
-      "content": "七[時]に[起きます]。 — Je me lève à sept heures. に marque un moment précis. En revanche, les expressions relatives comme [今日] (aujourd'hui), 明[日] (demain) ou [毎日] (tous les jours) ne prennent généralement pas に dans leur emploi temporel courant : 明[日][行きます]."
+      "content": "の relie deux noms. Il peut exprimer la possession, l'appartenance, l'origine ou une relation plus générale : [私]の[本] (mon livre), [日本]語の[先生] (professeur de japonais), 東京の大[学] (université de Tokyo). Le lien exact se comprend avec le contexte."
     },
-    {"heading": "5. Comment choisir ?"},
+    {"heading": "5. と : énumérer ou accompagner"},
     {
-      "content": "Pose-toi la question : « Où l'action se passe-t-elle ? » → で. « Où se trouve quelqu'un / quelque chose ? » → に. « Où va-t-on ? » → に ou へ selon la nuance. « À quel moment précis ? » → に."
+      "content": "と relie une liste présentée comme complète ou identifie un compagnon : パンとコーヒー (du pain et du café), [友達]と[行きます] (j'y vais avec un ami). Pour une liste non exhaustive, や est souvent plus adapté : パンや果物 (du pain, des fruits, entre autres)."
     },
     {"heading": "Erreurs fréquentes"},
-    {"content": "• Confondre lieu d'action et lieu d'existence : [学校]で[勉強]します, mais [学校]にいます."},
-    {"content": "• Ajouter に à 明[日] ou [毎日] par automatisme."},
     {
-      "content": "• Croire que に et へ sont toujours strictement identiques : ils se recoupent avec les verbes de déplacement, mais ne couvrent pas les mêmes emplois."
-    }
+      "content": "• Utiliser は pour répondre à 誰が… ? quand on identifie précisément la personne : が est souvent attendu."
+    },
+    {"content": "• Traduire の uniquement par le possessif français : la relation peut être plus large."},
+    {"content": "• Confondre と (liste fermée / avec) et や (liste d'exemples non exhaustive)."}
   ],
   "examples": [
-    {"japanese": "[学校]に[行きます]。", "translation": "Je vais à l'école (destination)."},
-    {"japanese": "[図書館]で[勉強]します。", "translation": "J'étudie à la bibliothèque (lieu de l'action)."},
-    {"japanese": "東京へ[行きます]。", "translation": "Je me dirige vers Tokyo."},
-    {"japanese": "七[時]に[起きます]。", "translation": "Je me lève à sept heures."}
+    {"japanese": "[猫]がいます。", "translation": "Il y a un chat."},
+    {"japanese": "[私]も[学生]です。", "translation": "Moi aussi, je suis étudiante."},
+    {"japanese": "[友達]の[本]です。", "translation": "C'est le livre de mon ami."},
+    {"japanese": "[友達]と映画を見ます。", "translation": "Je regarde un film avec un ami."}
   ],
-  "quiz": {"legacyQuestion": "図書館 __ 勉強します。", "legacyChoices": ["で", "に", "へ"]},
+  "quiz": {"legacyQuestion": "私 __ 学生です。 (moi aussi)", "legacyChoices": ["も", "が", "の"]},
   "sources": [
-    ["Tofugu — に", "https://www.tofugu.com/japanese-grammar/particle-ni/"],
-    ["Tofugu — へ", "https://www.tofugu.com/japanese-grammar/particle-he/"],
-    ["Tofugu — で", "https://www.tofugu.com/japanese-grammar/particle-de/"]
+    ["Tofugu — が", "https://www.tofugu.com/japanese-grammar/particle-ga/"],
+    ["Tofugu — も", "https://www.tofugu.com/japanese-grammar/particle-mo/"],
+    ["Tofugu — の", "https://www.tofugu.com/japanese-grammar/particle-no-noun-modifier/"],
+    ["Tofugu — と", "https://www.tofugu.com/japanese-grammar/particle-to/"]
   ],
   "words": {
-    "学校": {"reading": "がっこう", "meaning": "école", "level": "N5"},
-    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"},
-    "行く": {"reading": "いく", "meaning": "aller", "level": "N5"},
-    "図書館": {"reading": "としょかん", "meaning": "bibliothèque", "level": "N3"},
+    "好き": {"reading": "すき", "meaning": "aimer ; apprécier", "level": "N3"},
+    "私": {"reading": "わたし", "meaning": "je ; moi", "level": "N5"},
+    "学生": {"reading": "がくせい", "meaning": "étudiant", "level": "N5"},
     "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
-    "読みます": {"reading": "よみます", "meaning": "lire", "level": "N3"},
-    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"},
-    "時": {"reading": "じ", "meaning": "heure ; o'clock", "level": "N3"},
-    "起きます": {"reading": "おきます", "meaning": "se lever", "level": "N3"},
-    "今日": {"reading": "きょう", "meaning": "aujourd'hui", "level": "N5"},
-    "日": {"reading": "ひ", "meaning": "soleil / jour", "level": "N5"},
-    "毎日": {"reading": "まいにち", "meaning": "tous les jours", "level": "N5"},
-    "勉強": {"reading": "べんきょう", "meaning": "étude", "level": "N5"}
+    "日本": {"reading": "にほん", "meaning": "Japon", "level": "N3"},
+    "先生": {"reading": "せんせい", "meaning": "professeur", "level": "N5"},
+    "学": {"reading": "がく", "meaning": "étude / apprendre", "level": "N5"},
+    "友達": {"reading": "ともだち", "meaning": "ami", "level": "N5"},
+    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"},
+    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"}
   }
 }
