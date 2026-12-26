@@ -40,7 +40,7 @@ if(!m){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pa
 if(m[1]==='0'){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
 const n=+m[1],[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]),el('p','Niveau : '+l));
 const P=pts.split('|');const K=n===1?LINK:{};
-P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x;o.append(li)});out.append(o)}
+P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
 function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
 function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
 function show(){const i=+location.hash.slice(5)-1,l=L[i];out.replaceChildren();
