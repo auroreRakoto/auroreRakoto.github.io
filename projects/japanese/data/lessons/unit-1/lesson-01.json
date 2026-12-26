@@ -6,6 +6,12 @@
   "description": "Understand です as a politeness marker, how it combines with nouns and adjectives, how it behaves with negative and past forms, and where it cannot be used.",
   "vocabulary": [
     {
+      "text": "私",
+      "reading": "わたし",
+      "meaning": "I; me",
+      "category": "Pronouns"
+    },
+    {
       "text": "納豆",
       "reading": "なっとう",
       "meaning": "natto; fermented soybeans",
