@@ -40,21 +40,26 @@ const lv=['Découvrir l’écriture japonaise','Construire les premières phrase
 function link(t,h){const a=el('a',t);a.href=h;return a}
 function units(){const m=/^#unite(\d)$/.exec(location.hash);
 if(!m){out.append(el('h1','Apprendre le japonais'),el('p','Un parcours pas à pas, de la lecture des kana jusqu’au niveau N2. Suis les unités dans l’ordre, une leçon par jour.'));const u=el('ul','');U.forEach((x,n)=>{const li=el('li','');li.append(link('Unité '+n+' : '+lv[n]+' ('+x[1]+')','#unite'+n));u.append(li)});out.append(u);return}
-if(m[1]==='0'){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
-const n=+m[1],[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]));
+if(unitNumber===0){const o=el('ol','');H.forEach((x,k)=>{const li=el('li','');li.append(link(x[0],'#histoire'+(k+1)));o.append(li)});out.append(el('h1','Unité 0 : Découvrir l’écriture japonaise'),o);return}
+const n=unitNumber,[t,l,pts]=U[n],o=el('ol','');out.append(el('h1','Unité '+n+' : '+lv[n]));
 const P=pts.split('|');const K=n===1?LINK:{};
 P.forEach(x=>{const li=el('li',''),k=K[x];if(k)li.append(link(x+(done().includes(k-1)?' ✓':''),'#jour'+k));else li.textContent=x+' — leçon à rédiger';o.append(li)});out.append(o)}
 function done(){try{return JSON.parse(localStorage.getItem('jpLessons'))||[]}catch(e){return[]}}
 function el(t,x,ja){const e=document.createElement(t);e.textContent=x;if(ja)e.lang='ja';return e}
 function show(){
 out.replaceChildren();
-const unitMatch=/^#unite(\d)$/.exec(location.hash);
-if(unitMatch){units();scrollTo(0,0);return}
-const lessonMatch=/^#jour(\d+)$/.exec(location.hash);
-const i=lessonMatch?Number(lessonMatch[1])-1:-1,l=L[i];
-const h=/^#histoire(\d+)$/.exec(location.hash);if(h&&H[h[1]-1]){const k=+h[1],[t,ps,src]=H[k-1];out.append(el('h1',t),...ps.map(x=>x.startsWith('## ')?el('h2',x.slice(3)):el('p',x)));sources(src);if(H[k]){const q=el('p','');q.append(link('Suite : '+H[k][0],'#histoire'+(k+1)));out.append(q)}scrollTo(0,0);return}
-if(!l){units();scrollTo(0,0);return}
+const hash=location.hash||'';
+if(hash.startsWith('#unite')){
+const unitNumber=Number.parseInt(hash.slice(6),10);
+if(Number.isInteger(unitNumber)){units(unitNumber);scrollTo(0,0);return}
+}
+if(hash.startsWith('#jour')){
+const lessonNumber=Number.parseInt(hash.slice(5),10);
+const i=lessonNumber-1;
+const l=L[i];
+if(l){
 const[t,exp,words,ex,q,c]=l;
+
 out.append(el('h1','Lesson '+(i+1)+' : '+t),el('h2','Vocabulary'));
 const groups={};words.forEach(w=>{const category=w[3]||'Words';(groups[category]??=[]).push(w)});
 Object.entries(groups).forEach(([category,items])=>{out.append(el('h3',category));items.forEach(w=>{const p=el('p','');p.className='vocab-entry';const ruby=document.createElement('ruby');ruby.textContent=w[0];ruby.lang='ja';const rt=document.createElement('rt');rt.textContent=w[1];ruby.append(rt);const entry=document.createElement('span');entry.append(ruby);if(typeof mark==='function'&&DICT[w[0]])mark(entry,w[0]);p.append(entry,document.createTextNode(' : '+w[2]));out.append(p)})});
@@ -63,5 +68,8 @@ out.append(...(F[i]?F[i].map(x=>x.startsWith('## ')?el('h3',x.slice(3)):el('p',x
 const quizPool=[{q:'I am a student.',a:'私は学生です。',o:['私は学生です。','私は学生をです。','私が学生ます。']},{q:'This town is quiet.',a:'この町は静かです。',o:['この町は静かです。','この町は静かなです。','この町は静かます。']},{q:'This book is expensive.',a:'この本は高いです。',o:['この本は高いです。','この本は高くです。','この本は高いなです。']},{q:'I drink water.',a:'私は水を飲みます。',o:['私は水を飲みます。','私は水が飲むです。','私は水に飲みます。']},{q:'Natto is unpleasant.',a:'納豆は不味いです。',o:['納豆は不味いです。','納豆は不味いなです。','納豆は不味くです。']},{q:'This is healthy food.',a:'これは健康的な食べ物です。',o:['これは健康的な食べ物です。','これは健康的食べ物です。','これは健康な的食べ物です。']},{q:'Yesterday’s natto was delicious.',a:'昨日の納豆は美味しかったです。',o:['昨日の納豆は美味しかったです。','昨日の納豆は美味しいでした。','昨日の納豆は美味しくです。']},{q:'I do not eat natto.',a:'私は納豆を食べません。',o:['私は納豆を食べません。','私は納豆を食べるません。','私は納豆が食べです。']},{q:'That was not natto.',a:'それは納豆じゃなかったです。',o:['それは納豆じゃなかったです。','それは納豆じゃないでした。','それは納豆なかったです。']}];
 const questions=quizPool.sort(()=>Math.random()-.5).slice(0,5);out.append(el('h2','Practice quiz'));let score=0,answered=0;const status=el('p','Answer all five questions to finish.');
 questions.forEach((item,index)=>{out.append(el('h3','Question '+(index+1)),el('p','Choose the correct Japanese sentence for: '+item.q));const feedback=el('p','');feedback.setAttribute('role','status');const optionBox=el('div','');item.o.slice().sort(()=>Math.random()-.5).forEach(option=>{const btn=el('button',option,1);btn.onclick=()=>{if(btn.disabled)return;optionBox.querySelectorAll('button').forEach(x=>x.disabled=true);if(option===item.a){score++;feedback.textContent='Correct.'}else{feedback.textContent='Not quite. Correct answer: '+item.a}answered++;status.textContent=answered===5?'Score: '+score+'/5. '+(score===5?'Excellent work!':'Review the explanations and try again next time.'):'Answered: '+answered+'/5';if(answered===5&&score>=4){const d=done();if(!d.includes(i)){d.push(i);try{localStorage.setItem('jpLessons',JSON.stringify(d))}catch(e){}}}};optionBox.append(btn)});out.append(optionBox,feedback)});out.append(status);if(SF[i]){sources(SF[i]);out.lastChild&&out.append(el('p','Sources lues pour cette leçon. Les exemples et les formulations sont les miens ou très courants.'))}else sources(S[i]);scrollTo(0,0)}
-addEventListener('hashchange',show);show();
+addEventListener('hashchange',show);show();}
+return;
+}
+
 </script></body></html>
