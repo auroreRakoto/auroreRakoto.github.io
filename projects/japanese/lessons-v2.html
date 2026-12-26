@@ -21,10 +21,12 @@ function appendRich(parent,segments){
   var box=document.createElement('div');box.className='jp-example';sentence.forEach(function(node){box.append(node)});
   currentRow.append(box);parent.append(currentRow);sentence=[];active=false;
  }
- function isJapaneseOnly(value){var v=value.trim();if(/^(この|その|あの|これ|それ|あれ|ここ|そこ|あそこ|こちら|そちら|あちら)$/.test(v))return false;return /[ぁ-ゖァ-ヺ一-龯]/.test(value)&&!/[A-Za-z]/.test(value.replace(/[—–-]/g,''))}
+ function isJapaneseOnly(value){var v=value.trim();if(/^(この|その|あの|これ|それ|あれ|ここ|そこ|あそこ|こちら|そちら|あちら|それは|そのは|あのは)$/.test(v))return false;return /[ぁ-ゖァ-ヺ一-龯]/.test(value)&&!/[A-Za-z]/.test(value.replace(/[—–-]/g,''))}
  function appendPlain(value){if(value)parent.append(document.createTextNode(value))}
  (segments||[]).forEach(function(segment){
   if(segment.type==='word'){
+   // Names used as inline context labels (e.g. コウイチは「...」) are not examples by themselves.
+   if(/^(コウイチ|こういち)$/.test(segment.text||'')){parent.append(wordNode(segment));return;}
    if(!active){active=true;sentence.push(wordNode(segment));}
    else sentence.push(wordNode(segment));
    return;
