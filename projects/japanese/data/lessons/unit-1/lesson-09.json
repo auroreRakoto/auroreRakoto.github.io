@@ -5,42 +5,15 @@
   "title": "Exprimer l'existence : いる et ある",
   "description": "Dire qu'une personne, un animal ou une chose existe/se trouve quelque part ; choisir le verbe selon le type d'entité.",
   "vocabulary": [
-    {
-      "text": "犬",
-      "reading": "いぬ",
-      "meaning": "chien",
-      "category": "Words"
-    },
-    {
-      "text": "机",
-      "reading": "つくえ",
-      "meaning": "bureau ; table",
-      "category": "Words"
-    },
-    {
-      "text": "部屋",
-      "reading": "へや",
-      "meaning": "pièce ; chambre",
-      "category": "Words"
-    },
-    {
-      "text": "公園",
-      "reading": "こうえん",
-      "meaning": "parc",
-      "category": "Words"
-    }
+    {"text": "犬", "reading": "いぬ", "meaning": "chien", "category": "Words"},
+    {"text": "机", "reading": "つくえ", "meaning": "bureau ; table", "category": "Words"},
+    {"text": "部屋", "reading": "へや", "meaning": "pièce ; chambre", "category": "Words"},
+    {"text": "公園", "reading": "こうえん", "meaning": "parc", "category": "Words"}
   ],
   "grammar": [
+    {"heading": "1. Deux verbes pour dire qu'une chose se trouve quelque part"},
     {
-      "heading": "1. Deux verbes pour dire qu'une chose se trouve quelque part"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "いる et ある expriment l'existence ou la présence. Dans la distinction de base, いる s'emploie pour les personnes et les animaux ; ある pour les objets, les lieux, les événements et les choses considérées comme non animées."
-        }
-      ]
+      "content": "いる et ある expriment l'existence ou la présence. Dans la distinction de base, いる s'emploie pour les personnes et les animaux ; ある pour les objets, les lieux, les événements et les choses considérées comme non animées."
     },
     {
       "content": [
@@ -50,212 +23,42 @@
         }
       ]
     },
+    {"heading": "2. いる : personnes et animaux"},
+    {"content": "部屋に犬がいます。 — Il y a un chien dans la pièce."},
+    {"content": "[公園]に子どもがいます。 — Il y a des enfants dans le parc."},
+    {"content": "Forme polie : います. Négatif : いません. Passé : いました."},
+    {"heading": "3. ある : objets et choses"},
+    {"content": "机の上に[本]があります。 — Il y a un livre sur le bureau."},
+    {"content": "[駅]の近くに銀行があります。 — Il y a une banque près de la gare."},
+    {"content": "Forme polie : あります. Négatif : ありません. Passé : ありました."},
+    {"heading": "4. Poser la question"},
     {
-      "heading": "2. いる : personnes et animaux"
+      "content": "[猫]はどこにいますか。 — Où est le chat ? / 鍵はどこにありますか。 — Où sont les clés ? Ici, は présente l'entité comme thème, puis に indique l'endroit recherché."
     },
+    {"heading": "5. La distinction est sémantique"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "部屋に犬がいます。 — Il y a un chien dans la pièce."
-        }
-      ]
+      "content": "La règle « vivant = いる, inanimé = ある » est un bon repère pour débuter, mais elle dépend de la façon dont le locuteur conceptualise l'entité. Ne la transforme pas en règle fondée uniquement sur la capacité physique de bouger."
     },
+    {"heading": "Erreurs fréquentes"},
     {
-      "content": [
-        {
-          "type": "word",
-          "text": "公園",
-          "reading": "こうえん",
-          "meaning": "parc",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に子どもがいます。 — Il y a des enfants dans le parc."
-        }
-      ]
+      "content": "• Employer です pour dire qu'un objet se trouve dans une pièce : 机の上に[本]です ne signifie pas « il y a un livre sur le bureau ». Il faut あります."
     },
+    {"content": "• Inverser le lieu et l'entité : la construction de base est lieu に entité が verbe."},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "Forme polie : います. Négatif : いません. Passé : いました."
-        }
-      ]
-    },
-    {
-      "heading": "3. ある : objets et choses"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "机の上に"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "があります。 — Il y a un livre sur le bureau."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "駅",
-          "reading": "えき",
-          "meaning": "gare",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "の近くに銀行があります。 — Il y a une banque près de la gare."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Forme polie : あります. Négatif : ありません. Passé : ありました."
-        }
-      ]
-    },
-    {
-      "heading": "4. Poser la question"
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "猫",
-          "reading": "ねこ",
-          "meaning": "chat",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "はどこにいますか。 — Où est le chat ? / 鍵はどこにありますか。 — Où sont les clés ? Ici, は présente l'entité comme thème, puis に indique l'endroit recherché."
-        }
-      ]
-    },
-    {
-      "heading": "5. La distinction est sémantique"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "La règle « vivant = いる, inanimé = ある » est un bon repère pour débuter, mais elle dépend de la façon dont le locuteur conceptualise l'entité. Ne la transforme pas en règle fondée uniquement sur la capacité physique de bouger."
-        }
-      ]
-    },
-    {
-      "heading": "Erreurs fréquentes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Employer です pour dire qu'un objet se trouve dans une pièce : 机の上に"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です ne signifie pas « il y a un livre sur le bureau ». Il faut あります."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Inverser le lieu et l'entité : la construction de base est lieu に entité が verbe."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Confondre いる (exister / se trouver) et ている (état résultant ou action en cours), qui sera étudié plus tard."
-        }
-      ]
+      "content": "• Confondre いる (exister / se trouver) et ている (état résultant ou action en cours), qui sera étudié plus tard."
     }
   ],
   "examples": [
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "部屋に犬がいます。"
-        }
-      ],
-      "translation": "Il y a un chien dans la pièce."
-    },
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "机の上に"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "があります。"
-        }
-      ],
-      "translation": "Il y a un livre sur le bureau."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "公園",
-          "reading": "こうえん",
-          "meaning": "parc",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に子どもがいます。"
-        }
-      ],
-      "translation": "Il y a des enfants dans le parc."
-    }
+    {"japanese": "部屋に犬がいます。", "translation": "Il y a un chien dans la pièce."},
+    {"japanese": "机の上に[本]があります。", "translation": "Il y a un livre sur le bureau."},
+    {"japanese": "[公園]に子どもがいます。", "translation": "Il y a des enfants dans le parc."}
   ],
-  "quiz": {
-    "legacyQuestion": "部屋に犬が __ 。",
-    "legacyChoices": [
-      "います",
-      "あります",
-      "です"
-    ]
-  },
-  "sources": [
-    [
-      "Tofugu — いる et ある",
-      "https://www.tofugu.com/japanese-grammar/iru-aru/"
-    ]
-  ]
+  "quiz": {"legacyQuestion": "部屋に犬が __ 。", "legacyChoices": ["います", "あります", "です"]},
+  "sources": [["Tofugu — いる et ある", "https://www.tofugu.com/japanese-grammar/iru-aru/"]],
+  "words": {
+    "公園": {"reading": "こうえん", "meaning": "parc", "level": "N3"},
+    "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
+    "駅": {"reading": "えき", "meaning": "gare", "level": "N5"},
+    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"}
+  }
 }

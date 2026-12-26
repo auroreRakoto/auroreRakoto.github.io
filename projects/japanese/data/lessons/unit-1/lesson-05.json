@@ -5,472 +5,87 @@
   "title": "Marquer le complément direct : を",
   "description": "Identifier ce sur quoi porte directement l'action du verbe ; を s'écrit を mais se prononce « o » comme particule.",
   "vocabulary": [
-    {
-      "text": "水",
-      "reading": "みず",
-      "meaning": "eau",
-      "category": "Words"
-    },
-    {
-      "text": "飲む",
-      "reading": "のむ",
-      "meaning": "boire",
-      "category": "Words"
-    },
-    {
-      "text": "本",
-      "reading": "ほん",
-      "meaning": "livre",
-      "category": "Words"
-    },
-    {
-      "text": "読む",
-      "reading": "よむ",
-      "meaning": "lire",
-      "category": "Words"
-    }
+    {"text": "水", "reading": "みず", "meaning": "eau", "category": "Words"},
+    {"text": "飲む", "reading": "のむ", "meaning": "boire", "category": "Words"},
+    {"text": "本", "reading": "ほん", "meaning": "livre", "category": "Words"},
+    {"text": "読む", "reading": "よむ", "meaning": "lire", "category": "Words"}
   ],
   "grammar": [
+    {"heading": "1. À quoi sert を ?"},
     {
-      "heading": "1. À quoi sert を ?"
+      "content": "を marque le complément d'objet direct : le participant sur lequel porte directement l'action exprimée par le verbe. La particule s'écrit を mais se prononce généralement « o »."
     },
     {
       "content": [
-        {
-          "type": "text",
-          "value": "を marque le complément d'objet direct : le participant sur lequel porte directement l'action exprimée par le verbe. La particule s'écrit を mais se prononce généralement « o »."
-        }
+        {"type": "text", "value": "[Thème] は [objet] を [verbe]. Dans "},
+        {"type": "word", "text": "本", "reading": "ほん", "meaning": "livre", "level": "N5"},
+        {"type": "text", "value": "を"},
+        {"type": "word", "text": "読みます", "reading": "よみます", "meaning": "lire", "level": "N3"},
+        {"type": "text", "value": ", "},
+        {"type": "word", "text": "本", "reading": "ほん", "meaning": "livre", "level": "N5"},
+        {"type": "text", "value": " est ce qu'on lit ; dans "},
+        {"type": "word", "text": "水", "reading": "みず", "meaning": "eau", "level": "N5"},
+        {"type": "text", "value": "を"},
+        {"type": "word", "text": "飲みます", "reading": "のみます", "meaning": "boire", "level": "N3"},
+        {"type": "text", "value": ", "},
+        {"type": "word", "text": "水", "reading": "みず", "meaning": "eau", "level": "N5"},
+        {"type": "text", "value": " est ce qu'on boit."}
       ]
     },
+    {"heading": "2. La particule ne se traduit pas isolément"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "[Thème] は [objet] を [verbe]. Dans "
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "読みます",
-          "reading": "よみます",
-          "meaning": "lire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": ", "
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " est ce qu'on lit ; dans "
-        },
-        {
-          "type": "word",
-          "text": "水",
-          "reading": "みず",
-          "meaning": "eau",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "飲みます",
-          "reading": "のみます",
-          "meaning": "boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": ", "
-        },
-        {
-          "type": "word",
-          "text": "水",
-          "reading": "みず",
-          "meaning": "eau",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " est ce qu'on boit."
-        }
-      ]
+      "content": "En français, l'objet est souvent identifié par sa place après le verbe. En japonais, を signale explicitement sa fonction, ce qui permet un ordre plus souple. Le verbe conjugué reste normalement à la fin de la proposition."
+    },
+    {"heading": "3. Exemples"},
+    {"content": "[私]は新聞を[読みます]。 — Je lis le journal."},
+    {"content": "妹はケーキを作ります。 — Ma petite sœur prépare un gâteau."},
+    {"content": "[何]を買いましたか。 — Qu'as-tu acheté ?"},
+    {"heading": "4. を avec un déplacement"},
+    {
+      "content": "À un niveau un peu plus avancé, を peut aussi marquer un espace que l'on traverse ou quitte : [公園]を[歩きます] (marcher dans / à travers le parc), [家]を出ます (quitter la maison). Ce n'est alors pas l'objet direct de l'action. Le contexte et le verbe permettent de reconnaître cet emploi."
+    },
+    {"heading": "5. Attention aux verbes"},
+    {
+      "content": "Tous les verbes ne prennent pas を. Avec [行く], la destination est généralement marquée par に ou へ : [学校]に[行きます]. Avec いる et ある, on marque l'entité existante avec が dans la construction de base : [猫]がいます."
+    },
+    {"heading": "Erreurs fréquentes"},
+    {
+      "content": "• Mettre を après une destination : [学校]を[行きます] n'est pas la façon normale de dire « aller à l'école »."
     },
     {
-      "heading": "2. La particule ne se traduit pas isolément"
+      "content": "• Croire que を signifie toujours « le » ou « la » : c'est une marque grammaticale, pas un article français."
     },
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "En français, l'objet est souvent identifié par sa place après le verbe. En japonais, を signale explicitement sa fonction, ce qui permet un ordre plus souple. Le verbe conjugué reste normalement à la fin de la proposition."
-        }
-      ]
-    },
-    {
-      "heading": "3. Exemples"
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "私",
-          "reading": "わたし",
-          "meaning": "je ; moi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "は新聞を"
-        },
-        {
-          "type": "word",
-          "text": "読みます",
-          "reading": "よみます",
-          "meaning": "lire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 — Je lis le journal."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "妹はケーキを作ります。 — Ma petite sœur prépare un gâteau."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を買いましたか。 — Qu'as-tu acheté ?"
-        }
-      ]
-    },
-    {
-      "heading": "4. を avec un déplacement"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "À un niveau un peu plus avancé, を peut aussi marquer un espace que l'on traverse ou quitte : "
-        },
-        {
-          "type": "word",
-          "text": "公園",
-          "reading": "こうえん",
-          "meaning": "parc",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "歩きます",
-          "reading": "あるきます",
-          "meaning": "marcher",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": " (marcher dans / à travers le parc), "
-        },
-        {
-          "type": "word",
-          "text": "家",
-          "reading": "いえ",
-          "meaning": "maison",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を出ます (quitter la maison). Ce n'est alors pas l'objet direct de l'action. Le contexte et le verbe permettent de reconnaître cet emploi."
-        }
-      ]
-    },
-    {
-      "heading": "5. Attention aux verbes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Tous les verbes ne prennent pas を. Avec "
-        },
-        {
-          "type": "word",
-          "text": "行く",
-          "reading": "いく",
-          "meaning": "aller",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": ", la destination est généralement marquée par に ou へ : "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "に"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": ". Avec いる et ある, on marque l'entité existante avec が dans la construction de base : "
-        },
-        {
-          "type": "word",
-          "text": "猫",
-          "reading": "ねこ",
-          "meaning": "chat",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "がいます."
-        }
-      ]
-    },
-    {
-      "heading": "Erreurs fréquentes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Mettre を après une destination : "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": " n'est pas la façon normale de dire « aller à l'école »."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Croire que を signifie toujours « le » ou « la » : c'est une marque grammaticale, pas un article français."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Confondre を et が dans les expressions comme "
-        },
-        {
-          "type": "word",
-          "text": "日本",
-          "reading": "にほん",
-          "meaning": "Japon",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "語が"
-        },
-        {
-          "type": "word",
-          "text": "好き",
-          "reading": "すき",
-          "meaning": "aimer ; apprécier",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "です : "
-        },
-        {
-          "type": "word",
-          "text": "好き",
-          "reading": "すき",
-          "meaning": "aimer ; apprécier",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": " n'est pas un verbe d'action transitif comme "
-        },
-        {
-          "type": "word",
-          "text": "読む",
-          "reading": "よむ",
-          "meaning": "lire",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "."
-        }
-      ]
+      "content": "• Confondre を et が dans les expressions comme [日本]語が[好き]です : [好き] n'est pas un verbe d'action transitif comme [読む]."
     }
   ],
   "examples": [
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "水",
-          "reading": "みず",
-          "meaning": "eau",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "飲みます",
-          "reading": "のみます",
-          "meaning": "boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je bois de l'eau."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "読みます",
-          "reading": "よみます",
-          "meaning": "lire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je lis un livre."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "毎朝",
-          "reading": "まいあさ",
-          "meaning": "chaque matin",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "コーヒーを"
-        },
-        {
-          "type": "word",
-          "text": "飲みます",
-          "reading": "のみます",
-          "meaning": "boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je bois du café chaque matin."
-    }
+    {"japanese": "[水]を[飲みます]。", "translation": "Je bois de l'eau."},
+    {"japanese": "[本]を[読みます]。", "translation": "Je lis un livre."},
+    {"japanese": "[毎朝]コーヒーを[飲みます]。", "translation": "Je bois du café chaque matin."}
   ],
-  "quiz": {
-    "legacyQuestion": "本 __ 読みます。",
-    "legacyChoices": [
-      "を",
-      "に",
-      "は"
-    ]
-  },
+  "quiz": {"legacyQuestion": "本 __ 読みます。", "legacyChoices": ["を", "に", "は"]},
   "sources": [
-    [
-      "Tofugu — を, marqueur de l'objet direct",
-      "https://www.tofugu.com/japanese-grammar/particle-wo/"
-    ],
-    [
-      "Tae Kim — guide de grammaire japonaise",
-      "https://guidetojapanese.org/learn/grammar/particlesintro"
-    ]
-  ]
+    ["Tofugu — を, marqueur de l'objet direct", "https://www.tofugu.com/japanese-grammar/particle-wo/"],
+    ["Tae Kim — guide de grammaire japonaise", "https://guidetojapanese.org/learn/grammar/particlesintro"]
+  ],
+  "words": {
+    "私": {"reading": "わたし", "meaning": "je ; moi", "level": "N5"},
+    "読みます": {"reading": "よみます", "meaning": "lire", "level": "N3"},
+    "何": {"reading": "なに・なん", "meaning": "quoi", "level": "N5"},
+    "公園": {"reading": "こうえん", "meaning": "parc", "level": "N3"},
+    "歩きます": {"reading": "あるきます", "meaning": "marcher", "level": "N3"},
+    "家": {"reading": "いえ", "meaning": "maison", "level": "N5"},
+    "行く": {"reading": "いく", "meaning": "aller", "level": "N5"},
+    "学校": {"reading": "がっこう", "meaning": "école", "level": "N5"},
+    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"},
+    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"},
+    "日本": {"reading": "にほん", "meaning": "Japon", "level": "N3"},
+    "好き": {"reading": "すき", "meaning": "aimer ; apprécier", "level": "N3"},
+    "読む": {"reading": "よむ", "meaning": "lire", "level": "N5"},
+    "水": {"reading": "みず", "meaning": "eau", "level": "N5"},
+    "飲みます": {"reading": "のみます", "meaning": "boire", "level": "N3"},
+    "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
+    "毎朝": {"reading": "まいあさ", "meaning": "chaque matin", "level": "N3"}
+  }
 }

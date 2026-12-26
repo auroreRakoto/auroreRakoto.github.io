@@ -5,362 +5,63 @@
   "title": "Poser une question : か et les mots interrogatifs",
   "description": "Former une question polie sans inverser l'ordre des mots ; distinguer question oui/non et question ouverte.",
   "vocabulary": [
-    {
-      "text": "何",
-      "reading": "なに／なん",
-      "meaning": "quoi ; que",
-      "category": "Words"
-    },
-    {
-      "text": "誰",
-      "reading": "だれ",
-      "meaning": "qui",
-      "category": "Words"
-    },
-    {
-      "text": "どこ",
-      "reading": "どこ",
-      "meaning": "où",
-      "category": "Words"
-    },
-    {
-      "text": "いつ",
-      "reading": "いつ",
-      "meaning": "quand",
-      "category": "Words"
-    }
+    {"text": "何", "reading": "なに／なん", "meaning": "quoi ; que", "category": "Words"},
+    {"text": "誰", "reading": "だれ", "meaning": "qui", "category": "Words"},
+    {"text": "どこ", "reading": "どこ", "meaning": "où", "category": "Words"},
+    {"text": "いつ", "reading": "いつ", "meaning": "quand", "category": "Words"}
   ],
   "grammar": [
+    {"heading": "1. La question oui/non"},
     {
-      "heading": "1. La question oui/non"
+      "content": "En style poli, on forme très souvent une question en ajoutant か à la fin d'une phrase polie. L'ordre des mots reste celui de la phrase déclarative : on ne fait pas d'inversion comme en français."
+    },
+    {"content": "これは[本]です。 — C'est un livre. / これは[本]ですか。 — Est-ce un livre ?"},
+    {
+      "content": "À l'écrit, le point d'interrogation japonais 。 peut être remplacé par ？ dans des textes modernes, mais か suffit déjà à marquer la question dans une phrase polie."
+    },
+    {"heading": "2. Les mots interrogatifs"},
+    {
+      "content": "[何] (quoi), 誰 (qui), どこ (où), いつ (quand), どう (comment), どうして (pourquoi), どれ (lequel parmi plusieurs), どの + nom (quel + nom). Le mot interrogatif reste à la place grammaticale de l'information recherchée."
     },
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "En style poli, on forme très souvent une question en ajoutant か à la fin d'une phrase polie. L'ordre des mots reste celui de la phrase déclarative : on ne fait pas d'inversion comme en français."
-        }
-      ]
+      "content": "田中さんはどこにいますか。 — Où est Tanaka ? Le lieu demandé apparaît à la place où l'on mettrait normalement le lieu."
     },
+    {"heading": "3. La particule de la question n'efface pas les autres particules"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "これは"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "です。 — C'est un livre. / これは"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "ですか。 — Est-ce un livre ?"
-        }
-      ]
+      "content": "[何]を食べますか。 — Que manges-tu ? を reste après l'objet interrogé. どこで[勉強]しますか。 — Où étudies-tu ? で reste après le lieu de l'action."
     },
+    {"heading": "4. か et les questions familières"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "À l'écrit, le point d'interrogation japonais 。 peut être remplacé par ？ dans des textes modernes, mais か suffit déjà à marquer la question dans une phrase polie."
-        }
-      ]
+      "content": "Dans une conversation familière, on peut souvent poser une question avec l'intonation montante sans か : [行く]？ — Tu y vas ? La particule か dans une question familière peut sonner plus directe selon la formulation et l'intonation. Pour débuter, maîtrise d'abord la forme polie en か."
     },
+    {"heading": "5. Répondre sans répéter toute la phrase"},
     {
-      "heading": "2. Les mots interrogatifs"
+      "content": "A : コーヒーを[飲みます]か。 — Tu bois du café ? B : はい、[飲みます]。 / いいえ、[飲みません]。 Le sujet et l'objet sont omis parce qu'ils sont évidents dans l'échange."
     },
+    {"heading": "Erreurs fréquentes"},
+    {"content": "• Déplacer le verbe au début : ce n'est pas nécessaire."},
+    {"content": "• Oublier la particule qui indique le rôle du mot interrogatif : [何]を, どこで, [何][時]に."},
     {
-      "content": [
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " (quoi), 誰 (qui), どこ (où), いつ (quand), どう (comment), どうして (pourquoi), どれ (lequel parmi plusieurs), どの + nom (quel + nom). Le mot interrogatif reste à la place grammaticale de l'information recherchée."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "田中さんはどこにいますか。 — Où est Tanaka ? Le lieu demandé apparaît à la place où l'on mettrait normalement le lieu."
-        }
-      ]
-    },
-    {
-      "heading": "3. La particule de la question n'efface pas les autres particules"
-    },
-    {
-      "content": [
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を食べますか。 — Que manges-tu ? を reste après l'objet interrogé. どこで"
-        },
-        {
-          "type": "word",
-          "text": "勉強",
-          "reading": "べんきょう",
-          "meaning": "étude",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "しますか。 — Où étudies-tu ? で reste après le lieu de l'action."
-        }
-      ]
-    },
-    {
-      "heading": "4. か et les questions familières"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Dans une conversation familière, on peut souvent poser une question avec l'intonation montante sans か : "
-        },
-        {
-          "type": "word",
-          "text": "行く",
-          "reading": "いく",
-          "meaning": "aller",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "？ — Tu y vas ? La particule か dans une question familière peut sonner plus directe selon la formulation et l'intonation. Pour débuter, maîtrise d'abord la forme polie en か."
-        }
-      ]
-    },
-    {
-      "heading": "5. Répondre sans répéter toute la phrase"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "A : コーヒーを"
-        },
-        {
-          "type": "word",
-          "text": "飲みます",
-          "reading": "のみます",
-          "meaning": "boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "か。 — Tu bois du café ? B : はい、"
-        },
-        {
-          "type": "word",
-          "text": "飲みます",
-          "reading": "のみます",
-          "meaning": "boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 / いいえ、"
-        },
-        {
-          "type": "word",
-          "text": "飲みません",
-          "reading": "のみません",
-          "meaning": "ne pas boire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 Le sujet et l'objet sont omis parce qu'ils sont évidents dans l'échange."
-        }
-      ]
-    },
-    {
-      "heading": "Erreurs fréquentes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Déplacer le verbe au début : ce n'est pas nécessaire."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Oublier la particule qui indique le rôle du mot interrogatif : "
-        },
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を, どこで, "
-        },
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "word",
-          "text": "時",
-          "reading": "じ",
-          "meaning": "heure ; o'clock",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Confondre "
-        },
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " (なに／なん) : la lecture varie selon les expressions, par exemple "
-        },
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "ですか (なんですか) et "
-        },
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を (なにを)."
-        }
-      ]
+      "content": "• Confondre [何] (なに／なん) : la lecture varie selon les expressions, par exemple [何]ですか (なんですか) et [何]を (なにを)."
     }
   ],
   "examples": [
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "これは"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "ですか。"
-        }
-      ],
-      "translation": "Est-ce un livre ?"
-    },
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "田中さんはどこにいますか。"
-        }
-      ],
-      "translation": "Où est Tanaka ?"
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "何",
-          "reading": "なに・なん",
-          "meaning": "quoi",
-          "level": "N5"
-        },
-        {
-          "type": "word",
-          "text": "時",
-          "reading": "じ",
-          "meaning": "heure ; o'clock",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に始まりますか。"
-        }
-      ],
-      "translation": "À quelle heure cela commence-t-il ?"
-    }
+    {"japanese": "これは[本]ですか。", "translation": "Est-ce un livre ?"},
+    {"japanese": "田中さんはどこにいますか。", "translation": "Où est Tanaka ?"},
+    {"japanese": "[何][時]に始まりますか。", "translation": "À quelle heure cela commence-t-il ?"}
   ],
-  "quiz": {
-    "legacyQuestion": "これは本です __ 。",
-    "legacyChoices": [
-      "か",
-      "を",
-      "が"
-    ]
-  },
+  "quiz": {"legacyQuestion": "これは本です __ 。", "legacyChoices": ["か", "を", "が"]},
   "sources": [
-    [
-      "Tofugu — か, marqueur de question",
-      "https://www.tofugu.com/japanese-grammar/particle-ka/"
-    ],
-    [
-      "Tofugu — mots interrogatifs",
-      "https://www.tofugu.com/japanese-grammar/question-words/"
-    ]
-  ]
+    ["Tofugu — か, marqueur de question", "https://www.tofugu.com/japanese-grammar/particle-ka/"],
+    ["Tofugu — mots interrogatifs", "https://www.tofugu.com/japanese-grammar/question-words/"]
+  ],
+  "words": {
+    "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
+    "何": {"reading": "なに・なん", "meaning": "quoi", "level": "N5"},
+    "勉強": {"reading": "べんきょう", "meaning": "étude", "level": "N5"},
+    "行く": {"reading": "いく", "meaning": "aller", "level": "N5"},
+    "飲みます": {"reading": "のみます", "meaning": "boire", "level": "N3"},
+    "飲みません": {"reading": "のみません", "meaning": "ne pas boire", "level": "N3"},
+    "時": {"reading": "じ", "meaning": "heure ; o'clock", "level": "N3"}
+  }
 }

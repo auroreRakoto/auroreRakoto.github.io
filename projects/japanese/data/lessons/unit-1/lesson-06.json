@@ -5,492 +5,68 @@
   "title": "Situer une action : に, で et へ",
   "description": "Distinguer destination, direction, lieu d'une action, lieu d'existence et moment précis : ces particules ne sont pas interchangeables.",
   "vocabulary": [
-    {
-      "text": "学校",
-      "reading": "がっこう",
-      "meaning": "école",
-      "category": "Words"
-    },
-    {
-      "text": "図書館",
-      "reading": "としょかん",
-      "meaning": "bibliothèque",
-      "category": "Words"
-    },
-    {
-      "text": "行く",
-      "reading": "いく",
-      "meaning": "aller",
-      "category": "Words"
-    },
-    {
-      "text": "勉強する",
-      "reading": "べんきょうする",
-      "meaning": "étudier",
-      "category": "Words"
-    }
+    {"text": "学校", "reading": "がっこう", "meaning": "école", "category": "Words"},
+    {"text": "図書館", "reading": "としょかん", "meaning": "bibliothèque", "category": "Words"},
+    {"text": "行く", "reading": "いく", "meaning": "aller", "category": "Words"},
+    {"text": "勉強する", "reading": "べんきょうする", "meaning": "étudier", "category": "Words"}
   ],
   "grammar": [
+    {"heading": "1. Trois questions différentes"},
     {
-      "heading": "1. Trois questions différentes"
+      "content": "に peut marquer un point d'arrivée, un lieu où quelque chose existe, un destinataire ou un moment précis. へ marque une direction vers laquelle on se dirige. で marque notamment le lieu où une action se déroule ou le moyen utilisé."
     },
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "に peut marquer un point d'arrivée, un lieu où quelque chose existe, un destinataire ou un moment précis. へ marque une direction vers laquelle on se dirige. で marque notamment le lieu où une action se déroule ou le moyen utilisé."
-        }
-      ]
+      "content": "Destination : [学校]に[行きます]. Direction : [学校]へ[行きます]. Les deux sont souvent possibles avec [行く], mais に présente plus directement le point d'arrivée, tandis que へ met l'accent sur la direction."
     },
+    {"heading": "2. Le lieu de l'action : で"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "Destination : "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "に"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": ". Direction : "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "へ"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": ". Les deux sont souvent possibles avec "
-        },
-        {
-          "type": "word",
-          "text": "行く",
-          "reading": "いく",
-          "meaning": "aller",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": ", mais に présente plus directement le point d'arrivée, tandis que へ met l'accent sur la direction."
-        }
-      ]
+      "content": "[図書館]で[本]を[読みます]。 — Je lis un livre à la bibliothèque. La lecture se déroule à la bibliothèque : c'est le lieu de l'action, donc で."
     },
+    {"content": "バスで[行きます]。 — J'y vais en bus. で peut aussi indiquer le moyen ou l'instrument."},
+    {"heading": "3. Le lieu d'existence : に"},
     {
-      "heading": "2. Le lieu de l'action : で"
+      "content": "部屋に[猫]がいます。 — Il y a un chat dans la pièce. Ici, on localise l'existence du chat ; ce n'est pas une action effectuée dans la pièce."
     },
+    {"heading": "4. Le temps : に"},
     {
-      "content": [
-        {
-          "type": "word",
-          "text": "図書館",
-          "reading": "としょかん",
-          "meaning": "bibliothèque",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "で"
-        },
-        {
-          "type": "word",
-          "text": "本",
-          "reading": "ほん",
-          "meaning": "livre",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "を"
-        },
-        {
-          "type": "word",
-          "text": "読みます",
-          "reading": "よみます",
-          "meaning": "lire",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 — Je lis un livre à la bibliothèque. La lecture se déroule à la bibliothèque : c'est le lieu de l'action, donc で."
-        }
-      ]
+      "content": "七[時]に[起きます]。 — Je me lève à sept heures. に marque un moment précis. En revanche, les expressions relatives comme [今日] (aujourd'hui), 明[日] (demain) ou [毎日] (tous les jours) ne prennent généralement pas に dans leur emploi temporel courant : 明[日][行きます]."
     },
+    {"heading": "5. Comment choisir ?"},
     {
-      "content": [
-        {
-          "type": "text",
-          "value": "バスで"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 — J'y vais en bus. で peut aussi indiquer le moyen ou l'instrument."
-        }
-      ]
+      "content": "Pose-toi la question : « Où l'action se passe-t-elle ? » → で. « Où se trouve quelqu'un / quelque chose ? » → に. « Où va-t-on ? » → に ou へ selon la nuance. « À quel moment précis ? » → に."
     },
+    {"heading": "Erreurs fréquentes"},
+    {"content": "• Confondre lieu d'action et lieu d'existence : [学校]で[勉強]します, mais [学校]にいます."},
+    {"content": "• Ajouter に à 明[日] ou [毎日] par automatisme."},
     {
-      "heading": "3. Le lieu d'existence : に"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "部屋に"
-        },
-        {
-          "type": "word",
-          "text": "猫",
-          "reading": "ねこ",
-          "meaning": "chat",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "がいます。 — Il y a un chat dans la pièce. Ici, on localise l'existence du chat ; ce n'est pas une action effectuée dans la pièce."
-        }
-      ]
-    },
-    {
-      "heading": "4. Le temps : に"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "七"
-        },
-        {
-          "type": "word",
-          "text": "時",
-          "reading": "じ",
-          "meaning": "heure ; o'clock",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に"
-        },
-        {
-          "type": "word",
-          "text": "起きます",
-          "reading": "おきます",
-          "meaning": "se lever",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。 — Je me lève à sept heures. に marque un moment précis. En revanche, les expressions relatives comme "
-        },
-        {
-          "type": "word",
-          "text": "今日",
-          "reading": "きょう",
-          "meaning": "aujourd'hui",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " (aujourd'hui), 明"
-        },
-        {
-          "type": "word",
-          "text": "日",
-          "reading": "ひ",
-          "meaning": "soleil / jour",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " (demain) ou "
-        },
-        {
-          "type": "word",
-          "text": "毎日",
-          "reading": "まいにち",
-          "meaning": "tous les jours",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " (tous les jours) ne prennent généralement pas に dans leur emploi temporel courant : 明"
-        },
-        {
-          "type": "word",
-          "text": "日",
-          "reading": "ひ",
-          "meaning": "soleil / jour",
-          "level": "N5"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "."
-        }
-      ]
-    },
-    {
-      "heading": "5. Comment choisir ?"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "Pose-toi la question : « Où l'action se passe-t-elle ? » → で. « Où se trouve quelqu'un / quelque chose ? » → に. « Où va-t-on ? » → に ou へ selon la nuance. « À quel moment précis ? » → に."
-        }
-      ]
-    },
-    {
-      "heading": "Erreurs fréquentes"
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Confondre lieu d'action et lieu d'existence : "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "で"
-        },
-        {
-          "type": "word",
-          "text": "勉強",
-          "reading": "べんきょう",
-          "meaning": "étude",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "します, mais "
-        },
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "にいます."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Ajouter に à 明"
-        },
-        {
-          "type": "word",
-          "text": "日",
-          "reading": "ひ",
-          "meaning": "soleil / jour",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " ou "
-        },
-        {
-          "type": "word",
-          "text": "毎日",
-          "reading": "まいにち",
-          "meaning": "tous les jours",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": " par automatisme."
-        }
-      ]
-    },
-    {
-      "content": [
-        {
-          "type": "text",
-          "value": "• Croire que に et へ sont toujours strictement identiques : ils se recoupent avec les verbes de déplacement, mais ne couvrent pas les mêmes emplois."
-        }
-      ]
+      "content": "• Croire que に et へ sont toujours strictement identiques : ils se recoupent avec les verbes de déplacement, mais ne couvrent pas les mêmes emplois."
     }
   ],
   "examples": [
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "学校",
-          "reading": "がっこう",
-          "meaning": "école",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "に"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je vais à l'école (destination)."
-    },
-    {
-      "japanese": [
-        {
-          "type": "word",
-          "text": "図書館",
-          "reading": "としょかん",
-          "meaning": "bibliothèque",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "で"
-        },
-        {
-          "type": "word",
-          "text": "勉強",
-          "reading": "べんきょう",
-          "meaning": "étude",
-          "level": "N5"
-        },
-        {
-          "type": "text",
-          "value": "します。"
-        }
-      ],
-      "translation": "J'étudie à la bibliothèque (lieu de l'action)."
-    },
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "東京へ"
-        },
-        {
-          "type": "word",
-          "text": "行きます",
-          "reading": "いきます",
-          "meaning": "aller",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je me dirige vers Tokyo."
-    },
-    {
-      "japanese": [
-        {
-          "type": "text",
-          "value": "七"
-        },
-        {
-          "type": "word",
-          "text": "時",
-          "reading": "じ",
-          "meaning": "heure ; o'clock",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "に"
-        },
-        {
-          "type": "word",
-          "text": "起きます",
-          "reading": "おきます",
-          "meaning": "se lever",
-          "level": "N3"
-        },
-        {
-          "type": "text",
-          "value": "。"
-        }
-      ],
-      "translation": "Je me lève à sept heures."
-    }
+    {"japanese": "[学校]に[行きます]。", "translation": "Je vais à l'école (destination)."},
+    {"japanese": "[図書館]で[勉強]します。", "translation": "J'étudie à la bibliothèque (lieu de l'action)."},
+    {"japanese": "東京へ[行きます]。", "translation": "Je me dirige vers Tokyo."},
+    {"japanese": "七[時]に[起きます]。", "translation": "Je me lève à sept heures."}
   ],
-  "quiz": {
-    "legacyQuestion": "図書館 __ 勉強します。",
-    "legacyChoices": [
-      "で",
-      "に",
-      "へ"
-    ]
-  },
+  "quiz": {"legacyQuestion": "図書館 __ 勉強します。", "legacyChoices": ["で", "に", "へ"]},
   "sources": [
-    [
-      "Tofugu — に",
-      "https://www.tofugu.com/japanese-grammar/particle-ni/"
-    ],
-    [
-      "Tofugu — へ",
-      "https://www.tofugu.com/japanese-grammar/particle-he/"
-    ],
-    [
-      "Tofugu — で",
-      "https://www.tofugu.com/japanese-grammar/particle-de/"
-    ]
-  ]
+    ["Tofugu — に", "https://www.tofugu.com/japanese-grammar/particle-ni/"],
+    ["Tofugu — へ", "https://www.tofugu.com/japanese-grammar/particle-he/"],
+    ["Tofugu — で", "https://www.tofugu.com/japanese-grammar/particle-de/"]
+  ],
+  "words": {
+    "学校": {"reading": "がっこう", "meaning": "école", "level": "N5"},
+    "行きます": {"reading": "いきます", "meaning": "aller", "level": "N3"},
+    "行く": {"reading": "いく", "meaning": "aller", "level": "N5"},
+    "図書館": {"reading": "としょかん", "meaning": "bibliothèque", "level": "N3"},
+    "本": {"reading": "ほん", "meaning": "livre", "level": "N5"},
+    "読みます": {"reading": "よみます", "meaning": "lire", "level": "N3"},
+    "猫": {"reading": "ねこ", "meaning": "chat", "level": "N5"},
+    "時": {"reading": "じ", "meaning": "heure ; o'clock", "level": "N3"},
+    "起きます": {"reading": "おきます", "meaning": "se lever", "level": "N3"},
+    "今日": {"reading": "きょう", "meaning": "aujourd'hui", "level": "N5"},
+    "日": {"reading": "ひ", "meaning": "soleil / jour", "level": "N5"},
+    "毎日": {"reading": "まいにち", "meaning": "tous les jours", "level": "N5"},
+    "勉強": {"reading": "べんきょう", "meaning": "étude", "level": "N5"}
+  }
 }
