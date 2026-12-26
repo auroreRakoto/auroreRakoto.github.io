@@ -10,8 +10,7 @@ function appendRich(parent,segments){
   if(segment.type==='word'){
    var wrapper=document.createElement('span'),ruby=document.createElement('ruby'),rt=document.createElement('rt');
    ruby.textContent=segment.text;ruby.lang='ja';rt.textContent=segment.reading||'';ruby.append(rt);wrapper.append(ruby);
-   if(typeof mark==='function'&&typeof DICT!=='undefined'&&DICT[segment.text])mark(wrapper,segment.text);
-   else {wrapper.className='jw';wrapper.dataset.w=segment.text}
+   if(typeof mark==='function')mark(wrapper,segment.text,{reading:segment.reading,meaning:segment.meaning,level:segment.level});
    wrapper.title=segment.meaning||'';parent.append(wrapper);
   }else parent.append(document.createTextNode(segment.value||''));
  });
@@ -59,12 +58,12 @@ async function renderLessonPage(lessonNumber){
    groups[category].forEach(function(word){
     var p=el('p',''),wrapper=document.createElement('span'),ruby=document.createElement('ruby'),rt=document.createElement('rt');
     ruby.textContent=word.text;ruby.lang='ja';rt.textContent=word.reading||'';ruby.append(rt);wrapper.append(ruby);
-    if(typeof mark==='function'&&typeof DICT!=='undefined'&&DICT[word.text])mark(wrapper,word.text);
+    if(typeof mark==='function')mark(wrapper,word.text,{reading:word.reading,meaning:word.meaning,level:word.level});
     p.append(wrapper,document.createTextNode(' : '+word.meaning));out.append(p);
    });
   });
   var add=el('button','Add vocabulary to flashcards');
-  add.onclick=function(){(lesson.vocabulary||[]).forEach(function(word){if(typeof addWord==='function'&&typeof DICT!=='undefined'&&DICT[word.text])addWord(word.text)});add.textContent='✓ Added'};
+  add.onclick=function(){(lesson.vocabulary||[]).forEach(function(word){if(typeof addWord==='function')addWord(word.text,{reading:word.reading,meaning:word.meaning,level:word.level})});add.textContent='✓ Added'};
   out.append(add,el('h2','Grammar'));
   (lesson.grammar||[]).forEach(function(block){
    if(block.heading)out.append(el('h3',block.heading));
