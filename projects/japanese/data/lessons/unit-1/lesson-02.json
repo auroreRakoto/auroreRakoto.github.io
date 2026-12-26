@@ -3,57 +3,1751 @@
   "unit": 1,
   "lesson": 2,
   "title": "Understanding は",
-  "description": "Understand は as a topic marker, distinguish the topic from the grammatical subject, and see how context can leave the topic unspoken.",
+  "description": "Learn は as a topic marker, how it frames information and contrast, how it interacts with adjectives, question words and other particles, and why it is not interchangeable with が.",
   "vocabulary": [
-    {"text": "私", "reading": "わたし", "meaning": "I; me", "category": "Words"},
-    {"text": "今日", "reading": "きょう", "meaning": "today", "category": "Words"},
-    {"text": "田中さん", "reading": "たなかさん", "meaning": "Mr./Ms. Tanaka", "category": "Words"},
-    {"text": "日本", "reading": "にほん", "meaning": "Japan", "category": "Words"}
+    {
+      "text": "私",
+      "reading": "わたし",
+      "meaning": "I; me",
+      "category": "Pronouns",
+      "level": "N5"
+    },
+    {
+      "text": "日本語",
+      "reading": "にほんご",
+      "meaning": "Japanese language",
+      "category": "N5 vocabulary",
+      "level": "N5"
+    },
+    {
+      "text": "面白い",
+      "reading": "おもしろい",
+      "meaning": "interesting",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "これ",
+      "reading": "これ",
+      "meaning": "this; this one",
+      "category": "Demonstratives",
+      "level": "N5"
+    },
+    {
+      "text": "夏",
+      "reading": "なつ",
+      "meaning": "summer",
+      "category": "Time expressions",
+      "level": "N5"
+    },
+    {
+      "text": "日本",
+      "reading": "にほん",
+      "meaning": "Japan",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "行く",
+      "reading": "いく",
+      "meaning": "to go",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "東京",
+      "reading": "とうきょう",
+      "meaning": "Tokyo",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "田舎",
+      "reading": "いなか",
+      "meaning": "countryside",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "物価",
+      "reading": "ぶっか",
+      "meaning": "prices; cost of living",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "高い",
+      "reading": "たかい",
+      "meaning": "high; expensive",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "安い",
+      "reading": "やすい",
+      "meaning": "cheap; inexpensive",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "コーヒー",
+      "reading": "—",
+      "meaning": "coffee",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "飲む",
+      "reading": "のむ",
+      "meaning": "to drink",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "誰",
+      "reading": "だれ",
+      "meaning": "who",
+      "category": "Question words",
+      "level": "N5"
+    },
+    {
+      "text": "来る",
+      "reading": "くる",
+      "meaning": "to come",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "山田さん",
+      "reading": "やまださん",
+      "meaning": "Mr./Ms. Yamada",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "あの人",
+      "reading": "あのひと",
+      "meaning": "that person",
+      "category": "Demonstratives",
+      "level": "N5"
+    },
+    {
+      "text": "難しい",
+      "reading": "むずかしい",
+      "meaning": "difficult",
+      "category": "い-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "時間",
+      "reading": "じかん",
+      "meaning": "time",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "有名",
+      "reading": "ゆうめい",
+      "meaning": "famous",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "人気",
+      "reading": "にんき",
+      "meaning": "popular",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "先生",
+      "reading": "せんせい",
+      "meaning": "teacher",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "説明",
+      "reading": "せつめい",
+      "meaning": "explanation",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "上手",
+      "reading": "じょうず",
+      "meaning": "skillful; good at",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "犬",
+      "reading": "いぬ",
+      "meaning": "dog",
+      "category": "Animals",
+      "level": "N5"
+    },
+    {
+      "text": "吠える",
+      "reading": "ほえる",
+      "meaning": "to bark",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "見る",
+      "reading": "みる",
+      "meaning": "to see; to watch",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "台所",
+      "reading": "だいどころ",
+      "meaning": "kitchen",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "弟",
+      "reading": "おとうと",
+      "meaning": "younger brother",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "映画館",
+      "reading": "えいがかん",
+      "meaning": "movie theater",
+      "category": "Places",
+      "level": "N5"
+    },
+    {
+      "text": "好き",
+      "reading": "すき",
+      "meaning": "liked; fond of",
+      "category": "な-adjectives",
+      "level": "N5"
+    },
+    {
+      "text": "肉",
+      "reading": "にく",
+      "meaning": "meat",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "食べる",
+      "reading": "たべる",
+      "meaning": "to eat",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "魚",
+      "reading": "さかな",
+      "meaning": "fish",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "今年",
+      "reading": "ことし",
+      "meaning": "this year",
+      "category": "Time expressions",
+      "level": "N5"
+    },
+    {
+      "text": "少し",
+      "reading": "すこし",
+      "meaning": "a little",
+      "category": "Adverbs",
+      "level": "N5"
+    },
+    {
+      "text": "寿司",
+      "reading": "すし",
+      "meaning": "sushi",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "お兄ちゃん",
+      "reading": "おにいちゃん",
+      "meaning": "older brother",
+      "category": "People",
+      "level": "N5"
+    },
+    {
+      "text": "勉強",
+      "reading": "べんきょう",
+      "meaning": "study",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "教える",
+      "reading": "おしえる",
+      "meaning": "to teach",
+      "category": "Verbs",
+      "level": "N5"
+    },
+    {
+      "text": "英語",
+      "reading": "えいご",
+      "meaning": "English language",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "国語",
+      "reading": "こくご",
+      "meaning": "Japanese language (school subject)",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "算数",
+      "reading": "さんすう",
+      "meaning": "arithmetic; mathematics",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "宿題",
+      "reading": "しゅくだい",
+      "meaning": "homework",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "途中",
+      "reading": "とちゅう",
+      "meaning": "middle; in the middle of",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "ゲーム",
+      "reading": "—",
+      "meaning": "game",
+      "category": "Nouns",
+      "level": "N5"
+    },
+    {
+      "text": "始める",
+      "reading": "はじめる",
+      "meaning": "to start",
+      "category": "Verbs",
+      "level": "N5"
+    }
   ],
   "grammar": [
-    {"heading": "1. は introduces the topic"},
     {
-      "content": "は (written は, pronounced wa as a particle) marks the topic: what the sentence is about. It does not automatically mark the grammatical subject. A useful starting translation is “as for…”, but the topic is often left unspoken when context makes it clear."
+      "heading": "1. The basics: は marks the topic"
     },
-    {"heading": "2. Topic and comment"},
-    {"content": "[私]は[学生]です。 — As for me, I am a student. The topic [私] sets what the comment [学生]です is about."},
     {
-      "content": "[今日]は[休]みです。 — As for today, it is a day off. A time expression can be the topic; は is not limited to people or grammatical subjects."
+      "content": [
+        {
+          "type": "text",
+          "value": "The particle は is written with the hiragana は but pronounced wa when it functions as a particle. It marks the topic: the person, thing, time, place, or idea that the sentence is about."
+        }
+      ]
     },
-    {"heading": "3. は and が are not interchangeable"},
     {
-      "content": "誰が来ますか。 — Who is coming? 田中さんが来ます。 — Tanaka is coming. が often identifies the subject or highlights new/focused information."
+      "content": [
+        {
+          "type": "text",
+          "value": "A useful way to understand it is “as for…”. This is only a learning aid, not a literal translation that must appear in every English sentence. The topic is usually information the speaker expects the listener to identify from the context; the comment gives information about that topic."
+        }
+      ]
     },
-    {"content": "[私]はコーヒーが[好き]です。 — I like coffee. [私]は is the topic; コーヒーが is the thing liked."},
-    {"heading": "4. Topics can be omitted"},
     {
-      "content": "In a conversation, the topic does not need to be repeated if it is already clear. A short answer such as [学生]です can be complete in context."
+      "content": [
+        {
+          "type": "text",
+          "value": "は does not automatically mark the grammatical subject. The topic and the grammatical subject can be different parts of the same sentence. Do not translate は as a universal equivalent of “the subject marker.”"
+        }
+      ]
     },
-    {"heading": "Common mistakes"},
-    {"content": "• Assuming は always marks the grammatical subject."},
-    {"content": "• Adding は to every sentence even when the topic is already clear."},
-    {"content": "• Confusing は and が as interchangeable subject markers."}
+    {
+      "heading": "2. は as a topic marker"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "In this example, the language is the topic. The new information is the speaker's opinion about it:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "面白い",
+          "reading": "おもしろい",
+          "meaning": "interesting",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — Japanese is interesting."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The topic can also be something identified by the situation, such as an object someone is pointing at:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "これ",
+          "reading": "これ",
+          "meaning": "this; this one",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は何ですか。 — What is this?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A whole phrase can become the topic, not only a single noun. Here, the topic is the action of going to Japan:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "夏",
+          "reading": "なつ",
+          "meaning": "summer",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に"
+        },
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japan",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "へ"
+        },
+        {
+          "type": "word",
+          "text": "行く",
+          "reading": "いく",
+          "meaning": "to go",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "の"
+        },
+        {
+          "type": "text",
+          "value": "はいつですか。 — When is it that you plan to go to Japan in the summer?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "In this sentence, の turns the phrase 日本へ行く into a noun-like expression. は then marks that whole expression as the topic."
+        }
+      ]
+    },
+    {
+      "heading": "3. は for contrasting two topics"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "When two topics are presented side by side, は often creates a clear comparison between them. The contrast may be explicit, or the second topic may be left for the listener to infer:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "東京",
+          "reading": "とうきょう",
+          "meaning": "Tokyo",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "物価",
+          "reading": "ぶっか",
+          "meaning": "prices; cost of living",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "高い",
+          "reading": "たかい",
+          "meaning": "expensive",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、"
+        },
+        {
+          "type": "word",
+          "text": "田舎",
+          "reading": "いなか",
+          "meaning": "countryside",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "物価",
+          "reading": "ぶっか",
+          "meaning": "prices; cost of living",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "安い",
+          "reading": "やすい",
+          "meaning": "cheap",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — Prices are high in Tokyo, but low in the countryside."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "東京",
+          "reading": "とうきょう",
+          "meaning": "Tokyo",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "物価",
+          "reading": "ぶっか",
+          "meaning": "prices; cost of living",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "高い",
+          "reading": "たかい",
+          "meaning": "expensive",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど…… — Prices are high in Tokyo, but…"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The unfinished sentence invites the listener to infer a contrast: perhaps prices are lower somewhere else. は does not require the two topics to be written in one complete sentence."
+        }
+      ]
+    },
+    {
+      "heading": "4. は with い-adjectives"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は can be inserted into the negative form of an い-adjective, between く and ない. This adds a contrastive nuance: “not exactly…”, “not particularly…”, or “it is not that…, but…”. Compare the neutral negative with the form containing は:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "難しい",
+          "reading": "むずかしい",
+          "meaning": "difficult",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — It is difficult."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "難しくない",
+          "reading": "むずかしくない",
+          "meaning": "not difficult",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — It is not difficult."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "難しくはない",
+          "reading": "むずかしくはない",
+          "meaning": "not exactly difficult",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — It is not (exactly) difficult."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "難しくはない",
+          "reading": "むずかしくはない",
+          "meaning": "not exactly difficult",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、時間がかかる。 — It is not exactly difficult, but it takes time."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The same pattern can be used in polite language with ありません:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "難しく",
+          "reading": "むずかしく",
+          "meaning": "difficult (く-form)",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "はありませんが、時間がかかります。 — It is not exactly difficult, but it takes time."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A positive form with は is also possible, often suggesting that the statement is only one part of the picture: 難しくはあるけど、おもしろい。 — It is difficult, but it is also interesting. This is a more advanced nuance; focus first on recognizing くはない."
+        }
+      ]
+    },
+    {
+      "heading": "5. は with nouns and な-adjectives"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The same contrastive pattern can be used with nouns and な-adjectives. は appears after で in the negative form ではない:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "有名",
+          "reading": "ゆうめい",
+          "meaning": "famous",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ではない。 — Not famous / not exactly famous."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "有名",
+          "reading": "ゆうめい",
+          "meaning": "famous",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ではないが、"
+        },
+        {
+          "type": "word",
+          "text": "人気",
+          "reading": "にんき",
+          "meaning": "popular",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "はある。 — They are not famous, but they are popular."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With a noun, the same structure works in polite speech:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "先生",
+          "reading": "せんせい",
+          "meaning": "teacher",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ではありませんが、説明が上手な人です。 — This person is not a teacher, but is good at explaining things."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Remember the distinction: じゃないです is a common conversational negative pattern from the previous lesson. ではない / ではありません is another negative structure; は here adds a contrastive nuance."
+        }
+      ]
+    },
+    {
+      "heading": "6. は and question words"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A question word such as 誰 (who), 何 (what), or どこ (where) asks for information that is not yet known. For that reason, は normally does not follow a question word directly when the question word itself is the unknown focus. Depending on its role, the question word is often followed by が or another particle."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "来る",
+          "reading": "くる",
+          "meaning": "to come",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "んですか。 — Who is coming?"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "A question word can still appear in a sentence whose topic is already established. The restriction is not that question words can never occur near は; it is that は usually does not mark the unknown answer itself as the topic."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "An answer can introduce the known person as its topic:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "山田さん",
+          "reading": "やまださん",
+          "meaning": "Mr./Ms. Yamada",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "あの人",
+          "reading": "あのひと",
+          "meaning": "that person",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Yamada-san is that person."
+        }
+      ]
+    },
+    {
+      "heading": "7. は in combination with other particles"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は can combine with some particles, and it can also replace certain particles when the object or location is made the topic. In combined forms, は comes after the other particle."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は does not combine directly with が, を, or も. When one of these marks the element that becomes the topic, は replaces it:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "吠える",
+          "reading": "ほえる",
+          "meaning": "to bark",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — A dog is barking. / "
+        },
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "吠える",
+          "reading": "ほえる",
+          "meaning": "to bark",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — The dog barks."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を"
+        },
+        {
+          "type": "word",
+          "text": "見る",
+          "reading": "みる",
+          "meaning": "to see",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — I see a dog. / "
+        },
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "見る",
+          "reading": "みる",
+          "meaning": "to see",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — As for the dog, I see it."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は can replace に, or combine with it as には. The choice changes the nuance rather than the basic event:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japan",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に行ったことがある。 — I have been to Japan."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japan",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "には行ったことがある。 — I have been to Japan (at least; there may be a contrast with other places)."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japan",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は行ったことがある。 — Japan is a place I have been to."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "With other particles, は is added after the particle to form combinations such as では and とは:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "台所",
+          "reading": "だいどころ",
+          "meaning": "kitchen",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "で"
+        },
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "吠えている。 — A dog is barking in the kitchen.",
+          "level": "N5"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "台所",
+          "reading": "だいどころ",
+          "meaning": "kitchen",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "では"
+        },
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "吠えている。 — In the kitchen, a dog is barking (with a possible contrast with other places).",
+          "level": "N5"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "弟",
+          "reading": "おとうと",
+          "meaning": "younger brother",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "と"
+        },
+        {
+          "type": "word",
+          "text": "映画館",
+          "reading": "えいがかん",
+          "meaning": "movie theater",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に行きました。 — I went to the movies with my younger brother."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "弟",
+          "reading": "おとうと",
+          "meaning": "younger brother",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "とは"
+        },
+        {
+          "type": "word",
+          "text": "映画館",
+          "reading": "えいがかん",
+          "meaning": "movie theater",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に行きました。 — I did go to the movies with my younger brother (with a contrastive nuance)."
+        }
+      ]
+    },
+    {
+      "heading": "8. は for contrast: the difference in emphasis"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "は always carries at least the potential for contrast, but the strength depends on context, intonation, and what kind of element is made the topic. When は follows an element that would more normally take が or を, the contrast is often stronger."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "liked; fond of",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I like Japanese."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "liked; fond of",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — I like Japanese (perhaps unlike other languages or subjects)."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "肉",
+          "reading": "にく",
+          "meaning": "meat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "を"
+        },
+        {
+          "type": "word",
+          "text": "食べない",
+          "reading": "たべない",
+          "meaning": "do not eat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。 — I do not eat meat."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "肉",
+          "reading": "にく",
+          "meaning": "meat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "食べない",
+          "reading": "たべない",
+          "meaning": "do not eat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、魚は食べる。 — I do not eat meat, but I do eat fish."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Stress and pauses can make the contrast stronger. In writing, a comma can represent a pause after は:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は、好き。 — Japanese, I like (but…)."
+        }
+      ]
+    },
+    {
+      "heading": "9. Common mistakes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not assume は always marks the grammatical subject. It marks the topic; another element can be the grammatical subject."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not treat は and が as interchangeable. が often marks or focuses the grammatical subject; は sets the topic and can add contrast."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not place は directly after an unknown question word when that word is the focus of the question. Use the particle required by its role, often が."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not write がは, をは, or もは as direct particle combinations. は replaces these particles when the element is topicalized."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Do not assume every は sentence expresses a strong opposition. The contrast may be subtle or only implied by context."
+        }
+      ]
+    },
+    {
+      "heading": "Grammar patterns"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Topic noun / noun phrase + は + comment"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• い-adjective negative: く + は + ない"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Noun / な-adjective negative: ではない / ではありません"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• に + は → には; で + は → では; と + は → とは"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• は can replace が or を when that element becomes the topic"
+        }
+      ]
+    }
   ],
   "examples": [
-    {"japanese": "[私]は[学生]です。", "translation": "As for me, I am a student."},
-    {"japanese": "[今日]は[休]みです。", "translation": "As for today, it is a day off."},
-    {"japanese": "[日本]は[大きい]です。", "translation": "As for Japan, it is large."}
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "面白い",
+          "reading": "おもしろい",
+          "meaning": "interesting",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。"
+        }
+      ],
+      "translation": "Japanese is interesting."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "これ",
+          "reading": "これ",
+          "meaning": "this; this one",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は何ですか。"
+        }
+      ],
+      "translation": "What is this?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "東京",
+          "reading": "とうきょう",
+          "meaning": "Tokyo",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "物価",
+          "reading": "ぶっか",
+          "meaning": "prices; cost of living",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "高い",
+          "reading": "たかい",
+          "meaning": "expensive",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、"
+        },
+        {
+          "type": "word",
+          "text": "田舎",
+          "reading": "いなか",
+          "meaning": "countryside",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "物価",
+          "reading": "ぶっか",
+          "meaning": "prices; cost of living",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "安い",
+          "reading": "やすい",
+          "meaning": "cheap",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。"
+        }
+      ],
+      "translation": "Prices are high in Tokyo, but low in the countryside."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "難しくはない",
+          "reading": "むずかしくはない",
+          "meaning": "not exactly difficult",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、時間がかかる。"
+        }
+      ],
+      "translation": "It is not exactly difficult, but it takes time."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "有名",
+          "reading": "ゆうめい",
+          "meaning": "famous",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "ではないが、人気はある。"
+        }
+      ],
+      "translation": "They are not famous, but they are popular."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "誰",
+          "reading": "だれ",
+          "meaning": "who",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が来ますか。"
+        }
+      ],
+      "translation": "Who is coming?"
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "山田さん",
+          "reading": "やまださん",
+          "meaning": "Mr./Ms. Yamada",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "あの人",
+          "reading": "あのひと",
+          "meaning": "that person",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Yamada-san is that person."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japan",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "には行ったことがある。"
+        }
+      ],
+      "translation": "I have been to Japan (with a possible contrast with other places)."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "台所",
+          "reading": "だいどころ",
+          "meaning": "kitchen",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "では"
+        },
+        {
+          "type": "word",
+          "text": "犬",
+          "reading": "いぬ",
+          "meaning": "dog",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "が"
+        },
+        {
+          "type": "word",
+          "text": "吠えている",
+          "reading": "ほえている",
+          "meaning": "is barking",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "。"
+        }
+      ],
+      "translation": "A dog is barking in the kitchen (with a possible contrast with other places)."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "日本語",
+          "reading": "にほんご",
+          "meaning": "Japanese language",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "好き",
+          "reading": "すき",
+          "meaning": "liked; fond of",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "I like Japanese (possibly in contrast with other languages or subjects)."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "肉",
+          "reading": "にく",
+          "meaning": "meat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "食べない",
+          "reading": "たべない",
+          "meaning": "do not eat",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "けど、魚は食べる。"
+        }
+      ],
+      "translation": "I do not eat meat, but I do eat fish."
+    }
   ],
-  "quiz": {"legacyQuestion": "私 __ 学生です。", "legacyChoices": ["は", "が", "を"]},
+  "quiz": {
+    "legacyQuestion": "日本語 __ 面白いです。",
+    "legacyChoices": [
+      "は",
+      "を",
+      "で"
+    ]
+  },
   "sources": [
-    ["Tofugu — は, topic marker", "https://www.tofugu.com/japanese-grammar/particle-wa/"],
     [
-      "University of Duisburg-Essen — は as topic marker",
-      "https://www.uni-due.de/imperia/md/content/japan/grammar_2.pdf"
+      "Tofugu — Particle は: Topic Marker",
+      "https://www.tofugu.com/japanese-grammar/particle-wa/"
+    ],
+    [
+      "Tae Kim — Topic and subject markers",
+      "https://guidetojapanese.org/learn/grammar/topic"
+    ],
+    [
+      "Tofugu — Particle が",
+      "https://www.tofugu.com/japanese-grammar/particle-ga/"
     ]
   ],
   "words": {
-    "私": {"reading": "わたし", "meaning": "je ; moi", "level": "N5"},
-    "学生": {"reading": "がくせい", "meaning": "étudiant", "level": "N5"},
-    "今日": {"reading": "きょう", "meaning": "aujourd'hui", "level": "N5"},
-    "休": {"reading": "やすむ", "meaning": "se reposer", "level": "N5"},
-    "好き": {"reading": "すき", "meaning": "aimer ; apprécier", "level": "N3"},
-    "日本": {"reading": "にほん", "meaning": "Japon", "level": "N3"},
-    "大きい": {"reading": "おおきい", "meaning": "grand", "level": "N5"}
+    "私": {
+      "reading": "わたし",
+      "meaning": "je ; moi",
+      "level": "N5"
+    },
+    "学生": {
+      "reading": "がくせい",
+      "meaning": "étudiant",
+      "level": "N5"
+    },
+    "今日": {
+      "reading": "きょう",
+      "meaning": "aujourd'hui",
+      "level": "N5"
+    },
+    "休": {
+      "reading": "やすむ",
+      "meaning": "se reposer",
+      "level": "N5"
+    },
+    "好き": {
+      "reading": "すき",
+      "meaning": "aimer ; apprécier",
+      "level": "N3"
+    },
+    "日本": {
+      "reading": "にほん",
+      "meaning": "Japon",
+      "level": "N3"
+    },
+    "大きい": {
+      "reading": "おおきい",
+      "meaning": "grand",
+      "level": "N5"
+    }
   }
 }
