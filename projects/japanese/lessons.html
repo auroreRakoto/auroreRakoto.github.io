@@ -25,8 +25,6 @@ function appendRich(parent,segments){
  function appendPlain(value){if(value)parent.append(document.createTextNode(value))}
  (segments||[]).forEach(function(segment){
   if(segment.type==='word'){
-   // Names used as inline context labels (e.g. コウイチは「...」) are not examples by themselves.
-   if(/^(コウイチ|こういち)$/.test(segment.text||'')){parent.append(wordNode(segment));return;}
    if(!active){active=true;sentence.push(wordNode(segment));}
    else sentence.push(wordNode(segment));
    return;
@@ -35,12 +33,10 @@ function appendRich(parent,segments){
   if(!active){
    if(isJapaneseOnly(value)){active=true;sentence.push(document.createTextNode(value));}
    else {
-    var prefixMatch=value.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
-    if(prefixMatch&&/[、。！？]$/.test(prefixMatch[1])){
-     var splitAt=value.lastIndexOf(prefixMatch[1]);
-     appendPlain(value.slice(0,splitAt));
-     active=true;sentence.push(document.createTextNode(prefixMatch[1]));
-    }else appendPlain(value);
+    // Japanese stuck to the next word (その, それは, ここは…) belongs to its sentence.
+    var lead=value.match(/[ぁ-ゖァ-ヺ一-龯々ー、。！？「」]+$/),head=lead&&lead[0].replace(/^[、。！？」]+/,'');
+    if(head){appendPlain(value.slice(0,value.length-head.length));active=true;sentence.push(document.createTextNode(head));}
+    else appendPlain(value);
    }
    return;
   }
@@ -58,23 +54,12 @@ function appendRich(parent,segments){
    }
    // A Japanese fragment may occur at the END of an English explanation
    // (for example, "... in context: はい、") and continue in the next segment.
-   var inlineSuffix=rest.match(/((?:この|その|あの|これ|それ|あれ|ここ|そこ|あそこ|こちら|そちら|あちら))\s*$/);
-   if(inlineSuffix){
-    var beforeSuffix=rest.slice(0,rest.length-inlineSuffix[0].length);
-    if(beforeSuffix)appendPlain(beforeSuffix);
-    // Keep the demonstrative outside the Japanese example box, but alongside
-    // the preceding example row rather than stranded on its own line.
-    var continuation=document.createElement('span');continuation.className='jp-inline-continuation';continuation.textContent=inlineSuffix[1];currentRow.append(continuation);
-   }else{
-    var suffix=rest.match(/([ぁ-ゖァ-ヺ一-龯][ぁ-ゖァ-ヺ一-龯、。！？「」ー・]*)\s*$/);
-    if(suffix&&/[、。！？]$/.test(suffix[1])){
-     appendPlain(rest.slice(0,rest.length-suffix[0].length));
-     active=true;sentence.push(document.createTextNode(suffix[1]));
-    }else appendPlain(rest);
-   }
+   var tail=rest.match(/[ぁ-ゖァ-ヺ一-龯々ー、。！？「」]+$/),start=tail&&tail[0].replace(/^[、。！？」]+/,'');
+   if(start){appendPlain(rest.slice(0,rest.length-start.length));active=true;sentence.push(document.createTextNode(start));}
+   else appendPlain(rest);
    return;
   }
-  if(isJapaneseOnly(value)){sentence.push(document.createTextNode(value));return}
+  if(isJapaneseOnly(value)||/^[\s、「」！？]+$/.test(value)){sentence.push(document.createTextNode(value));return}
   // English prose means the Japanese token was an inline grammar reference, not a full example.
   var fallback=document.createDocumentFragment();sentence.forEach(function(node){fallback.append(node)});parent.append(fallback);sentence=[];active=false;appendPlain(value);
  });
@@ -85,10 +70,14 @@ function renderSources(list){
  out.append(el('h2','Sources'));
  list.forEach(function(source){var p=el('p',''),a=el('a',source[0]);a.href=source[1];a.target='_blank';a.rel='noopener';p.append(a);out.append(p)});
 }
+// Turns "[私]は" into word and text segments, using the lesson's "words" list.
+function expandWords(node,words){Object.keys(node).forEach(function(key){var value=node[key];
+ if((key==='content'||key==='japanese')&&typeof value==='string'){node[key]=value.split(/(\[[^\]]+\])/).filter(Boolean).map(function(part){var name=part.slice(1,-1);return part[0]==='['&&words[name]?Object.assign({type:'word',text:name},words[name]):{type:'text',value:part}})}
+ else if(key!=='words'&&value&&typeof value==='object')expandWords(value,words)})}
 async function loadJSON(path){
  var response=await fetch(DATA_BASE+path,{cache:'no-store'});
  if(!response.ok)throw new Error('Could not load '+path+' ('+response.status+')');
- return response.json();
+ var data=await response.json();if(data.words)expandWords(data,data.words);return data;
 }
 async function renderUnitPage(unitNumber){
  out.replaceChildren();
