@@ -285,7 +285,15 @@
         },
         {
           "type": "text",
-          "value": "じゃないです。 — Tomatoes are not vegetables. / この"
+          "value": "じゃないです。 — Tomatoes are not vegetables."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "この"
         },
         {
           "type": "word",
@@ -411,7 +419,19 @@
         },
         {
           "type": "text",
-          "value": "です。 — Yesterday's natto was delicious. The negative past uses くなかったです: その"
+          "value": "です。 — Yesterday's natto was delicious."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "The negative past uses くなかったです: "
+        },
+        {
+          "type": "text",
+          "value": "その"
         },
         {
           "type": "word",
@@ -441,7 +461,11 @@
       "content": [
         {
           "type": "text",
-          "value": "です can also follow なかった when it belongs to a negative past form. With a noun: それは"
+          "value": "です can also follow なかった when it belongs to a negative past form. With a noun: "
+        },
+        {
+          "type": "text",
+          "value": "それは"
         },
         {
           "type": "word",
@@ -545,7 +569,15 @@
       "content": [
         {
           "type": "text",
-          "value": "A sentence can contain more than one clause. A clause that is a direct quotation can keep its own polite ending: コウイチは「"
+          "value": "A sentence can contain more than one clause. A clause that is a direct quotation can keep its own polite ending:"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "コウイチは「"
         },
         {
           "type": "word",
