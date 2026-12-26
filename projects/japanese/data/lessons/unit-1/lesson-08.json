@@ -1,0 +1,397 @@
+{
+  "id": "unit-1-lesson-08",
+  "unit": 1,
+  "lesson": 8,
+  "title": "Décrire : adjectifs en い et en な",
+  "description": "Former un groupe nominal et un prédicat avec les deux familles d'adjectifs ; apprendre leurs différences de conjugaison.",
+  "vocabulary": [
+    {
+      "text": "高い",
+      "reading": "たかい",
+      "meaning": "cher ; élevé",
+      "category": "Words"
+    },
+    {
+      "text": "新しい",
+      "reading": "あたらしい",
+      "meaning": "nouveau",
+      "category": "Words"
+    },
+    {
+      "text": "静か",
+      "reading": "しずか",
+      "meaning": "calme",
+      "category": "Words"
+    },
+    {
+      "text": "便利",
+      "reading": "べんり",
+      "meaning": "pratique",
+      "category": "Words"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "1. Deux familles d'adjectifs"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Le japonais distingue notamment les adjectifs en い et les adjectifs en な. Les deux peuvent décrire un nom et former le prédicat d'une phrase, mais leur conjugaison n'est pas la même."
+        }
+      ]
+    },
+    {
+      "heading": "2. Les adjectifs en い"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Devant un nom, ils se placent directement : "
+        },
+        {
+          "type": "word",
+          "text": "新しい",
+          "reading": "あたらしい",
+          "meaning": "nouveau",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (un livre neuf). En fin de phrase : "
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新しい",
+          "reading": "あたらしい",
+          "meaning": "nouveau",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です (le livre est neuf). Pour le négatif, remplace le い final par くない : 新しくないです. Pour le passé, remplace-le par かった : 新しかったです. Au passé négatif : 新しくなかったです."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Attention : いい (bien) devient よくない, よかった, よくなかった. Il ne suit pas le modèle avec い conservé."
+        }
+      ]
+    },
+    {
+      "heading": "3. Les adjectifs en な"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Devant un nom, ajoute な : "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "な町 (une ville calme), 便利なアプリ (une application pratique). En fin de phrase, pas de な : 町は"
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "です. Au négatif : "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "じゃありません ; au passé : "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "でした."
+        }
+      ]
+    },
+    {
+      "heading": "4. です n'a pas le même rôle selon le mot"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Avec un adjectif en い, on garde l'adjectif complet et on ajoute です pour la politesse : 高いです. On ne dit pas 高いなです. Avec un adjectif en な, le な disparaît en fin de phrase : 便利です, mais reste devant le nom : 便利な店."
+        }
+      ]
+    },
+    {
+      "heading": "5. Comparer les formes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "高い"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。 — C'est un livre cher. / "
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は高くないです。 — Le livre n'est pas cher."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "な場所です。 — C'est un endroit calme. / ここは"
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "じゃありません。 — Ici, ce n'est pas calme."
+        }
+      ]
+    },
+    {
+      "heading": "Erreurs fréquentes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Conjuguer "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": " comme un adjectif en い : "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "くない est incorrect dans le japonais standard."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Garder な devant です : "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "なです est incorrect ; on dit "
+        },
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "です."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Oublier l'irrégularité de いい : よくない, pas いくない."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "高い"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "C'est un livre cher."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "この"
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "は"
+        },
+        {
+          "type": "word",
+          "text": "新しい",
+          "reading": "あたらしい",
+          "meaning": "nouveau",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "です。"
+        }
+      ],
+      "translation": "Ce livre est neuf."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "静か",
+          "reading": "しずか",
+          "meaning": "calme",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "な町です。"
+        }
+      ],
+      "translation": "C'est une ville calme."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "この町は便利です。"
+        }
+      ],
+      "translation": "Cette ville est pratique."
+    }
+  ],
+  "quiz": {
+    "legacyQuestion": "静か __ 町です。",
+    "legacyChoices": [
+      "な",
+      "い",
+      "の"
+    ]
+  },
+  "sources": [
+    [
+      "Tofugu — adjectifs en い",
+      "https://www.tofugu.com/japanese-grammar/i-adjective/"
+    ],
+    [
+      "Tofugu — adjectifs en な",
+      "https://www.tofugu.com/japanese-grammar/na-adjective/"
+    ]
+  ]
+}
