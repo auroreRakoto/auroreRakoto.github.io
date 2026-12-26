@@ -131,7 +131,16 @@
     {"japanese": "コウイチは「[納豆]は[おいしい]です」と[言いました]。", "translation": "Koichi said, “Natto is delicious.”"},
     {"japanese": "[健康]は第一だ。だから、[納豆]は[人]気です。", "translation": "Health comes first, so natto is popular."}
   ],
-  "quiz": {"legacyQuestion": "納豆は健康的 __ 。", "legacyChoices": ["です", "ます", "あります"]},
+  "quiz": [
+    {
+      "question": "What is the main role of です?",
+      "choices": ["Making the sentence polite", "Marking the object", "Marking the past"]
+    },
+    {"question": "Which sentence is correct?", "choices": ["行きます。", "行くです。", "行ったです。"]},
+    {"question": "Complete politely: 納豆は健康的 __ 。", "choices": ["です", "なです", "だです"]},
+    {"question": "Which is the polite past of “学生です”?", "choices": ["学生でした。", "学生だです。", "学生ますた。"]},
+    {"question": "Complete: 昨日の納豆は美味し __ です。", "choices": ["かった", "いだった", "でした"]}
+  ],
   "sources": [
     ["Tofugu — です: Japanese Word for Politeness", "https://www.tofugu.com/japanese-grammar/desu/"],
     ["Tae Kim — Japanese grammar guide", "https://guidetojapanese.org/learn/grammar/"]

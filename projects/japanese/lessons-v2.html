@@ -127,7 +127,14 @@ async function renderLessonPage(lessonNumber){
    out.append(el('h2','Examples'));
    lesson.examples.forEach(function(example){var p=el('p','');p.lang='ja';appendRich(p,example.japanese);p.append(document.createTextNode(' — '+example.translation));out.append(p)});
   }
-  if(lesson.examples&&lesson.examples.length>=5){
+  if(Array.isArray(lesson.quiz)){
+   out.append(el('h2','Practice quiz'));
+   lesson.quiz.forEach(function(item,index){
+    var feedback=el('p',''),options=el('div','');out.append(el('h3','Question '+(index+1)),el('p',item.question));
+    item.choices.slice().sort(function(){return Math.random()-.5}).forEach(function(choice){var button=el('button',choice);button.onclick=function(){feedback.textContent=choice===item.choices[0]?'Correct.':'Not quite, try again.'};options.append(button)});
+    out.append(options,feedback);
+   });
+  }else if(lesson.examples&&lesson.examples.length>=5){
    out.append(el('h2','Practice quiz'));
    var pool=lesson.examples.slice(),questions=[];
    while(questions.length<5&&pool.length){var at=Math.floor(Math.random()*pool.length);questions.push(pool.splice(at,1)[0])}
