@@ -1,0 +1,786 @@
+{
+  "id": "unit-1-lesson-10",
+  "unit": 1,
+  "lesson": 10,
+  "title": "Nombres, dates et heures",
+  "description": "Lire les nombres usuels, construire une date ou une heure et savoir quand に est naturel — et quand il ne l'est pas.",
+  "vocabulary": [
+    {
+      "text": "一時",
+      "reading": "いちじ",
+      "meaning": "une heure",
+      "category": "Words"
+    },
+    {
+      "text": "月曜日",
+      "reading": "げつようび",
+      "meaning": "lundi",
+      "category": "Words"
+    },
+    {
+      "text": "今日",
+      "reading": "きょう",
+      "meaning": "aujourd'hui",
+      "category": "Words"
+    },
+    {
+      "text": "毎日",
+      "reading": "まいにち",
+      "meaning": "tous les jours",
+      "category": "Words"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "1. Lire l'heure"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Les heures se construisent avec un nombre suivi de "
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (じ) : 一"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (いちじ), 三"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (さんじ), 七"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (しちじ), 九"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (くじ). Les minutes se construisent avec 分, dont la lecture varie selon le nombre : 一分 (いっぷん), 三分 (さんぷん), 五分 (ごふん), 十分 (じゅっぷん). Apprends les formes fréquentes comme des unités."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "何",
+          "reading": "なに・なん",
+          "meaning": "quoi",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "ですか。 — Quelle heure est-il ? / 三"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "です。 — Il est trois heures."
+        }
+      ]
+    },
+    {
+      "heading": "2. Marquer une heure précise"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "七"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "に"
+        },
+        {
+          "type": "word",
+          "text": "起きます",
+          "reading": "おきます",
+          "meaning": "se lever",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "。 — Je me lève à sept heures. に marque le moment précis auquel l'action se produit. Pour une durée, on utilise d'autres constructions : 三"
+        },
+        {
+          "type": "word",
+          "text": "時間",
+          "reading": "じかん",
+          "meaning": "temps / heure",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "勉強",
+          "reading": "べんきょう",
+          "meaning": "étude",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "します (j'étudie pendant trois heures)."
+        }
+      ]
+    },
+    {
+      "heading": "3. Jours, mois et dates"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Les jours de la semaine se terminent par 曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " : "
+        },
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (lundi), "
+        },
+        {
+          "type": "word",
+          "text": "火",
+          "reading": "ひ",
+          "meaning": "feu",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (mardi), "
+        },
+        {
+          "type": "word",
+          "text": "水",
+          "reading": "みず",
+          "meaning": "eau",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (mercredi), "
+        },
+        {
+          "type": "word",
+          "text": "木",
+          "reading": "き",
+          "meaning": "arbre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (jeudi), 金曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (vendredi), 土曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (samedi), "
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (dimanche). Les mois se forment avec le nombre + "
+        },
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (がつ), avec quelques lectures particulières comme 四"
+        },
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (しがつ), 七"
+        },
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (しちがつ), 九"
+        },
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (くがつ)."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Les jours du mois ont plusieurs lectures irrégulières à mémoriser : "
+        },
+        {
+          "type": "word",
+          "text": "一日",
+          "reading": "いちにち",
+          "meaning": "une journée",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " (ついたち), 二"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (ふつか), 三"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " (みっか), quatre jours / le 4 (よっか), etc. Ne déduis pas toutes les lectures à partir du nombre seul."
+        }
+      ]
+    },
+    {
+      "heading": "4. Quand utiliser に ?"
+    },
+    {
+      "content": [
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に会います (je te retrouve lundi) : に est naturel pour un jour précis. 明"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "会います (je te retrouve demain), "
+        },
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "aujourd'hui",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "勉強",
+          "reading": "べんきょう",
+          "meaning": "étude",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "します (j'étudie aujourd'hui), "
+        },
+        {
+          "type": "word",
+          "text": "毎日",
+          "reading": "まいにち",
+          "meaning": "tous les jours",
+          "level": "N5"
+        },
+        {
+          "type": "word",
+          "text": "練習",
+          "reading": "れんしゅう",
+          "meaning": "entraînement",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "します (je m'entraîne tous les jours) : les expressions relatives ou de fréquence n'ont généralement pas besoin de に."
+        }
+      ]
+    },
+    {
+      "heading": "5. Compter les objets"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "Le japonais utilise des compteurs qui dépendent de la catégorie : "
+        },
+        {
+          "type": "word",
+          "text": "人",
+          "reading": "ひと",
+          "meaning": "personne",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " pour les personnes (一"
+        },
+        {
+          "type": "word",
+          "text": "人",
+          "reading": "ひと",
+          "meaning": "personne",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " ひとり, 二"
+        },
+        {
+          "type": "word",
+          "text": "人",
+          "reading": "ひと",
+          "meaning": "personne",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " ふたり), "
+        },
+        {
+          "type": "word",
+          "text": "本",
+          "reading": "ほん",
+          "meaning": "livre",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " pour les objets longs et cylindriques, 枚 pour les objets plats, 個 pour de nombreux petits objets. La série native ひとつ, ふたつ, みっつ… sert aussi à compter des objets de manière générale dans plusieurs contextes."
+        }
+      ]
+    },
+    {
+      "heading": "Erreurs fréquentes"
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Dire 七"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "で"
+        },
+        {
+          "type": "word",
+          "text": "起きます",
+          "reading": "おきます",
+          "meaning": "se lever",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": " pour « à sept heures » : le moment précis se marque avec に."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Ajouter に systématiquement après "
+        },
+        {
+          "type": "word",
+          "text": "今日",
+          "reading": "きょう",
+          "meaning": "aujourd'hui",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": ", 明"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " ou "
+        },
+        {
+          "type": "word",
+          "text": "毎日",
+          "reading": "まいにち",
+          "meaning": "tous les jours",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "."
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "value": "• Lire les dates comme une simple suite nombre + "
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": " : plusieurs jours du mois ont une lecture spéciale."
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "会議",
+          "reading": "かいぎ",
+          "meaning": "réunion",
+          "level": "N4"
+        },
+        {
+          "type": "text",
+          "value": "は三"
+        },
+        {
+          "type": "word",
+          "text": "時",
+          "reading": "じ",
+          "meaning": "heure ; o'clock",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "に始まります。"
+        }
+      ],
+      "translation": "La réunion commence à trois heures."
+    },
+    {
+      "japanese": [
+        {
+          "type": "word",
+          "text": "月",
+          "reading": "つき",
+          "meaning": "lune / mois",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "曜"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "に"
+        },
+        {
+          "type": "word",
+          "text": "日本",
+          "reading": "にほん",
+          "meaning": "Japon",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "語を"
+        },
+        {
+          "type": "word",
+          "text": "勉強",
+          "reading": "べんきょう",
+          "meaning": "étude",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "します。"
+        }
+      ],
+      "translation": "J'étudie le japonais lundi."
+    },
+    {
+      "japanese": [
+        {
+          "type": "text",
+          "value": "明"
+        },
+        {
+          "type": "word",
+          "text": "日",
+          "reading": "ひ",
+          "meaning": "soleil / jour",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "、"
+        },
+        {
+          "type": "word",
+          "text": "学校",
+          "reading": "がっこう",
+          "meaning": "école",
+          "level": "N5"
+        },
+        {
+          "type": "text",
+          "value": "へ"
+        },
+        {
+          "type": "word",
+          "text": "行きます",
+          "reading": "いきます",
+          "meaning": "aller",
+          "level": "N3"
+        },
+        {
+          "type": "text",
+          "value": "。"
+        }
+      ],
+      "translation": "Demain, je vais à l'école."
+    }
+  ],
+  "quiz": {
+    "legacyQuestion": "三時 __ 始まります。",
+    "legacyChoices": [
+      "に",
+      "で",
+      "を"
+    ]
+  },
+  "sources": [
+    [
+      "Japan Society — particules et temps précis",
+      "https://www.youtube.com/watch?v=Lo5_5k7EPIM"
+    ],
+    [
+      "Tofugu — に",
+      "https://www.tofugu.com/japanese-grammar/particle-ni/"
+    ]
+  ]
+}
