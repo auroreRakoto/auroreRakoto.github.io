@@ -69,6 +69,7 @@ const quizPool=[{q:'I am a student.',a:'私は学生です。',o:['私は学生�
 const questions=quizPool.sort(()=>Math.random()-.5).slice(0,5);out.append(el('h2','Practice quiz'));let score=0,answered=0;const status=el('p','Answer all five questions to finish.');
 questions.forEach((item,index)=>{out.append(el('h3','Question '+(index+1)),el('p','Choose the correct Japanese sentence for: '+item.q));const feedback=el('p','');feedback.setAttribute('role','status');const optionBox=el('div','');item.o.slice().sort(()=>Math.random()-.5).forEach(option=>{const btn=el('button',option,1);btn.onclick=()=>{if(btn.disabled)return;optionBox.querySelectorAll('button').forEach(x=>x.disabled=true);if(option===item.a){score++;feedback.textContent='Correct.'}else{feedback.textContent='Not quite. Correct answer: '+item.a}answered++;status.textContent=answered===5?'Score: '+score+'/5. '+(score===5?'Excellent work!':'Review the explanations and try again next time.'):'Answered: '+answered+'/5';if(answered===5&&score>=4){const d=done();if(!d.includes(i)){d.push(i);try{localStorage.setItem('jpLessons',JSON.stringify(d))}catch(e){}}}};optionBox.append(btn)});out.append(optionBox,feedback)});out.append(status);if(SF[i]){sources(SF[i]);out.lastChild&&out.append(el('p','Sources lues pour cette leçon. Les exemples et les formulations sont les miens ou très courants.'))}else sources(S[i]);scrollTo(0,0);return;}
 }
-addEventListener('hashchange',show);show();}
+}
+addEventListener('hashchange',show);show();
 
 </script></body></html>
